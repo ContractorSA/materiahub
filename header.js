@@ -105,6 +105,9 @@
   const solutionsLink =
     `${languageRoot}solutions.html`;
 
+  const raisedFloorsLink =
+    "https://apptecsopraelevati.it/uploads/689_apptec-technical-catalog-2019.pdf";
+
   const projectLink =
     isHomePage
       ? "#project"
@@ -191,6 +194,7 @@
       mobileNavigation: "Πλοήγηση κινητού",
       company: "Η εταιρεία",
       solutions: "Δάπεδα",
+      raisedFloors: "Υπερυψωμένα δάπεδα",
       designers: "Arch Materia",
       pods: "PODS",
       projects: "Έργα",
@@ -207,6 +211,7 @@
       mobileNavigation: "Mobile navigation",
       company: "Company",
       solutions: "Flooring",
+      raisedFloors: "Raised Floors",
       designers: "Arch Materia",
       pods: "Pods",
       projects: "Projects",
@@ -223,6 +228,7 @@
       mobileNavigation: "Navegação móvel",
       company: "Empresa",
       solutions: "Pavimentos",
+      raisedFloors: "Pavimentos sobrelevados",
       designers: "Arch Materia",
       pods: "Pods",
       projects: "Projetos",
@@ -391,9 +397,22 @@
       ${labels.company}
     </a>
 
-    <a href="${solutionsLink}">
-      ${labels.solutions}
-    </a>
+    <div class="flooring-dropdown" data-flooring-dropdown>
+      <button
+        type="button"
+        class="flooring-trigger"
+        aria-expanded="false"
+        aria-controls="flooring-desktop-menu"
+      >
+        ${labels.solutions}
+        <span class="flooring-chevron" aria-hidden="true"></span>
+      </button>
+
+      <div class="flooring-menu" id="flooring-desktop-menu" hidden>
+        <a href="${solutionsLink}">${labels.solutions}</a>
+        <a href="${raisedFloorsLink}" target="_blank" rel="noopener noreferrer">${labels.raisedFloors}</a>
+      </div>
+    </div>
 
     <a href="${designersLink}">
       ${labels.designers}
@@ -545,9 +564,16 @@
         ${labels.company}
       </a>
 
-      <a href="${solutionsLink}">
-        ${labels.solutions}
-      </a>
+      <details class="mobile-flooring-dropdown">
+        <summary>
+          ${labels.solutions}
+          <span class="flooring-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="mobile-flooring-menu">
+          <a href="${solutionsLink}">${labels.solutions}</a>
+          <a href="${raisedFloorsLink}" target="_blank" rel="noopener noreferrer">${labels.raisedFloors}</a>
+        </div>
+      </details>
 
       <a href="${designersLink}">
         ${labels.designers}
@@ -575,6 +601,55 @@
 
 </aside>
   `;
+
+
+  /* ========================================
+     FLOORING DROPDOWN (DESKTOP)
+  ======================================== */
+
+  const flooringDropdown = headerContainer.querySelector("[data-flooring-dropdown]");
+  const flooringTrigger = flooringDropdown.querySelector(".flooring-trigger");
+  const flooringMenu = flooringDropdown.querySelector(".flooring-menu");
+
+  function setFlooringOpen(open) {
+    flooringTrigger.setAttribute("aria-expanded", String(open));
+    flooringMenu.hidden = !open;
+  }
+
+  flooringDropdown.addEventListener("pointerenter", event => {
+    if (event.pointerType === "mouse") setFlooringOpen(true);
+  });
+
+  flooringDropdown.addEventListener("pointerleave", event => {
+    if (event.pointerType === "mouse" && !flooringMenu.contains(document.activeElement)) {
+      setFlooringOpen(false);
+    }
+  });
+
+  flooringTrigger.addEventListener("click", event => {
+    // Hover already opens the menu. A keyboard or touch click toggles it.
+    if (event.detail > 0 && (event.pointerType === "mouse" ||
+      (!event.pointerType && window.matchMedia("(hover: hover)").matches))) {
+      setFlooringOpen(true);
+    } else {
+      setFlooringOpen(flooringMenu.hidden);
+    }
+  });
+
+  flooringDropdown.addEventListener("focusout", event => {
+    if (!flooringDropdown.contains(event.relatedTarget)) setFlooringOpen(false);
+  });
+
+  document.addEventListener("pointerdown", event => {
+    if (!flooringDropdown.contains(event.target)) setFlooringOpen(false);
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && !flooringMenu.hidden) {
+      if (flooringDropdown.contains(document.activeElement)) flooringTrigger.focus();
+      setFlooringOpen(false);
+    }
+  });
 
 
   /* ========================================

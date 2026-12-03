@@ -3280,3 +3280,171 @@ body .material-card:focus-visible .material-title {
     top: 12px;
   }
 }
+
+/* =========================================================
+   FLOORING NAVIGATION DROPDOWN
+========================================================= */
+
+.flooring-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.flooring-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  position: relative;
+}
+
+.flooring-chevron {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform .25s ease;
+}
+
+.flooring-trigger[aria-expanded="true"] .flooring-chevron,
+.mobile-flooring-dropdown[open] .flooring-chevron {
+  transform: translateY(3px) rotate(225deg);
+}
+
+.flooring-trigger::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: .35s;
+}
+
+.flooring-trigger[aria-expanded="true"]::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.flooring-menu {
+  position: absolute;
+  top: 100%;
+  left: -12px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+  width: max-content;
+  padding: 8px;
+  margin-top: 12px;
+  color: #fff;
+  background: #090a0b;
+  border: 1px solid rgba(255, 255, 255, .14);
+  box-shadow: 0 22px 55px rgba(0, 0, 0, .38);
+}
+
+.flooring-menu[hidden] {
+  display: none;
+}
+
+/* Keep the hover area connected to the dropdown across the visual gap. */
+.flooring-menu::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: 13px;
+}
+
+.desktop-nav .flooring-menu a {
+  display: block;
+  padding: 13px 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+  transition: background-color .25s ease;
+}
+
+.desktop-nav .flooring-menu a::after {
+  content: none;
+}
+
+.desktop-nav .flooring-menu a:hover,
+.desktop-nav .flooring-menu a:focus-visible {
+  background: var(--gold);
+}
+
+.flooring-trigger:focus-visible,
+.mobile-flooring-dropdown summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* Touch navigation: tap the category to reveal the same two choices. */
+.mobile-flooring-dropdown summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  list-style: none;
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: clamp(38px, 8vw, 80px);
+  line-height: 1.18;
+  text-transform: uppercase;
+  padding: 8px 0;
+  border-bottom: 1px solid #292929;
+  cursor: pointer;
+}
+
+.mobile-flooring-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobile-flooring-dropdown .flooring-chevron {
+  width: 10px;
+  height: 10px;
+  margin-right: 5px;
+}
+
+.mobile-flooring-menu {
+  padding-left: 18px;
+  border-left: 1px solid var(--gold);
+}
+
+.mobile-menu nav .mobile-flooring-menu a {
+  display: block;
+  font-size: clamp(16px, 3.5vw, 27px);
+  line-height: 1.35;
+  padding: 12px 0;
+}
+
+@media (max-width: 1050px) {
+  .mobile-menu-inner {
+    overflow-y: auto;
+    justify-content: safe center;
+    padding-top: max(130px, 10vw);
+    padding-bottom: max(24px, 10vw);
+  }
+
+  .mobile-menu-inner > nav,
+  .mobile-menu-inner > .eyebrow {
+    flex-shrink: 0;
+  }
+}
