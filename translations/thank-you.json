@@ -1,0 +1,41 @@
+{
+  "el": {
+    "meta.title": "Ευχαριστούμε | Materia Hub",
+    "meta.description": "Το μήνυμά σας στάλθηκε επιτυχώς στη Materia Hub.",
+    "header.home": "Επιστροφή στην αρχική",
+    "hero.eyebrow": "MESSAGE RECEIVED",
+    "hero.title": "Ευχαριστούμε για<br> <span>το μήνυμά σας.</span>",
+    "hero.description": "Το αίτημά σας στάλθηκε με επιτυχία. Η ομάδα της Materia Hub θα εξετάσει τις ανάγκες του έργου σας και θα επικοινωνήσει μαζί σας το συντομότερο δυνατό.",
+    "header.logoLabel": "Materia Hub - Αρχική",
+    "actions.home": "Επιστροφή στην αρχική",
+    "actions.solutions": "Δείτε τις λύσεις μας",
+    "footer.privacy": "Πολιτική Απορρήτου",
+    "header.languageLabel": "Αλλαγή γλώσσας"
+  },
+  "en": {
+    "meta.title": "Thank You | Materia Hub",
+    "meta.description": "Your message has been successfully sent to Materia Hub.",
+    "header.home": "Back to home",
+    "hero.eyebrow": "MESSAGE RECEIVED",
+    "hero.title": "Thank you for<br> <span> your message. </span>",
+    "hero.description": "Your request has been sent successfully. The Materia Hub team will review your project requirements and get in touch with you as soon as possible.",
+    "header.logoLabel": "Materia Hub - Home",
+    "actions.home": "Back to home",
+    "actions.solutions": "Explore our solutions",
+    "footer.privacy": "Privacy Policy",
+    "header.languageLabel": "Change language"
+  },
+  "pt": {
+    "meta.title": "Obrigado | Materia Hub",
+    "meta.description": "A sua mensagem foi enviada com sucesso para a Materia Hub.",
+    "header.home": "Voltar ao início",
+    "hero.eyebrow": "MENSAGEM RECEBIDA",
+    "hero.title": "Obrigado pela<br> <span> sua mensagem. </span>",
+    "hero.description": "O seu pedido foi enviado com sucesso. A equipa da Materia Hub irá analisar os requisitos do seu projeto e entrar em contacto consigo o mais brevemente possível.",
+    "header.logoLabel": "Materia Hub - Início",
+    "actions.home": "Voltar ao início",
+    "actions.solutions": "Explorar as nossas soluções",
+    "footer.privacy": "Política de Privacidade",
+    "header.languageLabel": "Alterar idioma"
+  }
+}

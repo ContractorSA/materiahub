@@ -1,0 +1,47 @@
+{
+  "el": {
+    "meta.title": "Floor Visualizer | Materia Hub",
+    "meta.description": "Materia Hub Floor Visualizer - Explore Forbo flooring solutions.",
+    "hero.eyebrow": "FORBO FLOORING SYSTEMS",
+    "hero.title": "Visualize your <br> <span>perfect floor.</span>",
+    "hero.copy": "Εξερευνήστε τις λύσεις δαπέδων της Forbo μέσα από το interactive visualizer. Δοκιμάστε υφές, χρώματα και εφαρμογές για το επόμενο έργο σας.",
+    "tool.eyebrow": "INTERACTIVE TOOL",
+    "tool.title": "Floor Visualizer",
+    "tool.description": "Επιλέξτε χώρο, υλικό και σχεδιαστική κατεύθυνση. Δημιουργήστε μια πρώτη οπτική προσέγγιση πριν την τελική επιλογή υλικών.",
+    "consent.description": "Το εργαλείο παρέχεται από την Forbo. Αν το ανοίξετε, ενδέχεται να χρησιμοποιηθούν cookies της Forbo.",
+    "consent.load": "Φόρτωση εργαλείου στη σελίδα",
+    "consent.open": "Άνοιγμα Floor Visualizer σε νέα καρτέλα",
+    "consent.note": "Σε iPhone το εργαλείο ανοίγει απευθείας για καλύτερη λειτουργία των cookies.",
+    "tool.frameTitle": "Forbo Floor Visualizer"
+  },
+  "en": {
+    "meta.title": "Floor Visualizer | Materia Hub",
+    "meta.description": "Explore Forbo flooring solutions with the Materia Hub Floor Visualizer. Experiment with spaces, colours, textures and flooring applications.",
+    "hero.eyebrow": "FORBO FLOORING SYSTEMS",
+    "hero.title": "Visualize your <br> <span> perfect floor. </span>",
+    "hero.copy": "Explore Forbo flooring solutions through the interactive visualizer. Experiment with textures, colours and applications for your next project.",
+    "tool.eyebrow": "INTERACTIVE TOOL",
+    "tool.title": "Floor Visualizer",
+    "tool.description": "Select a space, material and design direction. Create an initial visual reference before finalising your material selection.",
+    "consent.description": "This tool is provided by Forbo. Opening it may activate Forbo cookies.",
+    "consent.load": "Load visualizer here",
+    "consent.open": "Open Floor Visualizer in new tab",
+    "consent.note": "On iPhone, opening the tool directly avoids third-party cookie restrictions.",
+    "tool.frameTitle": "Forbo Floor Visualizer"
+  },
+  "pt": {
+    "meta.title": "Visualizador de Pavimentos | Materia Hub",
+    "meta.description": "Explore as soluções de pavimentos Forbo com o Visualizador de Pavimentos da Materia Hub. Experimente espaços, cores, texturas e diferentes aplicações de pavimento.",
+    "hero.eyebrow": "FORBO FLOORING SYSTEMS",
+    "hero.title": "Visualize o seu <br> <span> pavimento ideal. </span>",
+    "hero.copy": "Explore as soluções de pavimentos Forbo através do visualizador interativo. Experimente texturas, cores e aplicações para o seu próximo projeto.",
+    "tool.eyebrow": "FERRAMENTA INTERATIVA",
+    "tool.title": "Visualizador de Pavimentos",
+    "tool.description": "Selecione um espaço, um material e uma direção de design. Crie uma referência visual inicial antes de finalizar a seleção dos materiais.",
+    "consent.description": "Esta ferramenta é disponibilizada pela Forbo. Ao abri-la, poderão ser utilizados cookies da Forbo.",
+    "consent.load": "Carregar visualizador nesta página",
+    "consent.open": "Abrir Floor Visualizer num novo separador",
+    "consent.note": "No iPhone, a abertura direta evita restrições de cookies de terceiros.",
+    "tool.frameTitle": "Forbo Floor Visualizer"
+  }
+}
