@@ -1,23 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="el">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="/favicon.png">
-<meta name="description" content="Materia Hub Floor Visualizer - Explore Forbo flooring solutions." />
+<meta name="description" content="Materia Hub Floor Visualizer - Explore Forbo flooring solutions." data-i18n-content="meta.description">
 
-<title>Floor Visualizer | Materia Hub</title>
+<title data-i18n="meta.title">Floor Visualizer | Materia Hub</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="/styles.css">
 
-<script defer src="header.js"></script>
-<script defer src="footer.js?v=mh-consent-20261112-2"></script>
-<script defer src="script.js?v=mh-consent-20261112-2"></script>
+<script defer src="/translations/floorvisualizer.js"></script><script defer src="/language.js"></script><script defer src="/header.js"></script>
+<script defer src="/footer.js?v=mh-consent-20261112-2"></script>
+<script defer src="/script.js?v=mh-consent-20261112-2"></script>
 
 <style>
 
@@ -188,21 +188,21 @@ color:#555;
 
 
 
-<main>
+<main id="top">
 
 
-<section class="visualizer-hero">
+<section class="visualizer-hero" aria-labelledby="visualizer-title">
 
 
 <div class="container visualizer-content">
 
 
-<p class="eyebrow">
+<p class="eyebrow" data-i18n="hero.eyebrow">
 FORBO FLOORING SYSTEMS
 </p>
 
 
-<h1 class="visualizer-title">
+<h1 class="visualizer-title" data-i18n="hero.title" id="visualizer-title">
 
 Visualize your
 <br>
@@ -212,7 +212,7 @@ Visualize your
 </h1>
 
 
-<p class="visualizer-copy">
+<p class="visualizer-copy" data-i18n="hero.copy">
 
 Εξερευνήστε τις λύσεις δαπέδων της Forbo μέσα από το interactive visualizer.
 Δοκιμάστε υφές, χρώματα και εφαρμογές για το επόμενο έργο σας.
@@ -240,12 +240,12 @@ Visualize your
 
 <div>
 
-<p class="eyebrow dark">
+<p class="eyebrow dark" data-i18n="tool.eyebrow">
 INTERACTIVE TOOL
 </p>
 
 
-<h2>
+<h2 data-i18n="tool.title">
 Floor Visualizer
 </h2>
 
@@ -253,7 +253,7 @@ Floor Visualizer
 </div>
 
 
-<p>
+<p data-i18n="tool.description">
 
 Επιλέξτε χώρο, υλικό και σχεδιαστική κατεύθυνση.
 Δημιουργήστε μια πρώτη οπτική προσέγγιση πριν την τελική επιλογή υλικών.
@@ -271,12 +271,12 @@ Floor Visualizer
 
 
 <div class="mh-forbo-gate" id="mh-forbo-gate">
-  <p>Το εργαλείο παρέχεται από την Forbo. Αν το ανοίξετε, ενδέχεται να χρησιμοποιηθούν cookies της Forbo.</p>
-  <button type="button" class="mh-forbo-action mh-forbo-load" id="mh-forbo-load">Φόρτωση εργαλείου στη σελίδα</button>
-  <a class="mh-forbo-action mh-forbo-open" href="https://forbo-business.esignserver3.com/gallery.do" target="_blank" rel="noopener noreferrer">Άνοιγμα Floor Visualizer σε νέα καρτέλα</a>
-  <small>Σε iPhone το εργαλείο ανοίγει απευθείας για καλύτερη λειτουργία των cookies.</small>
+  <p data-i18n="consent.description">Το εργαλείο παρέχεται από την Forbo. Αν το ανοίξετε, ενδέχεται να χρησιμοποιηθούν cookies της Forbo.</p>
+  <button type="button" class="mh-forbo-action mh-forbo-load" id="mh-forbo-load" data-i18n="consent.load">Φόρτωση εργαλείου στη σελίδα</button>
+  <a class="mh-forbo-action mh-forbo-open" href="https://forbo-business.esignserver3.com/gallery.do" target="_blank" rel="noopener noreferrer" data-i18n="consent.open">Άνοιγμα Floor Visualizer σε νέα καρτέλα</a>
+  <small data-i18n="consent.note">Σε iPhone το εργαλείο ανοίγει απευθείας για καλύτερη λειτουργία των cookies.</small>
 </div>
-<iframe data-forbo-src="https://forbo-business.esignserver3.com/gallery.do" title="Forbo Floor Visualizer" loading="lazy" allowfullscreen style="display:none"></iframe>
+<iframe data-forbo-src="https://forbo-business.esignserver3.com/gallery.do" title="Forbo Floor Visualizer" loading="lazy" allowfullscreen style="display:none" data-i18n-title="tool.frameTitle"></iframe>
 
 
 </div>
@@ -298,7 +298,7 @@ Floor Visualizer
 
 <div id="site-footer"></div>
 
-<script defer src="cookies.js?v=mh-consent-20261112-2"></script>
+<script defer src="/cookies.js?v=mh-consent-20261112-2"></script>
 
 
 

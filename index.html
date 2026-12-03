@@ -4,15 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" type="image/png" href="/favicon.png">
-  <meta name="description" content="Materia Hub - Premium flooring solutions, specification and project support." />
-  <title>Materia Hub | Premium Flooring Solutions</title>
+  <meta name="description" content="Materia Hub - Premium flooring solutions, specification and project support." data-i18n-content="meta.description" />
+  <title data-i18n="meta.title">Materia Hub | Premium Flooring Solutions</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
-<script defer src="header.js"></script>
-<script defer src="footer.js?v=mh-consent-20261112-2"></script>
-<script defer src="script.js?v=mh-consent-20261112-2"></script>
+  <link rel="stylesheet" href="/styles.css" />
+
+  <script defer src="/translations/index.js"></script>
+  <script defer src="/language.js"></script>
+<script defer src="/header.js"></script>
+<script defer src="/footer.js?v=mh-consent-20261112-2"></script>
+<script defer src="/script.js?v=mh-consent-20261112-2"></script>
 
 
 
@@ -56,16 +59,16 @@
     muted
     loop
     playsinline
-    poster="images/hero.jpg"
+    poster="/images/hero.jpg"
     aria-hidden="true"
   >
-    <source src="images/hero.mp4" type="video/mp4">
+    <source src="/images/hero.mp4" type="video/mp4">
   </video>
 
   <div class="hero-overlay"></div>
 
   <div class="hero-content container">
-    <p class="eyebrow reveal">
+    <p class="eyebrow reveal" data-i18n="eyebrow.text">
       SPECIFICATION · MATERIALS · PROJECT SUPPORT
     </p>
 
@@ -75,24 +78,24 @@
   <span id="hero-typing-text" class="hero-typing-line">architecture.</span>
 </h1>
 
-    <p class="hero-copy reveal reveal-delay-2">
+    <p class="hero-copy reveal reveal-delay-2" data-i18n="hero-copy.text">
       Ολοκληρωμένες λύσεις επαγγελματικών δαπέδων και υλικών υψηλών
       προδιαγραφών για σύγχρονα κτίρια.
     </p>
 
     <div class="hero-actions reveal reveal-delay-2">
-      <a class="button button-gold" href="#solutions">
+      <a class="button button-gold" href="#solutions" data-i18n="button.text">
         Ανακαλύψτε τις λύσεις
       </a>
 
-      <a class="button button-ghost" href="#contact">
+      <a class="button button-ghost" href="#contact" data-i18n="button.text.2">
         Συζητήστε το έργο σας
       </a>
     </div>
   </div>
 
   <a class="scroll-cue" href="#about">
-    <span>SCROLL</span><i></i>
+    <span data-i18n="span.text">SCROLL</span><i></i>
   </a>
 
 </section>
@@ -108,14 +111,14 @@
   id="about"
 >
       <div class="container split-intro">
-        <div class="reveal"><p class="eyebrow dark">ΠΟΙΟΙ ΕΙΜΑΣΤΕ</p><span class="gold-line"></span></div>
+        <div class="reveal"><p class="eyebrow dark" data-i18n="about.eyebrow.text">ΠΟΙΟΙ ΕΙΜΑΣΤΕ</p><span class="gold-line"></span></div>
         <div>
-          <h2 class="section-title reveal">Ο συνεργάτης προδιαγραφών και υποστήριξης κάθε απαιτητικού έργου.</h2>
-          <p class="large-copy reveal reveal-delay-1">Συνδυάζουμε τεχνική γνώση, εμπειρία στην αγορά και εξατομικευμένη υποστήριξη, βοηθώντας αρχιτέκτονες, μελετητές, κατασκευαστικές εταιρείες και οργανισμούς να επιλέξουν τη σωστή λύση για κάθε χώρο.</p>
+          <h2 class="section-title reveal" data-i18n="about.section-title.text">Ο συνεργάτης προδιαγραφών και υποστήριξης κάθε απαιτητικού έργου.</h2>
+          <p class="large-copy reveal reveal-delay-1" data-i18n="about.large-copy.text">Συνδυάζουμε τεχνική γνώση, εμπειρία στην αγορά και εξατομικευμένη υποστήριξη, βοηθώντας αρχιτέκτονες, μελετητές, κατασκευαστικές εταιρείες και οργανισμούς να επιλέξουν τη σωστή λύση για κάθε χώρο.</p>
           <div class="stats reveal reveal-delay-2">
-            <div><strong data-count="15">0</strong><span>+ χρόνια εμπειρίας</span></div>
-            <div><strong data-count="100">0</strong><span>+ έργα σε Ελλάδα & εξωτερικό</span></div>
-            <div><strong>1</strong><span>στόχος: η ποιότητα</span></div>
+            <div><strong data-count="15">0</strong><span data-i18n="about.span.text">+ χρόνια εμπειρίας</span></div>
+            <div><strong data-count="100">0</strong><span data-i18n="about.span.text.2">+ έργα σε Ελλάδα & εξωτερικό</span></div>
+            <div><strong>1</strong><span data-i18n="about.span.text.3">στόχος: η ποιότητα</span></div>
           </div>
         </div>
       </div>
@@ -125,7 +128,7 @@
 
 <section
   class="value-strip reveal-from-left"
-  aria-label="Βασικές αξίες"
+  aria-label="Βασικές αξίες" data-i18n-aria-label="value-strip.aria-label"
 >
   <div class="container value-grid">
 
@@ -140,8 +143,8 @@
       </div>
 
       <span>01</span>
-      <h3>Τεχνική αξιοπιστία</h3>
-      <p>Λύσεις που βασίζονται σε τεκμηριωμένες προδιαγραφές.</p>
+      <h3 data-i18n="h3.text">Τεχνική αξιοπιστία</h3>
+      <p data-i18n="p.text">Λύσεις που βασίζονται σε τεκμηριωμένες προδιαγραφές.</p>
     </article>
 
     <article class="reveal reveal-delay-1">
@@ -156,8 +159,8 @@
       </div>
 
       <span>02</span>
-      <h3>Υψηλή αισθητική</h3>
-      <p>Υλικά που ενισχύουν την ταυτότητα κάθε χώρου.</p>
+      <h3 data-i18n="h3.text.2">Υψηλή αισθητική</h3>
+      <p data-i18n="p.text.2">Υλικά που ενισχύουν την ταυτότητα κάθε χώρου.</p>
     </article>
 
     <article class="reveal reveal-delay-2">
@@ -171,8 +174,8 @@
       </div>
 
       <span>03</span>
-      <h3>Βιώσιμη επιλογή</h3>
-      <p>Σεβασμός στον άνθρωπο και στο περιβάλλον.</p>
+      <h3 data-i18n="h3.text.3">Βιώσιμη επιλογή</h3>
+      <p data-i18n="p.text.3">Σεβασμός στον άνθρωπο και στο περιβάλλον.</p>
     </article>
 
     <article class="reveal reveal-delay-2">
@@ -192,8 +195,8 @@
       </div>
 
       <span>04</span>
-      <h3>Υποστήριξη έργου</h3>
-      <p>Παρουσία και συντονισμός σε κάθε στάδιο.</p>
+      <h3 data-i18n="h3.text.4">Υποστήριξη έργου</h3>
+      <p data-i18n="p.text.4">Παρουσία και συντονισμός σε κάθε στάδιο.</p>
     </article>
 
   </div>
@@ -212,13 +215,13 @@
     <!-- LEFT MENU -->
     <aside class="mh-offers__sidebar">
 
-      <p class="mh-offers__eyebrow">
+      <p class="mh-offers__eyebrow" data-i18n="solutions.mh-offers-eyebrow.text">
         ΤΙ ΠΡΟΣΦΕΡΟΥΜΕ
       </p>
 
       <h2
         class="mh-offers__title"
-        id="mh-offers-title"
+        id="mh-offers-title" data-i18n="mh-offers-title.mh-offers-title.text"
       >
         Προϊόντα
       </h2>
@@ -227,7 +230,7 @@
       <div
         class="mh-offers__tabs"
         role="tablist"
-        aria-label="Κατηγορίες προϊόντων"
+        aria-label="Κατηγορίες προϊόντων" data-i18n-aria-label="solutions.mh-offers-tabs.aria-label"
       >
 
         <!-- FLOORING -->
@@ -251,7 +254,7 @@
             <path d="M9 24h30"></path>
           </svg>
 
-          <span>Δάπεδα</span>
+          <span data-i18n="offer-tab-flooring.span.text">Δάπεδα</span>
 
         </button>
 
@@ -339,7 +342,7 @@
 
           <span class="mh-offers__media">
             <img
-              src="images/solution-luxury-vinyl.webp"
+              src="/images/solution-luxury-vinyl.webp"
               alt="Luxury Vinyl Tiles"
               loading="lazy"
             >
@@ -362,7 +365,7 @@
 
           <span class="mh-offers__media">
             <img
-              src="images/solution-flotex.webp"
+              src="/images/solution-flotex.webp"
               alt="Flotex Flooring"
               loading="lazy"
             >
@@ -385,7 +388,7 @@
 
           <span class="mh-offers__media">
             <img
-              src="images/solution-carpet-tiles.webp"
+              src="/images/solution-carpet-tiles.webp"
               alt="Carpet Tiles"
               loading="lazy"
             >
@@ -399,9 +402,9 @@
         </a>
 <a
   class="mh-offers__view-all"
-  href="solutions.html"
+  href="/solutions.html"
 >
-  <span>Δείτε όλες τις λύσεις δαπέδων</span>
+  <span data-i18n="offer-panel-flooring.span.text">Δείτε όλες τις λύσεις δαπέδων</span>
   <i aria-hidden="true">↗</i>
 </a>
       </div>
@@ -429,7 +432,7 @@
 
           <span class="mh-offers__media">
             <img
-              src="images/designers/sibu.webp"
+              src="/images/designers/sibu.webp"
               alt="SIBU DESIGN"
               loading="lazy"
             >
@@ -452,7 +455,7 @@
 
           <span class="mh-offers__media">
             <img
-              src="images/designers/organoid.webp"
+              src="/images/designers/organoid.webp"
               alt="ORGANOID"
               loading="lazy"
             >
@@ -475,7 +478,7 @@
 
           <span class="mh-offers__media">
             <img
-              src="images/designers/metalmesh.webp"
+              src="/images/designers/metalmesh.webp"
               alt="METAL MESH"
               loading="lazy"
             >
@@ -489,9 +492,9 @@
         </a>
 <a
   class="mh-offers__view-all"
-  href="designers.html"
+  href="/designers.html"
 >
-  <span>Δείτε όλες τις συλλογές Designers</span>
+  <span data-i18n="offer-panel-designers.span.text">Δείτε όλες τις συλλογές Designers</span>
   <i aria-hidden="true">↗</i>
 </a>
       </div>
@@ -512,12 +515,12 @@
 
         <a
           class="mh-offers__card mh-offers__card--tall"
-          href="pods.html#pod-one"
+          href="/pods.html#pod-one"
         >
 
           <span class="mh-offers__media">
             <img
-              src="images/pods/pod-one-main.webp"
+              src="/images/pods/pod-one-main.webp"
               alt="Pod for One"
               loading="lazy"
             >
@@ -533,12 +536,12 @@
 
         <a
           class="mh-offers__card mh-offers__card--medium"
-          href="pods.html#pod-two"
+          href="/pods.html#pod-two"
         >
 
           <span class="mh-offers__media">
             <img
-              src="images/pods/pod-two-main.webp"
+              src="/images/pods/pod-two-main.webp"
               alt="Pod for Two"
               loading="lazy"
             >
@@ -554,12 +557,12 @@
 
         <a
           class="mh-offers__card mh-offers__card--wide"
-          href="pods.html#pod-four"
+          href="/pods.html#pod-four"
         >
 
           <span class="mh-offers__media">
             <img
-              src="images/pods/pod-four-main.webp"
+              src="/images/pods/pod-four-main.webp"
               alt="Pod for Four"
               loading="lazy"
             >
@@ -586,79 +589,79 @@
     
 
     <section class="spaces">
-      <div class="spaces-media media-placeholder" data-parallax data-image="images/forest-path.webp"></div>
+      <div class="spaces-media media-placeholder" data-parallax data-image="/images/forest-path.webp"></div>
       <div class="spaces-overlay"></div>
       <div class="container spaces-content">
-        <p class="eyebrow reveal">SOLUTIONS BY SPACE</p>
-        <h2 class="display-small reveal reveal-delay-1">Η σωστή λύση<br>για κάθε περιβάλλον.</h2>
-        <div class="space-tags reveal reveal-delay-2"><span>Offices</span><span>Banking</span><span>Healthcare</span><span>Education</span><span>Hospitality</span><span>Retail</span><span>Public Buildings</span></div>
+        <p class="eyebrow reveal" data-i18n="eyebrow.text.2">SOLUTIONS BY SPACE</p>
+        <h2 class="display-small reveal reveal-delay-1" data-i18n="display-small.text">Η σωστή λύση<br>για κάθε περιβάλλον.</h2>
+        <div class="space-tags reveal reveal-delay-2"><span data-i18n="span.text.2">Offices</span><span data-i18n="span.text.3">Banking</span><span data-i18n="span.text.4">Healthcare</span><span data-i18n="span.text.5">Education</span><span data-i18n="span.text.6">Hospitality</span><span data-i18n="span.text.7">Retail</span><span data-i18n="span.text.8">Public Buildings</span></div>
       </div>
     </section>
 
     <section class="featured-project section-pad" id="project">
       <div class="container">
-        <div class="project-kicker reveal"><span>ΕΡΓΟ</span><span>RENTIS · ATTICA</span></div>
+        <div class="project-kicker reveal"><span data-i18n="project.span.text">ΕΡΓΟ</span><span data-i18n="project.span.text.2">RENTIS · ATTICA</span></div>
         <div class="project-layout">
           <div class="project-copy">
-            <p class="eyebrow dark reveal">ΒΙΩΣΙΜΕΣ ΛΥΣΕΙΣ ΓΙΑ ΚΑΘΕ ΧΩΡΟ</p>
-            <h2 class="section-title reveal reveal-delay-1">Ένα νέο σημείο αναφοράς για την Αττική.</h2>
-            <p class="large-copy reveal reveal-delay-2">Για την ανάπλαση του πρώην εργοστασίου ΠΙΤΣΟΣ, προτείνονται ολοκληρωμένες λύσεις δαπέδων σχεδιασμένες για υψηλή κυκλοφορία, ακουστική άνεση, γρήγορη εφαρμογή και βιώσιμη λειτουργία.</p>
-            <ul class="check-list reveal reveal-delay-2"><li>Commercial areas & supermarkets</li><li>Restaurants & food hall</li><li>Public corridors</li><li>Cultural and public spaces</li></ul>
+            <p class="eyebrow dark reveal" data-i18n="project.eyebrow.text">ΒΙΩΣΙΜΕΣ ΛΥΣΕΙΣ ΓΙΑ ΚΑΘΕ ΧΩΡΟ</p>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="project.section-title.text">Ένα νέο σημείο αναφοράς για την Αττική.</h2>
+            <p class="large-copy reveal reveal-delay-2" data-i18n="project.large-copy.text">Για την ανάπλαση του πρώην εργοστασίου ΠΙΤΣΟΣ, προτείνονται ολοκληρωμένες λύσεις δαπέδων σχεδιασμένες για υψηλή κυκλοφορία, ακουστική άνεση, γρήγορη εφαρμογή και βιώσιμη λειτουργία.</p>
+            <ul class="check-list reveal reveal-delay-2"><li data-i18n="project.li.text">Commercial areas & supermarkets</li><li data-i18n="project.li.text.2">Restaurants & food hall</li><li data-i18n="project.li.text.3">Public corridors</li><li data-i18n="project.li.text.4">Cultural and public spaces</li></ul>
            
           </div>
-          <div class="project-image media-placeholder reveal reveal-delay-1" data-image="images/featured.webp"></div>
+          <div class="project-image media-placeholder reveal reveal-delay-1" data-image="/images/featured.webp"></div>
         </div>
       </div>
     </section>
 
     <section class="support section-pad" id="support">
       <div class="container support-grid">
-        <div class="support-visual media-placeholder reveal" data-image="images/support.webp"></div>
+        <div class="support-visual media-placeholder reveal" data-image="/images/support.webp"></div>
         <div>
-          <p class="eyebrow dark reveal">ΓΙΑΤΙ MATERIA HUB</p>
-          <h2 class="section-title reveal">Support beyond materials.</h2>
+          <p class="eyebrow dark reveal" data-i18n="support.eyebrow.text">ΓΙΑΤΙ MATERIA HUB</p>
+          <h2 class="section-title reveal" data-i18n="support.section-title.text">Support beyond materials.</h2>
           <div class="accordion reveal reveal-delay-1" data-accordion>
-            <article class="accordion-item is-open"><button type="button" aria-expanded="true"><span><b>01</b> Technical specification</span><i></i></button><div class="accordion-panel"><div><p>Προδιαγραφές υλικών, τεχνικές λεπτομέρειες εφαρμογής και υποστήριξη μελετών και BIM.</p></div></div></article>
-            <article class="accordion-item"><button type="button" aria-expanded="false"><span><b>02</b> Samples & mock-ups</span><i></i></button><div class="accordion-panel"><div><p>Δείγματα και mock-ups που βοηθούν τη μελετητική ομάδα να αξιολογήσει υφή, χρώμα και απόδοση.</p></div></div></article>
-            <article class="accordion-item"><button type="button" aria-expanded="false"><span><b>03</b> Value engineering</span><i></i></button><div class="accordion-panel"><div><p>Εναλλακτικές λύσεις που εξισορροπούν τεχνική απόδοση, αισθητική και συνολικό κόστος κύκλου ζωής.</p></div></div></article>
-            <article class="accordion-item"><button type="button" aria-expanded="false"><span><b>04</b> Installation support</span><i></i></button><div class="accordion-panel"><div><p>Συντονισμός εφαρμογής, τεχνική εκπαίδευση και υποστήριξη μετά την παράδοση.</p></div></div></article>
+            <article class="accordion-item is-open"><button type="button" aria-expanded="true"><span data-i18n="support.span.text"><b>01</b> Technical specification</span><i></i></button><div class="accordion-panel"><div><p data-i18n="support.p.text">Προδιαγραφές υλικών, τεχνικές λεπτομέρειες εφαρμογής και υποστήριξη μελετών και BIM.</p></div></div></article>
+            <article class="accordion-item"><button type="button" aria-expanded="false"><span data-i18n="support.span.text.2"><b>02</b> Samples & mock-ups</span><i></i></button><div class="accordion-panel"><div><p data-i18n="support.p.text.2">Δείγματα και mock-ups που βοηθούν τη μελετητική ομάδα να αξιολογήσει υφή, χρώμα και απόδοση.</p></div></div></article>
+            <article class="accordion-item"><button type="button" aria-expanded="false"><span data-i18n="support.span.text.3"><b>03</b> Value engineering</span><i></i></button><div class="accordion-panel"><div><p data-i18n="support.p.text.3">Εναλλακτικές λύσεις που εξισορροπούν τεχνική απόδοση, αισθητική και συνολικό κόστος κύκλου ζωής.</p></div></div></article>
+            <article class="accordion-item"><button type="button" aria-expanded="false"><span data-i18n="support.span.text.4"><b>04</b> Installation support</span><i></i></button><div class="accordion-panel"><div><p data-i18n="support.p.text.4">Συντονισμός εφαρμογής, τεχνική εκπαίδευση και υποστήριξη μετά την παράδοση.</p></div></div></article>
           </div>
         </div>
       </div>
     </section>
 
     <section class="sustainability" id="sustainability">
-      <div class="sustainability-image media-placeholder" data-image="images/sustainability.webp"></div>
+      <div class="sustainability-image media-placeholder" data-image="/images/sustainability.webp"></div>
       <div class="sustainability-copy">
-        <p class="eyebrow reveal">ΒΙΩΣΙΜΟΤΗΤΑ</p>
-        <h2 class="section-title reveal reveal-delay-1">Designed for BREEAM & LEED projects.</h2>
-        <div class="sustainability-list reveal reveal-delay-2"><span>Low VOC</span><span>Indoor air quality</span><span>Circular economy</span><span>Recyclable materials</span><span>EPD documentation</span><span>Responsible manufacturing</span></div>
+        <p class="eyebrow reveal" data-i18n="sustainability.eyebrow.text">ΒΙΩΣΙΜΟΤΗΤΑ</p>
+        <h2 class="section-title reveal reveal-delay-1" data-i18n="sustainability.section-title.text">Designed for BREEAM & LEED projects.</h2>
+        <div class="sustainability-list reveal reveal-delay-2"><span data-i18n="sustainability.span.text">Low VOC</span><span data-i18n="sustainability.span.text.2">Indoor air quality</span><span data-i18n="sustainability.span.text.3">Circular economy</span><span data-i18n="sustainability.span.text.4">Recyclable materials</span><span data-i18n="sustainability.span.text.5">EPD documentation</span><span data-i18n="sustainability.span.text.6">Responsible manufacturing</span></div>
       </div>
     </section>
 
     <section class="partner section-pad">
       <div class="container partner-grid">
-        <div><p class="eyebrow dark reveal">ΔΙΕΘΝΗΣ ΕΞΕΙΔΙΚΕΥΣΗ ΣΤΙΣ ΛΥΣΕΙΣ ΔΑΠΕΔΩΝ</p><h2 class="section-title reveal">Forbo Flooring Systems.</h2><p class="large-copy reveal reveal-delay-1">Περισσότερα από 100 χρόνια εμπειρίας, παρουσία σε πάνω από 60 χώρες, 13 εργοστάσια και περισσότερα από 5.000 προϊόντα.</p></div>
+        <div><p class="eyebrow dark reveal" data-i18n="eyebrow.text.3">ΔΙΕΘΝΗΣ ΕΞΕΙΔΙΚΕΥΣΗ ΣΤΙΣ ΛΥΣΕΙΣ ΔΑΠΕΔΩΝ</p><h2 class="section-title reveal">Forbo Flooring Systems.</h2><p class="large-copy reveal reveal-delay-1" data-i18n="large-copy.text">Περισσότερα από 100 χρόνια εμπειρίας, παρουσία σε πάνω από 60 χώρες, 13 εργοστάσια και περισσότερα από 5.000 προϊόντα.</p></div>
 
 <div class="partner-numbers reveal reveal-delay-2">
   <div>
     <strong data-count="100" data-suffix="+">0</strong>
-    <span>χρόνια εμπειρίας</span>
+    <span data-i18n="span.text.9">χρόνια εμπειρίας</span>
   </div>
 
   <div>
     <strong data-count="60" data-suffix="+">0</strong>
-    <span>χώρες</span>
+    <span data-i18n="span.text.10">χώρες</span>
   </div>
 
   <div>
     <strong data-count="13">0</strong>
-    <span>εργοστάσια</span>
+    <span data-i18n="span.text.11">εργοστάσια</span>
   </div>
 
   <div>
     <strong data-count="5000" data-suffix="+">0</strong>
-    <span>προϊόντα</span>
+    <span data-i18n="span.text.12">προϊόντα</span>
   </div>
 </div>
 
@@ -692,7 +695,7 @@
       rgba(5, 5, 6, 0.9) 45%,
       rgba(5, 5, 6, 0.66) 100%
     ),
-    url("images/contact.webp") center / cover no-repeat;
+    url("/images/contact.webp") center / cover no-repeat;
 
   background-attachment: scroll, fixed;
 }
@@ -961,7 +964,7 @@
             rgba(5, 5, 6, 0.88),
             rgba(5, 5, 6, 0.94)
           ),
-          url("images/contact.webp") center / cover no-repeat;
+          url("/images/contact.webp") center / cover no-repeat;
       }
       background-attachment: scroll, scroll;
 
@@ -998,16 +1001,16 @@
   <div class="mh-contact-inner">
 
     <div class="mh-contact-copy">
-      <p class="mh-contact-eyebrow">
+      <p class="mh-contact-eyebrow" data-i18n="contact.mh-contact-eyebrow.text">
         ΜΑΖΙ ΔΗΜΙΟΥΡΓΟΥΜΕ ΚΑΛΥΤΕΡΟΥΣ ΧΩΡΟΥΣ
       </p>
 
-      <h2 class="mh-contact-title">
+      <h2 class="mh-contact-title" data-i18n="contact.mh-contact-title.text">
         Μοιραστείτε το έργο σας.<br>
         <span>Ας δημιουργήσουμε κάτι ξεχωριστό.</span>
       </h2>
 
-      <p class="mh-contact-description">
+      <p class="mh-contact-description" data-i18n="contact.mh-contact-description.text">
         Επικοινωνήστε μαζί μας για τεχνικές προδιαγραφές, δείγματα,
         προτάσεις υλικών και υποστήριξη του έργου σας.
       </p>
@@ -1068,15 +1071,15 @@
   >
 
   <div class="mh-form-heading">
-    <strong>PROJECT ENQUIRY</strong>
-    <p>Πείτε μας λίγα λόγια για το έργο σας.</p>
-    <p style="margin-top:10px;font-size:12px;color:rgba(255,255,255,.55);">
+    <strong data-i18n="contact.strong.text">PROJECT ENQUIRY</strong>
+    <p data-i18n="contact.p.text">Πείτε μας λίγα λόγια για το έργο σας.</p>
+    <p style="margin-top:10px;font-size:12px;color:rgba(255,255,255,.55);" data-i18n="contact.p.text.2">
       * Υποχρεωτικό πεδίο
     </p>
   </div>
 
   <div class="mh-form-field">
-    <label for="mh-name">
+    <label for="mh-name" data-i18n="contact.label.text">
       Ονοματεπώνυμο <span style="color:#8c131b">*</span>
     </label>
 
@@ -1088,7 +1091,7 @@
   autocomplete="name"
   minlength="2"
   maxlength="100"
-  required
+  required data-i18n-placeholder="mh-name.mh-name.placeholder" data-i18n-name="mh-name.mh-name.name"
 >
   </div>
 
@@ -1106,12 +1109,12 @@
   placeholder="name@company.gr"
   autocomplete="email"
   maxlength="150"
-  required
+  required data-i18n-placeholder="mh-email.mh-email.placeholder"
 >
     </div>
 
     <div class="mh-form-field">
-      <label for="mh-phone">Τηλέφωνο</label>
+      <label for="mh-phone" data-i18n="contact.label.text.2">Τηλέφωνο</label>
 
 <input
   id="mh-phone"
@@ -1119,14 +1122,14 @@
   type="tel"
   placeholder="+30"
   autocomplete="tel"
-  maxlength="30"
+  maxlength="30" data-i18n-placeholder="mh-phone.mh-phone.placeholder" data-i18n-name="mh-phone.mh-phone.name"
 >
     </div>
 
   </div>
 
   <div class="mh-form-field">
-    <label for="mh-company">Εταιρεία / Οργανισμός</label>
+    <label for="mh-company" data-i18n="contact.label.text.3">Εταιρεία / Οργανισμός</label>
 
 <input
   id="mh-company"
@@ -1134,12 +1137,12 @@
   type="text"
   placeholder="Προαιρετικό"
   autocomplete="organization"
-  maxlength="150"
+  maxlength="150" data-i18n-placeholder="mh-company.mh-company.placeholder" data-i18n-name="mh-company.mh-company.name"
 >
   </div>
 
   <div class="mh-form-field">
-    <label for="mh-message">
+    <label for="mh-message" data-i18n="contact.label.text.4">
       Μήνυμα <span style="color:#8c131b">*</span>
     </label>
 
@@ -1149,7 +1152,7 @@
   placeholder="Περιγράψτε σύντομα το έργο ή τις ανάγκες σας..."
   minlength="10"
   maxlength="3000"
-  required
+  required data-i18n-placeholder="mh-message.mh-message.placeholder" data-i18n-name="mh-message.mh-message.name"
 ></textarea>
   </div>
 
@@ -1161,14 +1164,14 @@
       required
     >
 
-    <span>
+    <span data-i18n="contact.span.text">
       Συμφωνώ με την επεξεργασία των στοιχείων μου σύμφωνα με την
-      <a href="privacy-policy.html">Πολιτική Απορρήτου</a>.
+      <a href="/privacy-policy.html">Πολιτική Απορρήτου</a>.
     </span>
   </label>
 
   <button class="mh-contact-submit" type="submit">
-    <span>Αποστολή μηνύματος</span>
+    <span data-i18n="contact.span.text.2">Αποστολή μηνύματος</span>
     <span class="mh-arrow" aria-hidden="true">↗</span>
   </button>
 
@@ -1180,7 +1183,7 @@
 
  <div id="site-footer"></div>
 
-<script defer src="cookies.js?v=mh-consent-20261112-2"></script>
+<script defer src="/cookies.js?v=mh-consent-20261112-2"></script>
 
 
 

@@ -10,27 +10,7 @@ $$('[data-image]').forEach(el => {
 window.addEventListener('load',()=>setTimeout(()=>$('.page-loader')?.classList.add('is-hidden'),220));
 
 
-const header = $('[data-header]');
-const topbar = $('[data-topbar]');
-
-const updateHeader = () => {
-  const isScrolled = scrollY > 35;
-
-  header?.classList.toggle('is-scrolled', isScrolled);
-  topbar?.classList.toggle('is-scrolled', isScrolled);
-};
-
-updateHeader();
-
-addEventListener('scroll', updateHeader, {
-  passive: true
-});
-
-
-
-
-const menuButton=$('[data-menu-button]'),mobileMenu=$('[data-mobile-menu]');function toggleMenu(force){const open=force??!mobileMenu.classList.contains('is-open');mobileMenu.classList.toggle('is-open',open);mobileMenu.setAttribute('aria-hidden',String(!open));menuButton.setAttribute('aria-expanded',String(open));document.body.classList.toggle('menu-open',open)}menuButton?.addEventListener('click',()=>toggleMenu());$$('a',mobileMenu).forEach(a=>a.addEventListener('click',()=>toggleMenu(false)));
-
+/* Header, mobile navigation and scroll state are managed by header.js. */
 
 const revealObserver = new IntersectionObserver(
   (entries, observer) => {
@@ -201,13 +181,13 @@ const countObserver = new IntersectionObserver(
         const currentValue = Math.floor(target * easedProgress);
 
         element.textContent =
-          currentValue.toLocaleString('el-GR') + suffix;
+          currentValue.toLocaleString(document.documentElement.lang) + suffix;
 
         if (progress < 1) {
           requestAnimationFrame(updateCount);
         } else {
           element.textContent =
-            target.toLocaleString('el-GR') + suffix;
+            target.toLocaleString(document.documentElement.lang) + suffix;
         }
       }
 

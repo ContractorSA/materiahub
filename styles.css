@@ -1891,13 +1891,13 @@ border-bottom-color: rgba(9, 10, 11, 0.22);
 }
 
 
-.language-menu a[aria-current="page"] {
+.language-menu a[aria-current="true"] {
   color: #fff;
   background: rgba(140, 19, 27, 0.20);
 }
 
 
-.language-menu a[aria-current="page"]::after {
+.language-menu a[aria-current="true"]::after {
   content: "✓";
 
   margin-left: auto;

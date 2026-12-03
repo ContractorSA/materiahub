@@ -236,6 +236,42 @@
     removeAnalyticsCookies();
   }
 
+  const COPY = {
+    el: {
+      title: 'Ρυθμίσεις cookies',
+      description: 'Χρησιμοποιούμε απαραίτητα μέσα αποθήκευσης και, μόνο με τη συγκατάθεσή σας, Google Analytics 4 για στατιστικά επισκεψιμότητας.',
+      accept: 'Αποδοχή στατιστικών', reject: 'Μόνο απαραίτητα', policy: 'Πολιτική Cookies'
+    },
+    en: {
+      title: 'Cookie settings',
+      description: 'We use essential storage technologies and, only with your consent, Google Analytics 4 for website traffic statistics.',
+      accept: 'Accept analytics', reject: 'Essential only', policy: 'Cookie Policy'
+    },
+    pt: {
+      title: 'Definições de cookies',
+      description: 'Utilizamos tecnologias de armazenamento essenciais e, apenas com o seu consentimento, o Google Analytics 4 para estatísticas de utilização do website.',
+      accept: 'Aceitar cookies analíticos', reject: 'Apenas essenciais', policy: 'Política de Cookies'
+    }
+  };
+
+  function translateBanner() {
+    const banner = document.querySelector('.mh-cookie-banner');
+    if (!banner) return;
+    const language = window.MateriaI18n?.getLanguage() ||
+      (/^\/(en|pt)(?:\/|$)/.exec(location.pathname)?.[1] || 'el');
+    const copy = COPY[language];
+    banner.querySelector('#mh-cookie-title').textContent = copy.title;
+    banner.querySelector('#mh-cookie-description').textContent = copy.description;
+    banner.querySelector('.mh-cookie-accept').textContent = copy.accept;
+    banner.querySelector('.mh-cookie-reject').textContent = copy.reject;
+    const info = banner.querySelector('.mh-cookie-info');
+    info.textContent = copy.policy;
+    info.href = `${language === 'el' ? '/' : '/' + language + '/'}cookie-policy.html`;
+    banner.lang = language === 'pt' ? 'pt-PT' : language;
+  }
+
+  document.addEventListener('materia:languagechange', translateBanner);
+
   const bannerStyles = `
     .mh-cookie-banner {
       position: fixed;
@@ -403,7 +439,7 @@
 
         <a
           class="mh-cookie-info"
-          href="cookie-policy.html"
+          href="/cookie-policy.html"
         >
           Πολιτική Cookies
         </a>
@@ -413,6 +449,7 @@
     document.body.appendChild(
       banner
     );
+    translateBanner();
 
     const acceptButton =
       banner.querySelector(

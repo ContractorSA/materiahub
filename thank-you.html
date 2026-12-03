@@ -1,35 +1,22 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="el">
 <head>
   <meta charset="utf-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1"
-  >
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta
-    name="description"
-    content="Το μήνυμά σας στάλθηκε επιτυχώς στη Materia Hub."
-  >
+  <meta name="description" content="Το μήνυμά σας στάλθηκε επιτυχώς στη Materia Hub." data-i18n-content="meta.description">
 
   <!-- Η σελίδα δεν χρειάζεται να εμφανίζεται στα αποτελέσματα αναζήτησης -->
   <meta name="robots" content="noindex, nofollow">
 
-  <title>Ευχαριστούμε | Materia Hub</title>
+  <title data-i18n="meta.title">Ευχαριστούμε | Materia Hub</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -78,7 +65,7 @@
           rgba(5, 5, 6, 0.91) 47%,
           rgba(5, 5, 6, 0.64) 100%
         ),
-        url("images/contact.jpg") center / cover no-repeat;
+        url("images/contact.webp") center / cover no-repeat;
     }
 
     .mh-thank-you-page::before {
@@ -390,7 +377,7 @@
             rgba(5, 5, 6, 0.88),
             rgba(5, 5, 6, 0.96)
           ),
-          url("images/contact.jpg") center / cover no-repeat;
+          url("images/contact.webp") center / cover no-repeat;
       }
 
       .mh-thank-you-header,
@@ -457,7 +444,15 @@
       }
     }
   </style>
-</head>
+<style>
+/* Shared language controls for the compact confirmation page. */
+.mh-thank-you-header-actions{display:flex;align-items:center;gap:24px}
+.mh-thank-you-languages{display:flex;gap:10px;align-items:center;font-size:10px;font-weight:700;letter-spacing:.08em}
+.mh-thank-you-languages a{padding:8px 0;border-bottom:1px solid transparent}
+.mh-thank-you-languages a[aria-current="true"]{border-bottom-color:currentColor}
+.mh-thank-you-languages a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:540px){.mh-thank-you-header-actions{gap:12px}.mh-thank-you-languages{gap:7px}.mh-thank-you-header-actions .mh-header-link{max-width:95px;text-align:right}}
+</style><script defer src="/translations/thank-you.js"></script><script defer src="/language.js"></script></head>
 
 <body>
 
@@ -465,50 +460,36 @@
 
     <header class="mh-thank-you-header">
 
-      <a
-        class="mh-thank-you-brand"
-        href="index.html"
-        aria-label="Materia Hub - Αρχική"
-      >
-        <img
-          class="mh-thank-you-logo"
-          src="images/MATERIA_HUB_cinematic_animated.gif"
-          alt="Materia Hub"
-        >
+      <a class="mh-thank-you-brand" href="/index.html" aria-label="Materia Hub - Αρχική" data-i18n-aria-label="header.logoLabel">
+        <img class="mh-thank-you-logo" src="/images/materiahublogo.png" alt="Materia Hub">
       </a>
 
-      <a class="mh-header-link" href="index.html">
+      <div class="mh-thank-you-header-actions"><nav class="mh-thank-you-languages" aria-label="Αλλαγή γλώσσας" data-i18n-aria-label="header.languageLabel"><a href="/thank-you.html" data-language="el" lang="el" aria-label="Ελληνικά">EL</a><a href="/en/thank-you.html" data-language="en" lang="en" aria-label="English">EN</a><a href="/pt/thank-you.html" data-language="pt" lang="pt-PT" aria-label="Português">PT</a></nav><a class="mh-header-link" href="/index.html" data-i18n="header.home">
         Επιστροφή στην αρχική
       </a>
 
-    </header>
+    </div></header>
 
     <main class="mh-thank-you-main">
 
-      <section
-        class="mh-thank-you-content"
-        aria-labelledby="thank-you-title"
-      >
+      <section class="mh-thank-you-content" aria-labelledby="thank-you-title">
 
         <div class="mh-success-symbol" aria-hidden="true">
-          <svg viewBox="0 0 24 24">
+          <svg viewbox="0 0 24 24">
             <path d="M5 12.5 9.5 17 19 7.5"></path>
           </svg>
         </div>
 
-        <p class="mh-thank-you-eyebrow">
+        <p class="mh-thank-you-eyebrow" data-i18n="hero.eyebrow">
           MESSAGE RECEIVED
         </p>
 
-        <h1
-          class="mh-thank-you-title"
-          id="thank-you-title"
-        >
+        <h1 class="mh-thank-you-title" id="thank-you-title" data-i18n="hero.title">
           Ευχαριστούμε για<br>
           <span>το μήνυμά σας.</span>
         </h1>
 
-        <p class="mh-thank-you-description">
+        <p class="mh-thank-you-description" data-i18n="hero.description">
           Το αίτημά σας στάλθηκε με επιτυχία. Η ομάδα της Materia Hub
           θα εξετάσει τις ανάγκες του έργου σας και θα επικοινωνήσει
           μαζί σας το συντομότερο δυνατό.
@@ -516,19 +497,13 @@
 
         <div class="mh-thank-you-actions">
 
-          <a
-            class="mh-button mh-button-primary"
-            href="index.html"
-          >
-            <span>Επιστροφή στην αρχική</span>
+          <a class="mh-button mh-button-primary" href="/index.html">
+            <span data-i18n="actions.home">Επιστροφή στην αρχική</span>
             <span class="mh-button-arrow" aria-hidden="true">↗</span>
           </a>
 
-          <a
-            class="mh-button mh-button-secondary"
-            href="index.html#solutions"
-          >
-            <span>Δείτε τις λύσεις μας</span>
+          <a class="mh-button mh-button-secondary" href="/index.html#solutions">
+            <span data-i18n="actions.solutions">Δείτε τις λύσεις μας</span>
             <span class="mh-button-arrow" aria-hidden="true">↗</span>
           </a>
 
@@ -556,7 +531,7 @@
         © <span id="mh-current-year"></span> Materia Hub
       </span>
 
-      <a href="privacy-policy.html">
+      <a href="/privacy-policy.html" data-i18n="footer.privacy">
         Πολιτική Απορρήτου
       </a>
 
@@ -571,7 +546,7 @@
       yearElement.textContent = new Date().getFullYear();
     }
   </script>
-<script defer src="cookies.js?v=mh-consent-20261112-2"></script>
+<script defer src="/cookies.js?v=mh-consent-20261112-2"></script>
 
   
 </body>

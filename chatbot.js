@@ -4,7 +4,7 @@
    ---------------------------------------------------------
    - No dependencies
    - Uses the existing .mh-chatbot-* CSS classes
-   - Supports EL / EN / PT based on pathname
+   - Supports live EL / EN / PT changes through MateriaI18n
    - Uses window.MATERIA_CHATBOT_DATA when available
    - Guided decision tree + free-text fallback
    - Product links + Project Enquiry / phone / email CTAs
@@ -54,6 +54,11 @@
   ========================================================= */
 
   function getLanguage() {
+    const sharedLanguage = window.MateriaI18n?.getLanguage?.();
+    if (["el", "en", "pt"].includes(sharedLanguage)) {
+      return sharedLanguage;
+    }
+
     const pathname = window.location.pathname;
 
     if (
@@ -81,8 +86,8 @@
     return "/";
   }
 
-  const lang = getLanguage();
-  const languageRoot = getLanguageRoot(lang);
+  let lang = getLanguage();
+  let languageRoot = getLanguageRoot(lang);
 
   /* =========================================================
      COPY
@@ -556,7 +561,7 @@
     }
   };
 
-  const t = COPY[lang] || COPY.el;
+  let t = COPY[lang] || COPY.el;
 
   /* =========================================================
      PRODUCTS
@@ -899,36 +904,14 @@
       }
     );
 
-    const currentPath =
-      window.location.pathname.replace(
-        /\/+$/,
-        "/"
-      );
-
-    const targetPath =
-      languageRoot.replace(
-        /\/+$/,
-        "/"
-      );
-
-    if (
-      currentPath === targetPath
-    ) {
-      const projectSection =
-        document.querySelector(
-          "#project"
-        );
-
+    const projectSection = document.querySelector("#project");
+    if (projectSection) {
       closeChatbot();
-
-      if (projectSection) {
-        projectSection.scrollIntoView({
-          behavior: "smooth",
-          block: "start"
-        });
-
-        return;
-      }
+      projectSection.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+      return;
     }
 
     window.location.href =
@@ -990,7 +973,8 @@
     );
 
   if (existing) {
-    existing.remove();
+    // A language change updates the existing instance and its history.
+    return;
   }
 
   const root =
@@ -1000,6 +984,7 @@
 
   root.className =
     "mh-chatbot";
+  root.lang = lang === "pt" ? "pt-PT" : lang;
 
   root.innerHTML = `
     <button
@@ -1057,7 +1042,7 @@
             class="mh-chatbot-status"
           >
             <i aria-hidden="true"></i>
-            ${escapeHTML(t.online)}
+            <span class="mh-chatbot-status-label">${escapeHTML(t.online)}</span>
           </span>
 
         </div>
@@ -1173,6 +1158,99 @@
     new Map();
 
   let actionId = 0;
+  let actionLabels = [];
+  let suggestionLabels = [];
+
+  // Keep the label's dictionary path rather than translating a captured string.
+  // This lets active choices change language without recreating their handlers,
+  // resetting the guided flow, or moving keyboard focus.
+  function findCopyPath(value, copy = t, prefix = []) {
+    if (typeof value !== "string") return null;
+    for (const [key, entry] of Object.entries(copy)) {
+      const path = [...prefix, key];
+      if (typeof entry === "string" && entry === value) return path;
+      if (entry && typeof entry === "object") {
+        const nested = findCopyPath(value, entry, path);
+        if (nested) return nested;
+      }
+    }
+    return null;
+  }
+
+  function actionCopyPath(action) {
+    const groups = {
+      space: "spaces", need: "needs", aesthetic: "aesthetics",
+      acoustic: "acousticChoices", safety: "safetyChoices",
+      stage: "stages", size: "sizes", technical: "technicalActions"
+    };
+    for (const [prefix, group] of Object.entries(groups)) {
+      if (!action.key?.startsWith(`${prefix}_`)) continue;
+      const key = action.key.slice(prefix.length + 1);
+      if (t[group]?.[key] === action.label) return [group, key];
+    }
+    return findCopyPath(action.label);
+  }
+
+  function bindActionLabel(action, button) {
+    let path = actionCopyPath(action);
+    let suffix = "";
+    if (!path) {
+      // Contact actions retain the phone number / address in every language.
+      for (const key of ["call", "email"]) {
+        if (action.label?.startsWith(`${t[key]}: `)) {
+          path = [key];
+          suffix = action.label.slice(t[key].length);
+          break;
+        }
+      }
+    }
+    return {action, button, path, suffix, userTextPath: findCopyPath(action.userText)};
+  }
+
+  function refreshActionLabel(binding) {
+    if (binding.path) {
+      const value = binding.path.reduce((copy, key) => copy?.[key], t);
+      if (typeof value === "string") {
+        binding.action.label = value + binding.suffix;
+        binding.button.textContent = binding.action.label;
+      }
+    }
+    if (binding.userTextPath) {
+      const value = binding.userTextPath.reduce((copy, key) => copy?.[key], t);
+      if (typeof value === "string") binding.action.userText = value;
+    }
+  }
+
+  function refreshLanguage(language = getLanguage()) {
+    if (!Object.hasOwn(COPY, language) || language === lang) return;
+
+    lang = language;
+    languageRoot = getLanguageRoot(lang);
+    t = COPY[lang];
+    root.lang = lang === "pt" ? "pt-PT" : lang;
+
+    const text = (selector, value) => {
+      root.querySelector(selector).textContent = value;
+    };
+    text(".mh-chatbot-launcher-label", t.launcher);
+    text(".mh-chatbot-eyebrow", t.eyebrow);
+    text(".mh-chatbot-heading strong", t.heading);
+    text(".mh-chatbot-status-label", t.online);
+    text(".mh-chatbot-footer", t.footer);
+    launcher.setAttribute("aria-label", t.heading);
+    panel.setAttribute("aria-label", t.heading);
+    closeButton.setAttribute("aria-label", t.close);
+    input.placeholder = t.inputPlaceholder;
+    input.setAttribute("aria-label", t.inputPlaceholder);
+    const sendButton = root.querySelector(".mh-chatbot-send");
+    sendButton.setAttribute("aria-label", t.send);
+    sendButton.title = t.send;
+
+    actionLabels.forEach(refreshActionLabel);
+    suggestionLabels.forEach(refreshActionLabel);
+    // Previous messages keep their original wording and language. The next
+    // response uses the current dictionary; input value, focus and state stay put.
+  }
 
   /* =========================================================
      UI HELPERS
@@ -1199,6 +1277,7 @@
 
     wrapper.className =
       `mh-chatbot-message mh-chatbot-message--${type}`;
+    wrapper.lang = lang === "pt" ? "pt-PT" : lang;
 
     const bubble =
       document.createElement(
@@ -1252,6 +1331,7 @@
   }
 
   function clearActions() {
+    actionLabels = [];
     actionsContainer.innerHTML =
       "";
 
@@ -1260,6 +1340,7 @@
   }
 
   function clearSuggestions() {
+    suggestionLabels = [];
     suggestionsContainer.innerHTML =
       "";
 
@@ -1303,6 +1384,7 @@
 
         button.textContent =
           action.label;
+        actionLabels.push(bindActionLabel(action, button));
 
         const id =
           registerAction(
@@ -1385,6 +1467,7 @@
 
         button.textContent =
           suggestion.label;
+        suggestionLabels.push(bindActionLabel(suggestion, button));
 
         button.dataset.suggestionId =
           id;
@@ -4420,6 +4503,10 @@
      PUBLIC API
   ========================================================= */
 
+  document.addEventListener("materia:languagechange", event => {
+    refreshLanguage(event.detail?.language || getLanguage());
+  });
+
   window.MateriaChatbot = {
     open:
       openChatbot,
@@ -4448,7 +4535,11 @@
         ),
 
     getProjectContext:
-      getProjectContextText
+      getProjectContextText,
+
+    getLanguage: () => lang,
+
+    refreshLanguage
   };
 
   log(

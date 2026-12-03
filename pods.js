@@ -141,7 +141,7 @@
 
     dot.setAttribute(
       'aria-label',
-      `Προβολή εικόνας ${index + 1}`
+      `${({el: 'Προβολή εικόνας', en: 'Show image', pt: 'Ver imagem'})[window.MateriaI18n?.getLanguage() || 'el']} ${index + 1}`
     );
 
     dot.addEventListener('click', () => {
@@ -161,6 +161,11 @@
 
   });
 
+
+  document.addEventListener('materia:languagechange', () => {
+    const label = {el: 'Προβολή εικόνας', en: 'Show image', pt: 'Ver imagem'}[window.MateriaI18n?.getLanguage() || 'el'];
+    dots.forEach((dot, index) => dot.setAttribute('aria-label', `${label} ${index + 1}`));
+  });
 
   /* =========================
      UPDATE SLIDES
