@@ -1,20 +1,7 @@
 /* Shared, dependency-free markup for the browser and the static build. */
 (() => {
   "use strict";
-  function header(currentLanguage, pathname = "/", search = "", hash = "") {
-
-  const isEnglish =
-    pathname === "/en" ||
-    pathname === "/en/" ||
-    pathname.startsWith("/en/");
-
-  const isPortuguese =
-    pathname === "/pt" ||
-    pathname === "/pt/" ||
-    pathname.startsWith("/pt/");
-
-  const pathEndsWithSlash =
-    pathname.endsWith("/");
+  function header(currentLanguage, pathname = "/", search = "", hash = "", articleRoutes) {
 
   /*
    * Θεωρούμε ως homepage:
@@ -29,26 +16,20 @@
    * /pt/index.html
    */
 
-  const isLanguageRoot =
-    pathname === "/" ||
-    pathname === "/en" ||
-    pathname === "/en/" ||
-    pathname === "/pt" ||
-    pathname === "/pt/";
+  const rootPagePath =
+    pathname.replace(/^\/(?:en|pt)(?=\/|$)/, "").toLowerCase() || "/";
 
   const currentFile =
-    isLanguageRoot || pathEndsWithSlash
-      ? "index.html"
-      : pathname
-          .split("/")
-          .pop()
-          .toLowerCase();
+    pathname.split("/").filter(Boolean).pop()?.toLowerCase() || "index.html";
 
   const isHomePage =
-    isLanguageRoot ||
-    currentFile === "" ||
-    currentFile === "index.html" ||
-    currentFile === "index.htm";
+    ["/", "/index.html", "/index.htm"].includes(rootPagePath);
+
+  const isArticlesPage =
+    /^\/articles(?:\/|$)/.test(pathname);
+
+  const isArticlesIndex =
+    /^\/articles(?:\/(?:en|pt))?(?:\/(?:index\.html?)?)?$/.test(pathname);
 
   /*
    * Ελληνική αρχική:
@@ -107,6 +88,15 @@
   const designersLink =
     `${languageRoot}designers.html`;
 
+  const articlesRoot = lang =>
+    lang === "el" ? "/articles/" : `/articles/${lang}/`;
+
+  const articlesLink = articlesRoot(currentLanguage);
+
+  const articlesCurrent = isArticlesPage
+    ? `aria-current="${isArticlesIndex ? "page" : "location"}"`
+    : "";
+
   /* ========================================
      LANGUAGE SWITCH LINKS
   ======================================== */
@@ -130,14 +120,25 @@
   const urlExtras =
     `${search}${hash}`;
 
+  // Article translations may use different slugs. If a map is unavailable,
+  // keep the language switch inside the corresponding articles index.
+  const articleLanguageLink = lang => {
+    const route = articleRoutes?.[lang];
+    const safeRoute = typeof route === "string" &&
+      /^\/articles\/[^?\#"'<>\\\s]*$/.test(route)
+      ? route
+      : articlesRoot(lang);
+    return `${safeRoute.replace(/&/g, "&amp;")}${urlExtras}`;
+  };
+
   const greekLanguageLink =
-    `/${pageFile}${urlExtras}`;
+    isArticlesPage ? articleLanguageLink("el") : `/${pageFile}${urlExtras}`;
 
   const englishLanguageLink =
-    `/en/${pageFile}${urlExtras}`;
+    isArticlesPage ? articleLanguageLink("en") : `/en/${pageFile}${urlExtras}`;
 
   const portugueseLanguageLink =
-    `/pt/${pageFile}${urlExtras}`;
+    isArticlesPage ? articleLanguageLink("pt") : `/pt/${pageFile}${urlExtras}`;
 
   /* ========================================
      LANGUAGE DATA
@@ -180,6 +181,7 @@
       pods: "PODS",
       projects: "Έργα",
       visualizer: "Floor Visualizer",
+      articles: "Άρθρα",
       contact: "Επικοινωνία",
       menu: "MENU",
       openMenu: "Άνοιγμα μενού",
@@ -198,6 +200,7 @@
       pods: "Pods",
       projects: "Projects",
       visualizer: "Floor Visualizer",
+      articles: "Articles",
       contact: "Contact",
       menu: "MENU",
       openMenu: "Open menu",
@@ -216,6 +219,7 @@
       pods: "Pods",
       projects: "Projetos",
       visualizer: "Visualizador de Pavimentos",
+      articles: "Artigos",
       contact: "Contacto",
       menu: "MENU",
       openMenu: "Abrir menu",
@@ -414,6 +418,10 @@
       ${labels.visualizer}
     </a>
 
+    <a href="${articlesLink}" ${articlesCurrent}>
+      ${labels.articles}
+    </a>
+
   </nav>
 
 
@@ -575,6 +583,10 @@
         ${labels.visualizer}
       </a>
 
+      <a href="${articlesLink}" ${articlesCurrent}>
+        ${labels.articles}
+      </a>
+
       <a href="${contactLink}">
         ${labels.contact}
       </a>
@@ -603,6 +615,7 @@
       company: "Η εταιρεία",
       solutions: "Λύσεις",
       projects: "Έργα",
+      articles: "Άρθρα",
 
       support: "Υποστήριξη",
       specifications: "Προδιαγραφές",
@@ -631,6 +644,7 @@
       company: "Company",
       solutions: "Solutions",
       projects: "Projects",
+      articles: "Articles",
 
       support: "Support",
       specifications: "Specifications",
@@ -659,6 +673,7 @@
       company: "Empresa",
       solutions: "Soluções",
       projects: "Projetos",
+      articles: "Artigos",
 
       support: "Apoio",
       specifications: "Especificações",
@@ -691,6 +706,9 @@
 
   const cookieLink =
     `${languageRoot}cookie-policy.html`;
+
+  const articlesLink =
+    currentLanguage === "el" ? "/articles/" : `/articles/${currentLanguage}/`;
 
 
     return `
@@ -726,6 +744,10 @@
 
             <a href="${languageRoot}#project">
               ${t.projects}
+            </a>
+
+            <a href="${articlesLink}">
+              ${t.articles}
             </a>
           </div>
 

@@ -4,8 +4,27 @@
   const container = document.getElementById('site-header');
   if (!container || !window.MateriaUI) return;
 
-  const getLanguage = () => window.MateriaI18n?.getLanguage() ||
-    (/^\/(en|pt)(?:\/|$)/.exec(location.pathname)?.[1] || 'el');
+  const getLanguage = () => {
+    const runtimeLanguage = window.MateriaI18n?.getLanguage();
+    if (['el', 'en', 'pt'].includes(runtimeLanguage)) return runtimeLanguage;
+    const pathLanguage = /^\/(?:articles\/)?(en|pt)(?:\/|$)/.exec(location.pathname)?.[1];
+    const pageLanguage = (document.documentElement.dataset.currentLanguage ||
+      document.documentElement.dataset.siteLocale || document.documentElement.lang || '').replace(/^pt-PT$/, 'pt');
+    return pathLanguage || (['el', 'en', 'pt'].includes(pageLanguage) ? pageLanguage : 'el');
+  };
+
+  function readArticleRoutes() {
+    const script = document.getElementById('materia-article-routes');
+    if (!script) return undefined;
+    try {
+      const routes = JSON.parse(script.textContent);
+      return routes && typeof routes === 'object' && !Array.isArray(routes) ? routes : undefined;
+    } catch (_) {
+      return undefined;
+    }
+  }
+
+  const articleRoutes = readArticleRoutes();
 
   function updateScroll() {
     const scrolled = window.scrollY > 35;
@@ -35,7 +54,7 @@
   function render() {
     const mobileOpen = container.querySelector('[data-mobile-menu]')?.classList.contains('is-open') || false;
     const flooringOpen = container.querySelector('.mobile-flooring-dropdown')?.open || false;
-    container.innerHTML = window.MateriaUI.header(getLanguage(), location.pathname, location.search, location.hash);
+    container.innerHTML = window.MateriaUI.header(getLanguage(), location.pathname, location.search, location.hash, articleRoutes);
     window.MateriaI18n?.localizeLinks(container);
     toggleMobile(mobileOpen);
     if (flooringOpen) container.querySelector('.mobile-flooring-dropdown')?.setAttribute('open', '');
@@ -101,7 +120,7 @@
   document.addEventListener('materia:languagechange', render);
   window.addEventListener('scroll', updateScroll, { passive: true });
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 1050) toggleMobile(false);
+    if (!window.matchMedia('(max-width: 1200px)').matches) toggleMobile(false);
   }, { passive: true });
   render();
 })();

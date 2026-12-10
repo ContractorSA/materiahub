@@ -41,6 +41,10 @@
     let url;
     try { url = new URL(raw, location.href); } catch (_) { return raw; }
     if (url.origin !== location.origin && !/^https?:\/\/(?:www\.)?materiahub\.gr$/.test(url.origin)) return raw;
+    if (/^\/articles(?:\/(?:en|pt))?(?:\/(?:index\.html?)?)?$/.test(url.pathname)) {
+      const articlesRoot = lang === "el" ? "/articles/" : `/articles/${lang}/`;
+      return articlesRoot + url.search + url.hash;
+    }
     const clean = url.pathname.replace(/^\/(?:en|pt)(?=\/|$)/, "") || "/";
     if (!/^\/(?:[^/]+\.html)?$/.test(clean)) return raw;
     const file = clean === "/" ? "index.html" : clean.slice(1);

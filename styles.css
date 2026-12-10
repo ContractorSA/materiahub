@@ -1926,7 +1926,21 @@ border-bottom-color: rgba(9, 10, 11, 0.22);
    TABLET / MOBILE
 ========================================================= */
 
-@media (max-width: 1050px) {
+/* Leave room for the articles link in all three header languages. */
+.desktop-nav > a {
+  white-space: nowrap;
+}
+
+@media (max-width: 1200px) {
+
+  .desktop-nav,
+  .header-actions .text-link {
+    display: none;
+  }
+
+  .menu-button {
+    display: block;
+  }
 
   .header-actions {
     gap: 10px;
@@ -3435,7 +3449,7 @@ body .material-card:focus-visible .material-title {
   padding: 12px 0;
 }
 
-@media (max-width: 1050px) {
+@media (max-width: 1200px) {
   .mobile-menu-inner {
     overflow-y: auto;
     justify-content: safe center;

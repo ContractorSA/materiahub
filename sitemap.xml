@@ -1,171 +1,444 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://materiahub.gr/</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/en/</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/pt/</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/solutions.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/solutions.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/solutions.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/solutions.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/solutions.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/en/solutions.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/solutions.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/solutions.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/solutions.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/solutions.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/pt/solutions.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/solutions.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/solutions.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/solutions.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/solutions.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/pods.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/pods.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/pods.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/pods.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/pods.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/en/pods.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/pods.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/pods.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/pods.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/pods.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/pt/pods.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/pods.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/pods.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/pods.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/pods.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/designers.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/designers.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/designers.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/designers.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/designers.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/en/designers.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/designers.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/designers.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/designers.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/designers.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/pt/designers.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/designers.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/designers.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/designers.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/designers.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/floorvisualizer.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/floorvisualizer.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/floorvisualizer.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/floorvisualizer.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/floorvisualizer.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/en/floorvisualizer.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/floorvisualizer.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/floorvisualizer.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/floorvisualizer.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/floorvisualizer.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/pt/floorvisualizer.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/floorvisualizer.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/floorvisualizer.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/floorvisualizer.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/floorvisualizer.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/privacy-policy.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/privacy-policy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/privacy-policy.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/privacy-policy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/privacy-policy.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/en/privacy-policy.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/privacy-policy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/privacy-policy.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/privacy-policy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/privacy-policy.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/pt/privacy-policy.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/privacy-policy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/privacy-policy.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/privacy-policy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/privacy-policy.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/terms-of-use.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/terms-of-use.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/terms-of-use.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/terms-of-use.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/terms-of-use.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/en/terms-of-use.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/terms-of-use.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/terms-of-use.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/terms-of-use.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/terms-of-use.html" />
-  </url>
-  <url>
-    <loc>https://materiahub.gr/pt/terms-of-use.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/terms-of-use.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/terms-of-use.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/terms-of-use.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/terms-of-use.html" />
-  </url>
-  <url>
     <loc>https://materiahub.gr/cookie-policy.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/cookie-policy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/cookie-policy.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/cookie-policy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/cookie-policy.html" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/cookie-policy.html"/>
   </url>
   <url>
     <loc>https://materiahub.gr/en/cookie-policy.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/cookie-policy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/cookie-policy.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/cookie-policy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/cookie-policy.html" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/cookie-policy.html"/>
   </url>
   <url>
     <loc>https://materiahub.gr/pt/cookie-policy.html</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/cookie-policy.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/cookie-policy.html" />
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/cookie-policy.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/cookie-policy.html" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/cookie-policy.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/designers.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/designers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/designers.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/designers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/designers.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/designers.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/designers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/designers.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/designers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/designers.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/designers.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/designers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/designers.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/designers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/designers.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/floorvisualizer.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/floorvisualizer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/floorvisualizer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/floorvisualizer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/floorvisualizer.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/floorvisualizer.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/floorvisualizer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/floorvisualizer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/floorvisualizer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/floorvisualizer.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/floorvisualizer.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/floorvisualizer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/floorvisualizer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/floorvisualizer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/floorvisualizer.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pods.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/pods.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/pods.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/pods.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/pods.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/pods.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/pods.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/pods.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/pods.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/pods.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/pods.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/pods.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/pods.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/pods.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/pods.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/solutions.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/solutions.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/solutions.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/solutions.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/solutions.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/solutions.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/terms-of-use.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/terms-of-use.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/terms-of-use.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/terms-of-use.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/terms-of-use.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/terms-of-use.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/dapeda-vinyliou-epaggelmatikoi-xoroi/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-vinyliou-epaggelmatikoi-xoroi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/vinyl-flooring-commercial-spaces-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-espacos-profissionais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-vinyliou-epaggelmatikoi-xoroi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/dapeda-pvc-lvt-diafores/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-pvc-lvt-diafores/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/pvc-lvt-flooring-differences/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-pvc-lvt-diferencas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-pvc-lvt-diafores/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/dapeda-ploion-pistopoiisi-imo/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-ploion-pistopoiisi-imo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/imo-certified-marine-flooring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-navios-certificacao-imo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-ploion-pistopoiisi-imo/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/ichoaporrofitika-dapeda-epaggelmatikoi-choroi/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/ichoaporrofitika-dapeda-epaggelmatikoi-choroi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/sound-absorbing-commercial-flooring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-absorcao-sonora-espacos-profissionais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/ichoaporrofitika-dapeda-epaggelmatikoi-choroi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/yfanta-dapeda-vinyliou-design-antoxi-akoustiki/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/yfanta-dapeda-vinyliou-design-antoxi-akoustiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/woven-vinyl-flooring-design-durability-acoustics/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-tecidos-design-resistencia-acustica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/yfanta-dapeda-vinyliou-design-antoxi-akoustiki/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/2tec2-yfanto-vinylio-arxitektoniki-aisthitiki/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/2tec2-yfanto-vinylio-arxitektoniki-aisthitiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/2tec2-woven-vinyl-architectural-design/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/2tec2-vinil-tecido-estetica-arquitetonica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/2tec2-yfanto-vinylio-arxitektoniki-aisthitiki/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/ntgrate-yfanta-dapeda-akoustiki-anesi/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/ntgrate-yfanta-dapeda-akoustiki-anesi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/ntgrate-woven-flooring-acoustic-comfort/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/ntgrate-pavimentos-tecidos-conforto-acustico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/ntgrate-yfanta-dapeda-akoustiki-anesi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/bolon-yfanta-vinylika-dapeda-interior-design/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/bolon-yfanta-vinylika-dapeda-interior-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/bolon-woven-vinyl-flooring-interior-design/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/bolon-pavimentos-vinilicos-tecidos-design-interiores/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/bolon-yfanta-vinylika-dapeda-interior-design/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/dapeda-xenodocheion-odigos-epilogis/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-xenodocheion-odigos-epilogis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/hotel-flooring-selection-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-hoteis-guia-escolha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-xenodocheion-odigos-epilogis/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/dapeda-grafeion-epilogi-sygchronoi-choroi/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-grafeion-epilogi-sygchronoi-choroi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/modern-office-flooring-selection-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-escritorios-criterios-escolha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-grafeion-epilogi-sygchronoi-choroi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/dapeda-vinyliou-pleonektimata-meionektimata/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-vinyliou-pleonektimata-meionektimata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/vinyl-flooring-advantages-disadvantages/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-vantagens-desvantagens/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-vinyliou-pleonektimata-meionektimata/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/dapeda-vinyliou-times-kostos/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-vinyliou-times-kostos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/vinyl-flooring-prices-total-project-cost/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-precos-custo-total/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-vinyliou-times-kostos/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/vinyl-flooring-commercial-spaces-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-vinyliou-epaggelmatikoi-xoroi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/vinyl-flooring-commercial-spaces-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-espacos-profissionais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-vinyliou-epaggelmatikoi-xoroi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/pvc-lvt-flooring-differences/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-pvc-lvt-diafores/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/pvc-lvt-flooring-differences/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-pvc-lvt-diferencas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-pvc-lvt-diafores/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/imo-certified-marine-flooring-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-ploion-pistopoiisi-imo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/imo-certified-marine-flooring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-navios-certificacao-imo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-ploion-pistopoiisi-imo/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/sound-absorbing-commercial-flooring-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/ichoaporrofitika-dapeda-epaggelmatikoi-choroi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/sound-absorbing-commercial-flooring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-absorcao-sonora-espacos-profissionais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/ichoaporrofitika-dapeda-epaggelmatikoi-choroi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/woven-vinyl-flooring-design-durability-acoustics/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/yfanta-dapeda-vinyliou-design-antoxi-akoustiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/woven-vinyl-flooring-design-durability-acoustics/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-tecidos-design-resistencia-acustica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/yfanta-dapeda-vinyliou-design-antoxi-akoustiki/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/2tec2-woven-vinyl-architectural-design/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/2tec2-yfanto-vinylio-arxitektoniki-aisthitiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/2tec2-woven-vinyl-architectural-design/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/2tec2-vinil-tecido-estetica-arquitetonica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/2tec2-yfanto-vinylio-arxitektoniki-aisthitiki/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/ntgrate-woven-flooring-acoustic-comfort/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/ntgrate-yfanta-dapeda-akoustiki-anesi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/ntgrate-woven-flooring-acoustic-comfort/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/ntgrate-pavimentos-tecidos-conforto-acustico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/ntgrate-yfanta-dapeda-akoustiki-anesi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/bolon-woven-vinyl-flooring-interior-design/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/bolon-yfanta-vinylika-dapeda-interior-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/bolon-woven-vinyl-flooring-interior-design/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/bolon-pavimentos-vinilicos-tecidos-design-interiores/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/bolon-yfanta-vinylika-dapeda-interior-design/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/hotel-flooring-selection-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-xenodocheion-odigos-epilogis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/hotel-flooring-selection-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-hoteis-guia-escolha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-xenodocheion-odigos-epilogis/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/modern-office-flooring-selection-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-grafeion-epilogi-sygchronoi-choroi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/modern-office-flooring-selection-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-escritorios-criterios-escolha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-grafeion-epilogi-sygchronoi-choroi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/vinyl-flooring-advantages-disadvantages/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-vinyliou-pleonektimata-meionektimata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/vinyl-flooring-advantages-disadvantages/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-vantagens-desvantagens/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-vinyliou-pleonektimata-meionektimata/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/en/vinyl-flooring-prices-total-project-cost/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-vinyliou-times-kostos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/vinyl-flooring-prices-total-project-cost/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-precos-custo-total/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-vinyliou-times-kostos/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/pavimentos-vinilicos-espacos-profissionais/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-vinyliou-epaggelmatikoi-xoroi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/vinyl-flooring-commercial-spaces-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-espacos-profissionais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-vinyliou-epaggelmatikoi-xoroi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/pavimentos-pvc-lvt-diferencas/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-pvc-lvt-diafores/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/pvc-lvt-flooring-differences/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-pvc-lvt-diferencas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-pvc-lvt-diafores/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/pavimentos-navios-certificacao-imo/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-ploion-pistopoiisi-imo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/imo-certified-marine-flooring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-navios-certificacao-imo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-ploion-pistopoiisi-imo/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/pavimentos-absorcao-sonora-espacos-profissionais/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/ichoaporrofitika-dapeda-epaggelmatikoi-choroi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/sound-absorbing-commercial-flooring-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-absorcao-sonora-espacos-profissionais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/ichoaporrofitika-dapeda-epaggelmatikoi-choroi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/pavimentos-vinilicos-tecidos-design-resistencia-acustica/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/yfanta-dapeda-vinyliou-design-antoxi-akoustiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/woven-vinyl-flooring-design-durability-acoustics/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-tecidos-design-resistencia-acustica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/yfanta-dapeda-vinyliou-design-antoxi-akoustiki/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/2tec2-vinil-tecido-estetica-arquitetonica/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/2tec2-yfanto-vinylio-arxitektoniki-aisthitiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/2tec2-woven-vinyl-architectural-design/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/2tec2-vinil-tecido-estetica-arquitetonica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/2tec2-yfanto-vinylio-arxitektoniki-aisthitiki/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/ntgrate-pavimentos-tecidos-conforto-acustico/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/ntgrate-yfanta-dapeda-akoustiki-anesi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/ntgrate-woven-flooring-acoustic-comfort/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/ntgrate-pavimentos-tecidos-conforto-acustico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/ntgrate-yfanta-dapeda-akoustiki-anesi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/bolon-pavimentos-vinilicos-tecidos-design-interiores/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/bolon-yfanta-vinylika-dapeda-interior-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/bolon-woven-vinyl-flooring-interior-design/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/bolon-pavimentos-vinilicos-tecidos-design-interiores/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/bolon-yfanta-vinylika-dapeda-interior-design/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/pavimentos-hoteis-guia-escolha/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-xenodocheion-odigos-epilogis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/hotel-flooring-selection-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-hoteis-guia-escolha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-xenodocheion-odigos-epilogis/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/pavimentos-escritorios-criterios-escolha/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-grafeion-epilogi-sygchronoi-choroi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/modern-office-flooring-selection-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-escritorios-criterios-escolha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-grafeion-epilogi-sygchronoi-choroi/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/pavimentos-vinilicos-vantagens-desvantagens/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-vinyliou-pleonektimata-meionektimata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/vinyl-flooring-advantages-disadvantages/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-vantagens-desvantagens/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-vinyliou-pleonektimata-meionektimata/"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/articles/pt/pavimentos-vinilicos-precos-custo-total/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/articles/dapeda-vinyliou-times-kostos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/articles/en/vinyl-flooring-prices-total-project-cost/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/articles/pt/pavimentos-vinilicos-precos-custo-total/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/articles/dapeda-vinyliou-times-kostos/"/>
   </url>
 </urlset>

@@ -5,7 +5,8 @@
   "type": "module",
   "description": "Materia Hub static website with shared EL, EN and PT translations",
   "scripts": {
-    "build": "node tools/build.mjs"
+    "build": "node tools/build.mjs",
+    "check:articles": "node articles/verify.mjs"
   },
   "engines": {
     "node": ">=20"

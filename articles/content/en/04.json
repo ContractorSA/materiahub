@@ -1,0 +1,52 @@
+{
+  "number": 4,
+  "title": "Sound-Absorbing Flooring for Commercial Spaces: What to Check",
+  "slug": "sound-absorbing-commercial-flooring-guide",
+  "seo_title": "Sound-Absorbing Commercial Flooring — Materia Hub",
+  "meta_description": "Choosing sound-absorbing flooring? Understand αw, ΔLw and walking noise, and the technical information you need before specifying a commercial floor.",
+  "primary_keyword": "sound-absorbing flooring",
+  "secondary_keywords": [
+    "acoustic flooring",
+    "sound-insulating flooring",
+    "office flooring",
+    "impact sound reduction",
+    "αw",
+    "ΔLw",
+    "Tessera SOFTbac"
+  ],
+  "image_alt": "Sound-Absorbing Flooring for Commercial Spaces: What to Check",
+  "article_markdown": "Imagine a new office that looks exactly as you designed it. Once everyday work begins, however, footsteps, chairs and conversations make concentration difficult. Looking for **sound-absorbing flooring** seems a natural next step. Before comparing samples and prices, it is worth clarifying which of these problems you want to address.\n\nWhen selecting flooring, the terms “acoustic”, “sound-absorbing” and “sound-insulating” are often used as if they described the same performance. An accurate specification requires different questions. This clarity helps you direct the available budget towards measures that serve the space's actual acoustic objective.\n\n## Start with where the noise is heard\n\nDescribe the disturbance through specific examples. Are occupants distracted when someone walks beside them? Can they hear footsteps from the floor above? Or do voices remain prominent within the room even when most people are seated?\n\nAlso record when the problem occurs and who is affected. A hotel corridor, an open-plan office and a meeting room do not necessarily share the same priorities. Give this information to the designer before selecting a product. In an existing building, observing normal operation is a useful starting point for planning the necessary acoustic assessment.\n\n## Sound absorption: what does αw express?\n\nSound absorption concerns the sound a surface absorbs instead of reflecting it back into the room. The weighted coefficient **αw** summarises absorption performance in accordance with [ISO 11654](https://www.iso.org/standard/19583.html). It is not measured in dB and does not describe the transmission of impact sound to the floor below.\n\nIn practice, an αw value does not translate into an equivalent percentage reduction in overall office noise. Assessing reverberation requires consideration of the surfaces and layout of the whole space. Ask the designer to explain the contribution expected from the flooring and which needs will be addressed by the other elements of the design.\n\n## Impact sound reduction: what does ΔLw indicate?\n\nFootsteps and impacts on the floor generate impact sound. **ΔLw**, expressed in dB, indicates a weighted improvement relative to the relevant reference floor under specified test conditions. The rating of impact sound reduction provided by floor coverings is covered by [ISO 717-2](https://www.iso.org/standard/69867.html).\n\nA higher value may indicate better performance for this particular measure when the comparison uses compatible tests and constructions. On its own, it does not tell you how quiet a room will be or whether conversations will remain private. It needs to be related to the construction and the project's acoustic objective.\n\n## Walking noise within the same room is a separate issue\n\nThe noise heard by someone beside a person walking has its own significance, especially in spaces that require concentration. **EN 16205:2020** concerns the laboratory measurement of walking noise emitted by floors. [CEN-CENELEC's introduction to the standard](https://www.cencenelec.eu/news-events/news/2020/eninthespotlight/2020-12-15-en-16205-2020-laboratory-measurement-of-walking-noise-on-floors/) explains the procedure.\n\nIf your objective is to reduce the sound of footsteps within the same room, ask for information about that performance. A ΔLw figure in a brochure does not automatically answer the question.\n\n## Why laboratory dB values are not a promise for the building\n\n[ISO 10140-3](https://www.iso.org/standard/79483.html) describes laboratory measurements of impact sound insulation and notes that the results cannot be applied directly to real buildings without accounting for other factors. These include flanking transmission paths and the connection conditions of building elements.\n\nThis explains why a statement such as “19 dB reduction” is not a promise that every room will become 19 dB quieter. The final result depends on the complete construction. Product figures remain useful when they are used for the measure they describe and in the appropriate context.\n\nAsk for the quotation to distinguish clearly between the product's declared laboratory performance and the target for the completed space. If an on-site measurement is required, agree at the outset who will carry it out and when.\n\n## Five questions for a meaningful comparison\n\nBefore drawing up a shortlist of flooring options, we suggest obtaining answers to the following:\n\n1. **Which measure are we comparing?** Absorption, impact sound reduction or walking noise?\n2. **Which exact version does the value concern?** Record the product reference, backing or base, any additional underlay and the installation method.\n3. **Which method produced the result?** Request the standard, report or technical data sheet, together with a description of the tested configuration.\n4. **How does it relate to our space?** Provide information about the existing floor, adjacent uses and desired outcome.\n5. **How will the final choice be confirmed?** Identify who approves the technical solution and which documents will be supplied.\n\nPlace the answers alongside the supply and installation prices. This will help you identify early on whether two quotations describe different constructions despite using similar names.\n\n## An example that separates two key performance measures\n\nFor **Tessera Cloudscape SOFTbac**, Forbo declares impact sound reduction of **28 dB** and sound absorption of **αw 0.30**. These are two separate declarations for a specific construction with an acoustic backing. The values appear on the [official Tessera Acoustic SOFTbac page](https://www.forbo.com/flooring/en-gl/products/carpet-tiles/tessera-acoustic-softbac/bsmbct).\n\nThe example shows what to look for in a technical data sheet: a clear connection between the product, its version and the measured performance. These figures do not automatically apply to every Tessera collection or to other carpets. For your own selection, request the information for the exact product reference that will be ordered.\n\n## Do aesthetics or practicality have to be sacrificed?\n\nBring acoustic requirements, appearance and function into the same discussion from the start. Ask for options that can be assessed for the specific project, and examine samples alongside the other materials under the intended lighting. Discuss cleaning, castor chairs, furniture movement and the possibility of local replacement as well.\n\nA trial area can help the team judge appearance, feel and everyday use. For technical acoustic requirements, keep documented evidence and the design assessment as the basis for the decision. The aim is a choice that can be supported across the space's main needs, with clearly understood compromises and costs.\n\n**Looking for acoustic flooring for a commercial space?** [Send Materia Hub a floor plan or a short project description](https://materiahub.gr/en/#contact), together with the floor area and the exact location where noise is heard. We can discuss suitable material categories and the technical information you need to compare.",
+  "internal_links": [
+    {
+      "target_article": 3,
+      "anchor": "selecting flooring for a marine application"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ISO 11654:1997 — Rating of sound absorption",
+      "url": "https://www.iso.org/standard/19583.html",
+      "supports": "The weighted sound absorption coefficient αw and its distinction from impact sound measures."
+    },
+    {
+      "title": "ISO 717-2:2020 — Impact sound insulation",
+      "url": "https://www.iso.org/standard/69867.html",
+      "supports": "Single-number ratings for impact sound insulation and reduction provided by floor coverings and floating floors; limits to the interpretation of ΔLw."
+    },
+    {
+      "title": "CEN-CENELEC — EN 16205:2020 Laboratory measurement of walking noise on floors",
+      "url": "https://www.cencenelec.eu/news-events/news/2020/eninthespotlight/2020-12-15-en-16205-2020-laboratory-measurement-of-walking-noise-on-floors/",
+      "supports": "Separate laboratory measurement of walking noise emitted by flooring."
+    },
+    {
+      "title": "ISO 10140-3:2021 — Laboratory measurement of impact sound insulation",
+      "url": "https://www.iso.org/standard/79483.html",
+      "supports": "Laboratory results cannot be transferred directly to a building without considering other factors, including flanking transmission and boundary conditions."
+    },
+    {
+      "title": "Forbo — Tessera Acoustic SOFTbac",
+      "url": "https://www.forbo.com/flooring/en-gl/products/carpet-tiles/tessera-acoustic-softbac/bsmbct",
+      "supports": "For Cloudscape SOFTbac, the declared values are 28 dB impact sound reduction and αw 0.30, specific to that version rather than all ranges."
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { readFile, writeFile, readdir, mkdir, cp, rm, rename, access } from 'nod
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseHTML, serialize, walk, findAll, one, fragment, escapeAttribute } from './html.mjs';
+import { buildArticles } from '../articles/build.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUTPUT = path.join(ROOT, 'dist');
@@ -200,11 +201,14 @@ async function build() {
       }
       if (indexed) indexedPages.push(file);
     }
-    await writeFile(path.join(STAGING, 'sitemap.xml'), sitemap(indexedPages));
+    const articles = await buildArticles({ root: ROOT, output: STAGING, ui });
+    const completeSitemap = sitemap(indexedPages).replace('</urlset>', articles.sitemapEntries + '\n</urlset>');
+    await writeFile(path.join(STAGING, 'sitemap.xml'), completeSitemap);
     await rm(OUTPUT, { recursive: true, force: true });
     await rename(STAGING, OUTPUT);
     console.log(`Built ${files.length} maintained pages into ${generated} localized HTML pages in dist/.`);
-    console.log(`Sitemap: ${indexedPages.length * LANGUAGES.length} indexable URLs. Legacy /en/ and /pt/ URLs preserved.`);
+    console.log(`Articles: ${articles.generated} localized pages, all under /articles/.`);
+    console.log(`Sitemap: ${indexedPages.length * LANGUAGES.length + articles.generated} indexable URLs. Legacy /en/ and /pt/ URLs preserved.`);
   } catch (error) {
     await rm(STAGING, { recursive: true, force: true });
     throw error;

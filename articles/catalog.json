@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "placeholder_sha256": "9f558b5403384cac555da5cf8a26fc87f7f4deeb7f19a48a26ef2663c424aae6",
+  "articles": [
+    {
+      "number": 1,
+      "category": "guides",
+      "image": "01-dapeda-vinyliou-odigos.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 2,
+      "category": "guides",
+      "image": "02-dapeda-pvc-lvt-diafores.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 3,
+      "category": "marine",
+      "image": "03-dapeda-ploion-imo.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 4,
+      "category": "acoustics",
+      "image": "04-ichoaporrofitika-dapeda.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 5,
+      "category": "design",
+      "image": "05-yfanta-dapeda-vinyliou.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 6,
+      "category": "brands",
+      "image": "06-2tec2-yfanta-dapeda.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 7,
+      "category": "brands",
+      "image": "07-ntgrate-akoustika-dapeda.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 8,
+      "category": "brands",
+      "image": "08-bolon-interior-design.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 9,
+      "category": "applications",
+      "image": "09-dapeda-xenodocheion.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 10,
+      "category": "applications",
+      "image": "10-dapeda-grafeion.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 11,
+      "category": "guides",
+      "image": "11-dapeda-vinyliou-pleonektimata.webp",
+      "datePublished": null,
+      "dateModified": null
+    },
+    {
+      "number": 12,
+      "category": "guides",
+      "image": "12-dapeda-vinyliou-times.webp",
+      "datePublished": null,
+      "dateModified": null
+    }
+  ]
+}
