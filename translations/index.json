@@ -1,14 +1,14 @@
 {
   "el": {
-    "meta.description": "Materia Hub - Premium flooring solutions, specification and project support.",
-    "meta.title": "Materia Hub | Premium Flooring Solutions",
+    "meta.description": "Επαγγελματικά δάπεδα, βινυλικά δάπεδα LVT, ακουστικές λύσεις και υλικά αρχιτεκτονικής. Δείγματα, τεχνικές προδιαγραφές και υποστήριξη έργου από τη Materia Hub.",
+    "meta.title": "Materia Hub | Δάπεδα & υλικά αρχιτεκτονικής και design",
     "eyebrow.text": "SPECIFICATION · MATERIALS · PROJECT SUPPORT",
-    "hero-copy.text": "Ολοκληρωμένες λύσεις επαγγελματικών δαπέδων και υλικών υψηλών προδιαγραφών για σύγχρονα κτίρια.",
+    "hero-copy.text": "Δάπεδα εσωτερικού χώρου και υλικά για αρχιτεκτονική και interior design. Λύσεις επαγγελματικών δαπέδων και τεχνική υποστήριξη για σύγχρονα έργα.",
     "button.text": "Ανακαλύψτε τις λύσεις",
     "button.text.2": "Συζητήστε το έργο σας",
     "span.text": "SCROLL",
     "about.eyebrow.text": "ΠΟΙΟΙ ΕΙΜΑΣΤΕ",
-    "about.section-title.text": "Ο συνεργάτης προδιαγραφών και υποστήριξης κάθε απαιτητικού έργου.",
+    "about.section-title.text": "Δάπεδα και υλικά design με υποστήριξη σε κάθε στάδιο του έργου.",
     "about.large-copy.text": "Συνδυάζουμε τεχνική γνώση, εμπειρία στην αγορά και εξατομικευμένη υποστήριξη, βοηθώντας αρχιτέκτονες, μελετητές, κατασκευαστικές εταιρείες και οργανισμούς να επιλέξουν τη σωστή λύση για κάθε χώρο.",
     "about.span.text": "+ χρόνια εμπειρίας",
     "about.span.text.2": "+ έργα σε Ελλάδα & εξωτερικό",
@@ -90,18 +90,19 @@
     "mh-name.mh-name.name": "Ονοματεπώνυμο",
     "mh-phone.mh-phone.name": "Τηλέφωνο",
     "mh-company.mh-company.name": "Εταιρεία",
-    "mh-message.mh-message.name": "Μήνυμα"
+    "mh-message.mh-message.name": "Μήνυμα",
+    "schema.organization": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"@id\": \"https://materiahub.gr/#organization\",\n  \"name\": \"Materia Hub\",\n  \"url\": \"https://materiahub.gr/\",\n  \"logo\": \"https://materiahub.gr/images/materiahublogo.png\",\n  \"email\": \"info@materiahub.gr\",\n  \"telephone\": \"+302106232650\",\n  \"sameAs\": [\n    \"https://www.linkedin.com/company/materia-hub/\"\n  ],\n  \"description\": \"Επαγγελματικά δάπεδα και υλικά αρχιτεκτονικής και interior design, με δείγματα, τεχνικές προδιαγραφές και υποστήριξη έργου.\"\n}"
   },
   "en": {
-    "meta.description": "Materia Hub - Premium commercial flooring solutions, specification expertise and project support for contemporary architecture.",
-    "meta.title": "Materia Hub | Premium Flooring Solutions",
+    "meta.description": "Commercial flooring, LVT vinyl floors, acoustic solutions and architectural materials. Explore samples, technical specifications and project support from Materia Hub.",
+    "meta.title": "Materia Hub | Flooring & Architectural Design Materials",
     "eyebrow.text": "SPECIFICATION · MATERIALS · PROJECT SUPPORT",
-    "hero-copy.text": "Integrated commercial flooring and high-performance material solutions for contemporary buildings.",
+    "hero-copy.text": "Interior flooring and materials for architecture and interior design. Commercial flooring solutions and technical support for contemporary projects.",
     "button.text": "Explore our solutions",
     "button.text.2": "Discuss your project",
     "span.text": "SCROLL",
     "about.eyebrow.text": "WHO WE ARE",
-    "about.section-title.text": "The specification and project-support partner for demanding projects.",
+    "about.section-title.text": "Flooring and design materials with support at every stage of your project.",
     "about.large-copy.text": "We combine technical expertise, market experience and tailored support, helping architects, designers, contractors and organisations select the right solution for every space.",
     "about.span.text": "+ years of experience",
     "about.span.text.2": "+ projects in Greece & abroad",
@@ -183,18 +184,19 @@
     "mh-name.mh-name.name": "Full Name",
     "mh-phone.mh-phone.name": "Phone",
     "mh-company.mh-company.name": "Company",
-    "mh-message.mh-message.name": "Message"
+    "mh-message.mh-message.name": "Message",
+    "schema.organization": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"@id\": \"https://materiahub.gr/#organization\",\n  \"name\": \"Materia Hub\",\n  \"url\": \"https://materiahub.gr/\",\n  \"logo\": \"https://materiahub.gr/images/materiahublogo.png\",\n  \"email\": \"info@materiahub.gr\",\n  \"telephone\": \"+302106232650\",\n  \"sameAs\": [\n    \"https://www.linkedin.com/company/materia-hub/\"\n  ],\n  \"description\": \"Commercial flooring and architectural and interior design materials, with samples, technical specifications and project support.\"\n}"
   },
   "pt": {
-    "meta.description": "Materia Hub - Soluções premium de pavimentos comerciais, conhecimento técnico em especificação e apoio ao projeto para a arquitetura contemporânea.",
-    "meta.title": "Materia Hub | Soluções Premium de Pavimentos",
+    "meta.description": "Pavimentos comerciais, vinílicos LVT, soluções acústicas e materiais para arquitetura. Amostras, especificações técnicas e apoio ao projeto com a Materia Hub.",
+    "meta.title": "Materia Hub | Pavimentos e materiais para arquitetura e design",
     "eyebrow.text": "ESPECIFICAÇÃO · MATERIAIS · APOIO AO PROJETO",
-    "hero-copy.text": "Soluções integradas de pavimentos comerciais e materiais de elevado desempenho para edifícios contemporâneos.",
+    "hero-copy.text": "Pavimentos interiores e materiais para arquitetura e design de interiores. Soluções para espaços comerciais e apoio técnico para projetos contemporâneos.",
     "button.text": "Explore as nossas soluções",
     "button.text.2": "Fale-nos do seu projeto",
     "span.text": "DESCER",
     "about.eyebrow.text": "QUEM SOMOS",
-    "about.section-title.text": "O parceiro de especificação e apoio ao projeto para projetos exigentes.",
+    "about.section-title.text": "Pavimentos e materiais de design com apoio em todas as fases do projeto.",
     "about.large-copy.text": "Combinamos conhecimento técnico, experiência de mercado e apoio personalizado, ajudando arquitetos, designers, empreiteiros e organizações a selecionar a solução certa para cada espaço.",
     "about.span.text": "+ anos de experiência",
     "about.span.text.2": "+ projetos na Grécia e no estrangeiro",
@@ -276,6 +278,7 @@
     "mh-name.mh-name.name": "Full Name",
     "mh-phone.mh-phone.name": "Phone",
     "mh-company.mh-company.name": "Company",
-    "mh-message.mh-message.name": "Message"
+    "mh-message.mh-message.name": "Message",
+    "schema.organization": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"@id\": \"https://materiahub.gr/#organization\",\n  \"name\": \"Materia Hub\",\n  \"url\": \"https://materiahub.gr/\",\n  \"logo\": \"https://materiahub.gr/images/materiahublogo.png\",\n  \"email\": \"info@materiahub.gr\",\n  \"telephone\": \"+302106232650\",\n  \"sameAs\": [\n    \"https://www.linkedin.com/company/materia-hub/\"\n  ],\n  \"description\": \"Pavimentos profissionais e materiais para arquitetura e design de interiores, com amostras, especificações técnicas e apoio ao projeto.\"\n}"
   }
 }
