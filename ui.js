@@ -69,10 +69,23 @@
   const raisedFloorsLink =
     "https://apptecsopraelevati.it/uploads/689_apptec-technical-catalog-2019.pdf";
 
-  const projectLink =
-    isHomePage
-      ? "#project"
-      : `${languageRoot}#project`;
+  const wallToWallCarpetLink =
+    `${languageRoot}wall-to-wall-carpet.html`;
+
+  const carpetTilesLink =
+    `${languageRoot}carpet-tiles.html`;
+
+  const pageCurrent = file =>
+    !isArticlesPage && currentFile === file ? 'aria-current="page"' : "";
+
+  const flooringCurrent = pageCurrent("solutions.html")
+    ? 'aria-current="location"'
+    : "";
+
+  const carpetsCurrent =
+    pageCurrent("wall-to-wall-carpet.html") || pageCurrent("carpet-tiles.html")
+      ? 'aria-current="location"'
+      : "";
 
   const podsLink =
     `${languageRoot}pods.html`;
@@ -179,7 +192,6 @@
       raisedFloors: "Υπερυψωμένα δάπεδα",
       designers: "Arch Materia",
       pods: "PODS",
-      projects: "Έργα",
       visualizer: "Floor Visualizer",
       articles: "Άρθρα",
       contact: "Επικοινωνία",
@@ -198,7 +210,6 @@
       raisedFloors: "Raised Floors",
       designers: "Arch Materia",
       pods: "Pods",
-      projects: "Projects",
       visualizer: "Floor Visualizer",
       articles: "Articles",
       contact: "Contact",
@@ -217,7 +228,6 @@
       raisedFloors: "Pavimentos sobrelevados",
       designers: "Arch Materia",
       pods: "Pods",
-      projects: "Projetos",
       visualizer: "Visualizador de Pavimentos",
       articles: "Artigos",
       contact: "Contacto",
@@ -385,20 +395,43 @@
       ${labels.company}
     </a>
 
-    <div class="flooring-dropdown" data-flooring-dropdown>
+    <div class="flooring-dropdown" data-flooring-dropdown data-nav-dropdown="flooring">
       <button
         type="button"
         class="flooring-trigger"
+        id="flooring-desktop-trigger"
+        data-nav-trigger
         aria-expanded="false"
         aria-controls="flooring-desktop-menu"
+        ${flooringCurrent}
       >
         ${labels.solutions}
         <span class="flooring-chevron" aria-hidden="true"></span>
       </button>
 
-      <div class="flooring-menu" id="flooring-desktop-menu" hidden>
-        <a href="${solutionsLink}">${labels.solutions}</a>
+      <div class="flooring-menu" id="flooring-desktop-menu" data-nav-menu hidden>
+        <a href="${solutionsLink}" ${pageCurrent("solutions.html")}>${labels.solutions}</a>
         <a href="${raisedFloorsLink}" target="_blank" rel="noopener noreferrer">${labels.raisedFloors}</a>
+      </div>
+    </div>
+
+    <div class="flooring-dropdown" data-nav-dropdown="carpets">
+      <button
+        type="button"
+        class="flooring-trigger"
+        id="carpets-desktop-trigger"
+        data-nav-trigger
+        aria-expanded="false"
+        aria-controls="carpets-desktop-menu"
+        ${carpetsCurrent}
+      >
+        CARPETS
+        <span class="flooring-chevron" aria-hidden="true"></span>
+      </button>
+
+      <div class="flooring-menu" id="carpets-desktop-menu" data-nav-menu hidden>
+        <a href="${wallToWallCarpetLink}" ${pageCurrent("wall-to-wall-carpet.html")}>WALL TO WALL CARPET</a>
+        <a href="${carpetTilesLink}" ${pageCurrent("carpet-tiles.html")}>CARPET TILES</a>
       </div>
     </div>
 
@@ -408,10 +441,6 @@
 
     <a href="${podsLink}">
       ${labels.pods}
-    </a>
-
-    <a href="${projectLink}">
-      ${labels.projects}
     </a>
 
     <a href="${floorVisualizerLink}">
@@ -556,14 +585,25 @@
         ${labels.company}
       </a>
 
-      <details class="mobile-flooring-dropdown">
-        <summary>
+      <details class="mobile-flooring-dropdown" data-mobile-dropdown="flooring">
+        <summary aria-expanded="false" aria-controls="flooring-mobile-menu" ${flooringCurrent}>
           ${labels.solutions}
           <span class="flooring-chevron" aria-hidden="true"></span>
         </summary>
-        <div class="mobile-flooring-menu">
-          <a href="${solutionsLink}">${labels.solutions}</a>
+        <div class="mobile-flooring-menu" id="flooring-mobile-menu">
+          <a href="${solutionsLink}" ${pageCurrent("solutions.html")}>${labels.solutions}</a>
           <a href="${raisedFloorsLink}" target="_blank" rel="noopener noreferrer">${labels.raisedFloors}</a>
+        </div>
+      </details>
+
+      <details class="mobile-flooring-dropdown" data-mobile-dropdown="carpets">
+        <summary aria-expanded="false" aria-controls="carpets-mobile-menu" ${carpetsCurrent}>
+          CARPETS
+          <span class="flooring-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="mobile-flooring-menu" id="carpets-mobile-menu">
+          <a href="${wallToWallCarpetLink}" ${pageCurrent("wall-to-wall-carpet.html")}>WALL TO WALL CARPET</a>
+          <a href="${carpetTilesLink}" ${pageCurrent("carpet-tiles.html")}>CARPET TILES</a>
         </div>
       </details>
 
@@ -573,10 +613,6 @@
 
       <a href="${podsLink}">
         ${labels.pods}
-      </a>
-
-      <a href="${projectLink}">
-        ${labels.projects}
       </a>
 
       <a href="${floorVisualizerLink}">

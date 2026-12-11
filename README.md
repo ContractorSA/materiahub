@@ -1,42 +1,47 @@
-# Materia Hub homepage
+# Materia Hub
 
-Responsive one-page HTML/CSS/JS website adapted from the supplied Materia Hub company presentation.
+Static HTML, CSS and JavaScript website with Greek, English and Portuguese editions.
 
-## Files
-- `index.html`
-- `styles.css`
-- `script.js`
+## Build and deployment
 
-## Replace image placeholders
-Search `index.html` for `data-image=`. Replace a placeholder block such as:
+Node.js 20 or newer is required. No npm dependencies are needed.
 
-```html
-<div class="hero-media media-placeholder" data-image="HERO IMAGE URL"></div>
+```bash
+npm run build
+npm run check:articles
+npm run check:carpets
 ```
 
-with:
+The build produces the public website in `dist/`. Vercel reads `vercel.json` and runs the same build command. Keep the source files and their folder structure when uploading an update.
 
-```html
-<div class="hero-media" style="background-image:url('YOUR_RAW_GITHUB_IMAGE_URL')"></div>
-```
+The build generates localized pages, canonical and language links, the shared header/footer and `dist/sitemap.xml`. The maintained root `sitemap.xml` is a copy of the current generated sitemap.
 
-You can keep `data-parallax` where it exists:
+## Shared appearance and navigation
 
-```html
-<div class="hero-media" data-parallax style="background-image:url('YOUR_URL')"></div>
-```
+- `styles.css`: shared visual styles, including the Tapibel collection pages.
+- `script.js`: shared interactions, including collection search.
+- `ui.js`: shared header/footer markup in all three languages.
+- `header.js`: desktop dropdowns, keyboard interaction and mobile navigation.
+- `language.js`: language switching and localized internal links.
+- `translations/`: maintained page text in Greek, English and Portuguese.
 
-## Logo
-The logo in the header is a CSS placeholder. Replace the `.brand-mark` element with an `<img>` when the final SVG/PNG logo is available.
+## Tapibel collections
 
-## Included interactions
-- sticky transparent-to-dark header
-- full-screen mobile menu
-- fade/slide reveals using IntersectionObserver
-- parallax hero and CTA backgrounds
-- animated counters
-- accordion support section
-- reduced-motion accessibility support
+The CARPETS menu contains `wall-to-wall-carpet.html` and `carpet-tiles.html`. Their English and Portuguese URLs are generated automatically beneath `/en/` and `/pt/`.
 
-## Deploy on GitHub Pages
-Upload all three files to the repository root and enable GitHub Pages from the repository settings.
+The supplied catalog contains 37 wall-to-wall collections and 30 carpet-tile collections, matching the two official Tapibel listings used for this update. Every card opens its corresponding Tapibel product page in a new tab. Product cards are present in the static HTML and remain usable without JavaScript.
+
+All 85 unique listing photographs and hero images are stored locally in `tapibelimg/`. Each card includes the original scene and alternate detail photo. The WebP assets preserve the original composition, with maximum dimensions of 1200 px for product images and 1800 px for heroes. Product images load lazily.
+
+`tapibel-catalog.json` records collection names, exact destination links, local image paths, dimensions and source URLs. The build uses it for the CollectionPage / ItemList structured data; `tools/verify-carpets.mjs` verifies that the static cards and all image assignments match it. When updating a collection, update both its catalog entry and the corresponding source HTML card. Keep the translation dictionaries and image dimension attributes consistent.
+
+Official listing sources:
+
+- https://www.tapibel.be/wall-to-wall-carpet
+- https://www.tapibel.be/carpet-tiles
+
+The catalogue is a maintained snapshot, not an automatic synchronization with Tapibel.
+
+## Articles
+
+Article content, images, categories and generation tools are in `articles/`. See `articles/README.md` for the editorial workflow and photo-source fields.

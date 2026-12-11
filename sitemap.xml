@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://materiahub.gr/carpet-tiles.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/carpet-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/carpet-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/carpet-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/carpet-tiles.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/carpet-tiles.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/carpet-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/carpet-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/carpet-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/carpet-tiles.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/carpet-tiles.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/carpet-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/carpet-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/carpet-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/carpet-tiles.html"/>
+  </url>
+  <url>
     <loc>https://materiahub.gr/cookie-policy.html</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/cookie-policy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/cookie-policy.html"/>
@@ -167,6 +188,27 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/terms-of-use.html"/>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/terms-of-use.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/terms-of-use.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/wall-to-wall-carpet.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/wall-to-wall-carpet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/wall-to-wall-carpet.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/wall-to-wall-carpet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/wall-to-wall-carpet.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/wall-to-wall-carpet.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/wall-to-wall-carpet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/wall-to-wall-carpet.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/wall-to-wall-carpet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/wall-to-wall-carpet.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/wall-to-wall-carpet.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/wall-to-wall-carpet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/wall-to-wall-carpet.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/wall-to-wall-carpet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/wall-to-wall-carpet.html"/>
   </url>
   <url>
     <loc>https://materiahub.gr/articles/</loc>

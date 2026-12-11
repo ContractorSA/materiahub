@@ -3462,3 +3462,216 @@ body .material-card:focus-visible .material-title {
     flex-shrink: 0;
   }
 }
+
+
+/* =========================================================
+   TAPIBEL COLLECTIONS — shared Materia Hub styles
+   ========================================================= */
+
+.tapibel-page { background: var(--paper); }
+.tapibel-page main { overflow: clip; }
+.tapibel-page .tapibel-hero {
+  position: relative;
+  min-height: clamp(590px, 78svh, 900px);
+  display: flex;
+  align-items: flex-end;
+  isolation: isolate;
+  color: #fff;
+  background: #141413;
+}
+.tapibel-hero-media { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.tapibel-hero-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.tapibel-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.30) 70%), linear-gradient(0deg, rgba(0,0,0,.57), transparent 70%);
+}
+.tapibel-hero-content { position: relative; padding-top: 185px; padding-bottom: 90px; }
+.tapibel-hero .eyebrow { color: #fff; margin-bottom: 24px; }
+.tapibel-hero h1 {
+  max-width: 1030px;
+  margin: 0 0 28px;
+  color: #fff;
+  font-family: Montserrat, Arial, sans-serif;
+  font-weight: 500;
+  font-size: clamp(48px, 6.4vw, 94px);
+  line-height: 1.03;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.tapibel-hero-copy { max-width: 640px; margin: 0; color: rgba(255,255,255,.86); font-size: clamp(17px, 1.5vw, 21px); line-height: 1.75; }
+.tapibel-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 36px; }
+.tapibel-actions a {
+  min-height: 49px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 15px 23px;
+  border: 1px solid rgba(255,255,255,.48);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  transition: background-color .25s, border-color .25s, transform .25s;
+}
+.tapibel-actions a:first-child { background: var(--gold); border-color: var(--gold); color: #fff; }
+.tapibel-actions a:hover { background: #a11b25; border-color: #a11b25; color: #fff; transform: translateY(-2px); }
+.tapibel-actions a:focus-visible, .tapibel-category-nav a:focus-visible, .tapibel-credit a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.tapibel-category-nav { background: #090a0b; color: rgba(255,255,255,.68); border-top: 1px solid rgba(255,255,255,.15); }
+.tapibel-category-nav .container { display: flex; flex-wrap: wrap; gap: 10px 40px; }
+.tapibel-category-nav a { position: relative; display: inline-block; padding: 25px 0; font-size: 11px; font-weight: 700; letter-spacing: .12em; line-height: 1.5; text-transform: uppercase; }
+.tapibel-category-nav a[aria-current="page"], .tapibel-category-nav a:hover { color: #fff; }
+.tapibel-category-nav a[aria-current="page"]::after { position: absolute; content: ""; inset: auto 0 0; height: 3px; background: var(--gold); }
+.tapibel-intro, .tapibel-benefits, .tapibel-technical, .tapibel-catalog { padding: clamp(65px, 7vw, 110px) 0; }
+.tapibel-intro-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(35px, 7vw, 105px); align-items: start; }
+.tapibel-page h2 { font-family: Montserrat, Arial, sans-serif; font-size: clamp(32px, 3.8vw, 54px); font-weight: 500; line-height: 1.12; letter-spacing: -.035em; margin: 18px 0 0; text-wrap: balance; }
+.tapibel-intro-copy { max-width: 710px; }
+.tapibel-intro-copy p, .tapibel-technical p { font-size: 17px; line-height: 1.9; color: #575653; margin: 0 0 20px; }
+.tapibel-intro-copy p:last-child { margin-bottom: 0; }
+.tapibel-intro-copy a, .tapibel-technical a { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--gold); }
+.tapibel-benefits { background: #e9e6de; padding-top: 58px; padding-bottom: 58px; }
+.tapibel-benefits-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tapibel-benefit { padding: 10px 28px; border-left: 1px solid rgba(10,10,10,.17); }
+.tapibel-benefit:first-child { border-left: 0; padding-left: 0; }
+.tapibel-benefit:last-child { padding-right: 0; }
+.tapibel-benefit > span, .tapibel-benefit > b { display: block; color: var(--gold); font-size: 11px; font-weight: 700; letter-spacing: .12em; margin-bottom: 24px; }
+.tapibel-benefit h3 { font-family: Montserrat, Arial, sans-serif; font-weight: 500; font-size: 21px; line-height: 1.25; letter-spacing: -.025em; margin: 0 0 14px; }
+.tapibel-benefit p { color: #575653; font-size: 14px; line-height: 1.8; margin: 0; }
+.tapibel-technical { background: #141514; color: #fff; }
+.tapibel-technical-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(35px, 7vw, 105px); align-items: center; }
+.tapibel-technical h2 { margin-bottom: 28px; }
+.tapibel-technical p { color: rgba(255,255,255,.7); }
+.tapibel-technical .eyebrow { color: #d7d2c8; }
+.tapibel-technical-specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin: 0; }
+.tapibel-technical-specs > div { padding: 25px 0; border-top: 1px solid rgba(255,255,255,.25); }
+.tapibel-technical-specs dt { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: rgba(255,255,255,.65); line-height: 1.6; margin-bottom: 18px; }
+.tapibel-technical-specs dd { margin: 0; font-family: Montserrat, Arial, sans-serif; font-size: clamp(27px, 3vw, 43px); letter-spacing: -.045em; line-height: 1.2; }
+.tapibel-technical-specs small { display: block; font-family: Manrope, Arial, sans-serif; font-size: 12px; color: rgba(255,255,255,.6); letter-spacing: 0; margin-top: 12px; }
+.tapibel-catalog { scroll-margin-top: 126px; }
+.tapibel-section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 35px; margin-bottom: 36px; }
+.tapibel-section-head h2 { margin-bottom: 16px; }
+.tapibel-section-head p { font-size: 14px; line-height: 1.75; color: #66645f; max-width: 570px; }
+.tapibel-search { flex: 0 1 330px; min-width: 240px; }
+.tapibel-search label { display: block; margin-bottom: 12px; font-size: 10px; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+.tapibel-search input { display: block; width: 100%; min-height: 49px; border: 0; border-bottom: 1px solid #8e8980; background: transparent; padding: 12px 0; color: var(--ink); font-family: Manrope, Arial, sans-serif; font-size: 15px; border-radius: 0; }
+.tapibel-search input:focus { outline: 0; border-bottom: 2px solid var(--gold); }
+.tapibel-search input::placeholder { color: #76736c; opacity: 1; }
+[data-tapibel-count] { font-size: 11px; font-weight: 600; color: #66645f; letter-spacing: .09em; text-transform: uppercase; }
+.tapibel-product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 24px; margin-top: 28px; }
+.tapibel-product-card { display: block; min-width: 0; background: #faf9f5; color: var(--ink); border: 1px solid rgba(10,10,10,.08); transition: transform .45s cubic-bezier(.16,1,.3,1), box-shadow .45s, border-color .3s; }
+.tapibel-product-card[hidden] { display: none !important; }
+.tapibel-product-media { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: #d8d5cd; }
+.tapibel-product-image, .tapibel-product-image-alt { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .55s ease, transform .75s cubic-bezier(.16,1,.3,1); }
+.tapibel-product-image-alt { opacity: 0; }
+.tapibel-product-brand { position: absolute; z-index: 1; top: 16px; left: 16px; padding: 8px 11px; color: #fff; background: rgba(15,15,15,.58); border: 1px solid rgba(255,255,255,.3); font-size: 9px; font-weight: 700; line-height: 1.2; letter-spacing: .15em; backdrop-filter: blur(7px); transition: background-color .3s; }
+.tapibel-product-meta { display: flex; justify-content: space-between; align-items: center; gap: 18px; min-height: 98px; padding: 22px 23px; }
+.tapibel-product-meta h3 { margin: 0; font-family: Montserrat, Arial, sans-serif; font-weight: 500; font-size: clamp(18px, 1.6vw, 23px); line-height: 1.25; letter-spacing: -.025em; }
+.tapibel-product-link { display: inline-flex; align-items: center; justify-content: flex-end; flex-shrink: 0; gap: 8px; max-width: 110px; color: var(--gold); font-size: 10px; line-height: 1.6; font-weight: 700; letter-spacing: .055em; text-transform: uppercase; }
+.tapibel-product-link svg { width: 19px; height: 19px; flex-shrink: 0; transition: transform .3s; }
+.tapibel-product-arrow { font-size: 21px; line-height: 1; transition: transform .3s; }
+.tapibel-benefits-heading { margin-top: 0 !important; margin-bottom: 42px !important; }
+.tapibel-catalog-tools { display: flex; align-items: flex-end; justify-content: space-between; gap: 48px; margin: 0 0 36px; }
+.tapibel-catalog-intro { max-width: 630px; color: #66645f; font-size: 15px; line-height: 1.85; margin: 0; }
+.tapibel-catalog-tools .tapibel-search { flex-shrink: 0; }
+.tapibel-layers { padding-left: 20px; margin-top: 25px; color: rgba(255,255,255,.75); font-size: 14px; line-height: 1.8; }
+.tapibel-layers li { padding-left: 8px; margin: 8px 0; }
+.tapibel-layers li::marker { color: #c6656d; }
+.tapibel-technical-note { margin: 24px 0 0 !important; font-size: 12px !important; line-height: 1.7 !important; }
+.tapibel-product-card:focus-visible .tapibel-product-arrow { transform: translate(2px, -2px); }
+.tapibel-product-card:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
+.tapibel-product-card:focus-visible .tapibel-product-image-alt { opacity: 1; }
+.tapibel-product-card:focus-visible .tapibel-product-link svg { transform: translate(2px, -2px); }
+@media (hover: hover) and (pointer: fine) {
+  .tapibel-product-card:hover { transform: translateY(-7px); border-color: rgba(140,19,27,.4); box-shadow: 0 22px 45px rgba(0,0,0,.1); }
+  .tapibel-product-card:hover .tapibel-product-image-alt { opacity: 1; }
+  .tapibel-product-card:hover .tapibel-product-link svg { transform: translate(2px, -2px); }
+  .tapibel-product-card:hover .tapibel-product-arrow { transform: translate(2px, -2px); }
+  .tapibel-product-card:hover .tapibel-product-brand { background: var(--gold); }
+}
+[data-tapibel-empty] { padding: 50px 0; font-size: 17px; color: #66645f; border-top: 1px solid var(--line); }
+[data-tapibel-empty][hidden] { display: none; }
+.tapibel-credit { font-size: 12px; line-height: 1.8; color: #6b6861; padding-top: 28px; margin-top: 28px; border-top: 1px solid var(--line); }
+.tapibel-credit a { text-decoration: underline; text-underline-offset: 4px; }
+.tapibel-cta { padding: clamp(65px, 7vw, 105px) 0; background: #e5e1d8; }
+.tapibel-cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 50px; }
+.tapibel-cta h2 { max-width: 760px; margin: 0 0 22px; }
+.tapibel-cta p { max-width: 700px; margin: 0; font-size: 16px; line-height: 1.85; color: #575653; }
+.tapibel-cta .tapibel-actions { flex-shrink: 0; margin-top: 0; }
+.tapibel-cta .tapibel-actions a { border-color: var(--gold); color: #fff; }
+.tapibel-cta .tapibel-button--outline { color: var(--gold) !important; }
+.tapibel-cta .tapibel-button--outline:hover { color: #fff !important; }
+
+@media (max-width: 1100px) {
+  .tapibel-benefits-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 0; }
+  .tapibel-benefit:nth-child(3) { border-left: 0; padding-left: 0; }
+  .tapibel-benefit:nth-child(2) { padding-right: 0; }
+  .tapibel-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tapibel-product-meta h3 { font-size: 21px; }
+  .tapibel-cta-inner { align-items: flex-start; flex-direction: column; gap: 28px; }
+}
+@media (max-width: 800px) {
+  .tapibel-intro-grid, .tapibel-technical-grid { grid-template-columns: 1fr; gap: 32px; }
+  .tapibel-section-head { flex-direction: column; align-items: stretch; gap: 22px; }
+  .tapibel-search { flex: initial; width: 100%; max-width: 440px; min-width: 0; }
+  .tapibel-catalog-tools { flex-direction: column; align-items: stretch; gap: 24px; }
+  .tapibel-catalog-tools .tapibel-search { flex: initial; }
+  .tapibel-hero-content { padding-top: 165px; padding-bottom: 65px; }
+  .tapibel-product-meta { padding: 18px; flex-direction: column; align-items: flex-start; gap: 12px; min-height: 110px; }
+  .tapibel-product-link { max-width: none; }
+}
+@media (max-width: 540px) {
+  .tapibel-page .tapibel-hero { min-height: 620px; }
+  .tapibel-hero-content { padding-top: 160px; padding-bottom: 55px; }
+  .tapibel-hero h1 { font-size: clamp(42px, 11vw, 58px); letter-spacing: -.04em; }
+  .tapibel-hero-copy { font-size: 16px; line-height: 1.75; }
+  .tapibel-hero .eyebrow { font-size: 9px; letter-spacing: .14em; }
+  .tapibel-actions { gap: 10px; }
+  .tapibel-actions a { padding: 14px 16px; font-size: 10px; }
+  .tapibel-category-nav .container { gap: 0 24px; }
+  .tapibel-category-nav a { font-size: 9px; letter-spacing: .07em; padding: 22px 0; }
+  .tapibel-intro-copy p, .tapibel-technical p { font-size: 16px; }
+  .tapibel-benefits-grid { gap: 28px 0; }
+  .tapibel-benefit { padding: 0 16px; }
+  .tapibel-benefit h3 { font-size: 18px; }
+  .tapibel-benefit p { font-size: 13px; }
+  .tapibel-benefit > span { margin-bottom: 16px; }
+  .tapibel-technical-specs { gap: 20px; }
+  .tapibel-technical-specs dd { font-size: 29px; }
+  .tapibel-product-grid { gap: 18px 12px; }
+  .tapibel-product-media { aspect-ratio: 1 / 1; }
+  .tapibel-product-meta { padding: 14px 11px; gap: 10px; min-height: 100px; }
+  .tapibel-product-meta h3 { font-size: 16px; }
+  .tapibel-product-link { font-size: 8px; letter-spacing: .02em; gap: 5px; }
+  .tapibel-product-link svg { width: 15px; height: 15px; }
+  .tapibel-product-arrow { font-size: 17px; }
+  .tapibel-product-brand { top: 10px; left: 10px; padding: 6px 8px; font-size: 8px; }
+  .tapibel-credit { font-size: 11px; }
+  .tapibel-catalog { scroll-margin-top: 110px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tapibel-page *, .tapibel-page *::before, .tapibel-page *::after { scroll-behavior: auto !important; }
+  .tapibel-product-card, .tapibel-product-image, .tapibel-product-image-alt, .tapibel-product-link svg, .tapibel-product-arrow, .tapibel-product-brand, .tapibel-actions a { transition: none; }
+  .tapibel-product-card:hover, .tapibel-actions a:hover { transform: none; }
+  .tapibel-page .reveal { opacity: 1; transform: none; }
+}
+
+
+/* Current category and page for the shared Flooring / Carpets disclosures. */
+.flooring-trigger[aria-current="location"]::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.desktop-nav .flooring-menu a[aria-current="page"] {
+  background: var(--gold);
+}
+
+.mobile-menu nav .mobile-flooring-menu a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: .25em;
+}
+

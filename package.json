@@ -6,7 +6,8 @@
   "description": "Materia Hub static website with shared EL, EN and PT translations",
   "scripts": {
     "build": "node tools/build.mjs",
-    "check:articles": "node articles/verify.mjs"
+    "check:articles": "node articles/verify.mjs",
+    "check:carpets": "node tools/verify-carpets.mjs"
   },
   "engines": {
     "node": ">=20"

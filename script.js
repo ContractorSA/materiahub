@@ -211,6 +211,39 @@ if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
+/* Tapibel collection search. Product links remain ordinary static anchors. */
+$$('[data-tapibel-catalog]').forEach(catalog => {
+  const search = $('[data-tapibel-search]', catalog);
+  const count = $('[data-tapibel-count]', catalog);
+  const empty = $('[data-tapibel-empty]', catalog);
+  const cards = $$('[data-tapibel-product]', catalog);
+  if (!search || !count || !empty) return;
+
+  const normalize = value => String(value).normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const names = new Map(cards.map(card => [card, normalize(card.dataset.productName)]));
+
+  function filterCollections() {
+    const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+    let visible = 0;
+    for (const card of cards) {
+      const matches = terms.every(term => names.get(card).includes(term));
+      card.hidden = !matches;
+      if (matches) visible++;
+    }
+    const translated = window.MateriaI18n?.t('catalog.count');
+    const format = translated && translated !== 'catalog.count'
+      ? translated : '{count} / {total}';
+    count.textContent = format.replace('{count}', String(visible)).replace('{total}', String(cards.length));
+    empty.hidden = visible !== 0;
+  }
+
+  search.addEventListener('input', filterCollections);
+  search.addEventListener('search', filterCollections);
+  document.addEventListener('materia:languagechange', filterCollections);
+  filterCollections();
+});
+
 
 
 /* ========================================

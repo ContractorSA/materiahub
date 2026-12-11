@@ -4,6 +4,7 @@
   const LANGUAGES = ["el", "en", "pt"];
   const PAGE_NAMES = new Set([
     "index.html", "solutions.html", "designers.html", "pods.html",
+    "wall-to-wall-carpet.html", "carpet-tiles.html",
     "floorvisualizer.html", "privacy-policy.html", "terms-of-use.html",
     "cookie-policy.html", "thank-you.html"
   ]);
