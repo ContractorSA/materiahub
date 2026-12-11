@@ -7,7 +7,10 @@
       "category": "guides",
       "image": "01-dapeda-vinyliou-odigos.webp",
       "datePublished": null,
-      "dateModified": null
+      "dateModified": null,
+      "categories": [
+        "hotels"
+      ]
     },
     {
       "number": 2,
@@ -28,42 +31,60 @@
       "category": "acoustics",
       "image": "04-ichoaporrofitika-dapeda.webp",
       "datePublished": null,
-      "dateModified": null
+      "dateModified": null,
+      "categories": [
+        "hotels"
+      ]
     },
     {
       "number": 5,
       "category": "design",
       "image": "05-yfanta-dapeda-vinyliou.webp",
       "datePublished": null,
-      "dateModified": null
+      "dateModified": null,
+      "categories": [
+        "hotels"
+      ]
     },
     {
       "number": 6,
       "category": "design",
       "image": "06-yfanta-dapeda.webp",
       "datePublished": null,
-      "dateModified": null
+      "dateModified": null,
+      "categories": [
+        "hotels"
+      ]
     },
     {
       "number": 7,
       "category": "acoustics",
       "image": "07-akoustika-dapeda.webp",
       "datePublished": null,
-      "dateModified": null
+      "dateModified": null,
+      "categories": [
+        "hotels"
+      ]
     },
     {
       "number": 8,
       "category": "design",
       "image": "08-interior-design.webp",
       "datePublished": null,
-      "dateModified": null
+      "dateModified": null,
+      "categories": [
+        "hotels"
+      ]
     },
     {
       "number": 9,
       "category": "applications",
       "image": "09-dapeda-xenodocheion.webp",
       "datePublished": null,
-      "dateModified": null
+      "dateModified": null,
+      "categories": [
+        "hotels"
+      ]
     },
     {
       "number": 10,

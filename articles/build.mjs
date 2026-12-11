@@ -23,10 +23,11 @@ const COPY = {
     heading: 'Δάπεδα, υλικά<br>και ιδέες για τον χώρο.',
     intro: 'Οδηγοί επιλογής, σχεδιαστικές προσεγγίσεις και τεχνικές λεπτομέρειες. Η γνώση που χρειάζεστε για την επόμενη απόφαση του έργου σας.',
     journal: 'MATERIA JOURNAL', skip: 'Μετάβαση στα άρθρα', all: 'Όλα',
-    categories: { guides: 'Επιλογή δαπέδου', acoustics: 'Ακουστική', design: 'Υλικά & design', applications: 'Εφαρμογές', marine: 'Ναυτιλία' },
+    categories: { guides: 'Επιλογή δαπέδου', acoustics: 'Ακουστική', design: 'Υλικά & design', applications: 'Εφαρμογές', marine: 'Ναυτιλία', hotels: 'Ξενοδοχεία' },
     singular: 'άρθρο', plural: 'άρθρα', topics: 'Ανακαλύψτε τη θεματική σας', read: 'Διαβάστε το άρθρο', minutes: 'λεπτά ανάγνωσης',
     home: 'Αρχική', breadcrumbs: 'Διαδρομή σελίδας', toc: 'Σε αυτό το άρθρο', author: 'Από τη Materia Hub',
     illustration: 'Εικονογράφηση Materia Journal', image: 'Αφαιρετική εικονογράφηση επιφανειών και υλικών',
+    imageSource: 'Πηγή εικόνας', photography: 'Φωτογραφία',
     back: 'Όλα τα άρθρα', share: 'Αντιγραφή συνδέσμου', copied: 'Ο σύνδεσμος αντιγράφηκε', related: 'Συνεχίστε την ανάγνωση',
     contactKicker: 'ΑΠΟ ΤΗΝ ΙΔΕΑ ΣΤΟ ΕΡΓΟ', contactTitle: 'Το επόμενο βήμα<br>ξεκινά με τον χώρο σας.',
     contactText: 'Μοιραστείτε τη χρήση του χώρου, τα τετραγωνικά και τις απαιτήσεις σας. Ας συζητήσουμε τα υλικά που έχουν θέση στη μελέτη σας.',
@@ -38,10 +39,11 @@ const COPY = {
     heading: 'Flooring, materials<br>and ideas for your space.',
     intro: 'Selection guides, design perspectives and technical details. Knowledge to help you make the next decision for your project.',
     journal: 'MATERIA JOURNAL', skip: 'Skip to articles', all: 'All',
-    categories: { guides: 'Choosing flooring', acoustics: 'Acoustics', design: 'Materials & design', applications: 'Applications', marine: 'Marine' },
+    categories: { guides: 'Choosing flooring', acoustics: 'Acoustics', design: 'Materials & design', applications: 'Applications', marine: 'Marine', hotels: 'Hotels' },
     singular: 'article', plural: 'articles', topics: 'Explore a topic', read: 'Read the article', minutes: 'min read',
     home: 'Home', breadcrumbs: 'Breadcrumb', toc: 'In this article', author: 'By Materia Hub',
     illustration: 'Materia Journal illustration', image: 'Abstract illustration of material surfaces and textures',
+    imageSource: 'Image source', photography: 'Photo',
     back: 'All articles', share: 'Copy link', copied: 'Link copied', related: 'Continue reading',
     contactKicker: 'FROM IDEA TO PROJECT', contactTitle: 'Your next step<br>starts with your space.',
     contactText: 'Share the use of your space, its floor area and your requirements. Let’s discuss the materials that belong in your project.',
@@ -53,10 +55,11 @@ const COPY = {
     heading: 'Pavimentos, materiais<br>e ideias para o seu espaço.',
     intro: 'Guias de escolha, perspetivas de design e pormenores técnicos. Conhecimento para apoiar a próxima decisão do seu projeto.',
     journal: 'MATERIA JOURNAL', skip: 'Ir para os artigos', all: 'Todos',
-    categories: { guides: 'Escolher pavimentos', acoustics: 'Acústica', design: 'Materiais e design', applications: 'Aplicações', marine: 'Náutica' },
+    categories: { guides: 'Escolher pavimentos', acoustics: 'Acústica', design: 'Materiais e design', applications: 'Aplicações', marine: 'Náutica', hotels: 'Hotéis' },
     singular: 'artigo', plural: 'artigos', topics: 'Explore um tema', read: 'Ler o artigo', minutes: 'min de leitura',
     home: 'Início', breadcrumbs: 'Percurso da página', toc: 'Neste artigo', author: 'Por Materia Hub',
     illustration: 'Ilustração Materia Journal', image: 'Ilustração abstrata de superfícies e texturas de materiais',
+    imageSource: 'Fonte da imagem', photography: 'Fotografia',
     back: 'Todos os artigos', share: 'Copiar ligação', copied: 'Ligação copiada', related: 'Continue a leitura',
     contactKicker: 'DA IDEIA AO PROJETO', contactTitle: 'O próximo passo<br>começa no seu espaço.',
     contactText: 'Partilhe a utilização do espaço, a área e os requisitos do projeto. Vamos conversar sobre os materiais que fazem sentido para a sua proposta.',
@@ -69,6 +72,8 @@ function safeHref(raw, language) {
   if (!['https:', 'http:', 'mailto:', 'tel:'].includes(parsed.protocol)) throw new Error(`Unsupported article link: ${raw}`);
   if (parsed.origin === ORIGIN) {
     if (parsed.hash === '#contact') return `${rootURL(language)}#contact`;
+    const page = parsed.pathname.replace(/^\/(?:en|pt)(?=\/|$)/, '');
+    if (['/solutions.html', '/designers.html'].includes(page)) return rootURL(language) + page.slice(1) + parsed.search + parsed.hash;
     return parsed.pathname + parsed.search + parsed.hash;
   }
   return raw;
@@ -169,6 +174,12 @@ function validateArticle(article, language, number) {
     try { url = new URL(source.url); } catch { throw new Error(`Article ${language}/${number}: invalid source URL`); }
     if (!['https:', 'http:'].includes(url.protocol)) throw new Error(`Article ${language}/${number}: unsupported source URL`);
   }
+  const imageSource = article.image_source;
+  if (!imageSource || typeof imageSource.name !== 'string' || !imageSource.name.trim() || typeof imageSource.page_url !== 'string') throw new Error(`Article ${language}/${number}: missing image attribution`);
+  let sourceURL;
+  try { sourceURL = new URL(imageSource.page_url); } catch { throw new Error(`Article ${language}/${number}: invalid image source URL`); }
+  if (!['https:', 'http:'].includes(sourceURL.protocol)) throw new Error(`Article ${language}/${number}: unsupported image source URL`);
+  if (imageSource.credit !== undefined && typeof imageSource.credit !== 'string') throw new Error(`Article ${language}/${number}: invalid image credit`);
 }
 
 function organization() {
@@ -226,12 +237,27 @@ function imageData(article, language) {
   return { ...article.imageInfo, src: `/articles/pics/${article.config.image}`, alt: article.imageInfo.placeholder ? COPY[language].image : (article.image_alt || article.title) };
 }
 
+function categoryIDs(config) {
+  return [...new Set([config.category, ...(config.categories || [])])];
+}
+
+function categoryLabel(config, language) {
+  return categoryIDs(config).map(category => COPY[language].categories[category]).join(' · ');
+}
+
+function imageCaption(article, language) {
+  const copy = COPY[language], source = article.image_source;
+  const description = article.image_caption ? `<span class="article-image-description">${e(article.image_caption)}</span>` : '';
+  const credit = source.credit ? ` · ${copy.photography}: ${e(source.credit)}` : '';
+  return `<figcaption>${description}<span class="article-image-credit">${copy.imageSource}: <a href="${e(safeHref(source.page_url, language))}" target="_blank" rel="noopener noreferrer">${e(source.name)}</a>${credit}</span></figcaption>`;
+}
+
 function card(article, language, { lead = false, related = false } = {}) {
   const copy = COPY[language], image = imageData(article, language), level = related ? 'h3' : 'h2';
-  return `<article class="journal-card${lead ? ' journal-card--lead' : ''}" ${related ? 'data-related-article' : 'data-article-card'}="${article.number}" data-category="${e(article.config.category)}">
+  return `<article class="journal-card${lead ? ' journal-card--lead' : ''}" ${related ? 'data-related-article' : 'data-article-card'}="${article.number}" data-category="${e(categoryIDs(article.config).join(' '))}">
 <a class="journal-card-link" href="${e(articleURL(article, language))}">
 <div class="journal-card-media"><img src="${e(image.src)}" width="${image.width}" height="${image.height}" alt="${image.placeholder ? '' : e(image.alt)}" decoding="async" ${lead ? 'fetchpriority="high" loading="eager"' : 'loading="lazy"'}><span class="journal-card-number" aria-hidden="true">${String(article.number).padStart(2, '0')}</span><span class="journal-card-arrow" aria-hidden="true">${arrow}</span></div>
-<div class="journal-card-copy"><p class="journal-card-meta"><span>${e(copy.categories[article.config.category])}</span><span>${article.minutes} ${copy.minutes}</span></p><${level}>${e(article.title)}</${level}><p class="journal-card-excerpt">${e(article.meta_description)}</p><span class="journal-readmore">${copy.read}${arrow}</span></div>
+<div class="journal-card-copy"><p class="journal-card-meta"><span>${e(categoryLabel(article.config, language))}</span><span>${article.minutes} ${copy.minutes}</span></p><${level}>${e(article.title)}</${level}><p class="journal-card-excerpt">${e(article.meta_description)}</p><span class="journal-readmore">${copy.read}${arrow}</span></div>
 </a></article>`;
 }
 
@@ -288,21 +314,25 @@ function renderArticle(article, language, all, ui) {
     '@type': 'Article', '@id': ORIGIN + pathname + '#article', url: ORIGIN + pathname,
     mainEntityOfPage: { '@type':'WebPage', '@id': ORIGIN + pathname },
     headline: article.title, description: article.meta_description, inLanguage: HTML_LANG[language],
-    articleSection: copy.categories[article.config.category], wordCount: article.words,
+    articleSection: categoryIDs(article.config).map(category => copy.categories[category]), wordCount: article.words,
     author: { '@type':'Organization', name:'Materia Hub', url:ORIGIN + rootURL(language) + '#about' },
     publisher: { '@id': ORIGIN + '/#organization' },
     isPartOf: { '@type':'CollectionPage', '@id': ORIGIN + indexURL(language) + '#page' },
   };
   // An abstract placeholder is deliberately not represented as a real article photo.
   // Replacing the WebP automatically enables the real image in schema on next build.
-  if (!image.placeholder) articleSchema.image = { '@type':'ImageObject', url: ORIGIN + image.src, width: image.width, height: image.height };
+  if (!image.placeholder) articleSchema.image = {
+    '@type':'ImageObject', url: ORIGIN + image.src, width: image.width, height: image.height,
+    caption: article.image_caption || image.alt,
+    creditText: article.image_source.name + (article.image_source.credit ? ' / ' + article.image_source.credit : ''),
+  };
   for (const field of ['datePublished','dateModified']) if (article.config[field]) articleSchema[field] = article.config[field];
   const graph = [organization(), articleSchema, breadcrumbs([{ name:copy.home, url:rootURL(language) }, { name:copy.name, url:indexURL(language) }, { name:article.title, url:pathname }])];
   const dates = [['datePublished', copy.published], ['dateModified', copy.updated]].filter(([field]) => article.config[field]).map(([field,label]) => `<span>${label}: <time datetime="${e(article.config[field])}">${e(dateLabel(article.config[field], language))}</time></span>`).join('');
   const content = `
 <nav class="journal-breadcrumb" aria-label="${copy.breadcrumbs}"><ol><li><a href="${rootURL(language)}">${copy.home}</a></li><li><a href="${indexURL(language)}">${copy.name}</a></li><li aria-current="page">${e(article.title)}</li></ol></nav>
-<header class="article-heading"><p class="journal-kicker">${e(copy.categories[article.config.category])}<span aria-hidden="true">${String(article.number).padStart(2, '0')}</span></p><h1 class="article-title">${e(article.title)}</h1><p class="article-deck">${e(article.meta_description)}</p><div class="article-meta"><a href="${rootURL(language)}#about" rel="author">${copy.author}</a><span>${article.minutes} ${copy.minutes}</span>${dates}</div></header>
-<figure class="article-hero"><img src="${e(image.src)}" alt="${e(image.alt)}" width="${image.width}" height="${image.height}" fetchpriority="high" decoding="async">${image.placeholder ? `<figcaption>${copy.illustration}</figcaption>` : (article.image_caption ? `<figcaption>${e(article.image_caption)}</figcaption>` : '')}</figure>
+<header class="article-heading"><p class="journal-kicker">${e(categoryLabel(article.config, language))}<span aria-hidden="true">${String(article.number).padStart(2, '0')}</span></p><h1 class="article-title">${e(article.title)}</h1><p class="article-deck">${e(article.meta_description)}</p><div class="article-meta"><a href="${rootURL(language)}#about" rel="author">${copy.author}</a><span>${article.minutes} ${copy.minutes}</span>${dates}</div></header>
+<figure class="article-hero"><img src="${e(image.src)}" alt="${e(image.alt)}" width="${image.width}" height="${image.height}" fetchpriority="high" decoding="async">${image.placeholder ? `<figcaption>${copy.illustration}</figcaption>` : imageCaption(article, language)}</figure>
 <div class="article-layout"><aside class="article-sidebar"><nav class="article-toc" aria-label="${copy.toc}"><p class="article-toc-label">${copy.toc}</p><ol>${rendered.headings.map(heading => `<li><a href="#${heading.id}">${e(heading.text)}</a></li>`).join('')}</ol></nav></aside><div class="article-reading"><article class="journal-prose">${rendered.html}</article><footer class="article-end"><a href="${indexURL(language)}">${copy.back}${arrow}</a><button type="button" data-copy-link data-copied-label="${copy.copied}" hidden>${copy.share}</button><span data-copy-status class="article-copy-status" role="status" aria-live="polite"></span></footer></div></div>
 <section class="journal-related" aria-labelledby="related-heading"><p class="journal-kicker">${copy.journal}</p><h2 id="related-heading">${copy.related}</h2><div class="journal-related-grid">${related.map(item => card(item, language, { related: true })).join('\n')}</div></section>`;
   return { pathname, routes, html: shell(language, pathname, routes, content, { title: article.seo_title, description: article.meta_description, graph, image, type:'article' }, ui, true) };
@@ -319,6 +349,7 @@ export async function buildArticles({ root, output, ui }) {
   const all = { el:[], en:[], pt:[] };
   for (const config of catalog.articles) {
     if (!COPY.el.categories[config.category] || !/^[a-z0-9-]+\.webp$/.test(config.image)) throw new Error(`Invalid article configuration ${config.number}`);
+    if (config.categories !== undefined && (!Array.isArray(config.categories) || config.categories.some(category => !Object.hasOwn(COPY.el.categories, category)))) throw new Error(`Invalid article categories ${config.number}`);
     for (const field of ['datePublished', 'dateModified']) if (config[field] && (!/^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(config[field]) || Number.isNaN(Date.parse(config[field])))) throw new Error(`Invalid ${field} on article ${config.number}`);
     const bytes = await readFile(path.join(source, 'pics', config.image));
     const dimensions = webpDimensions(bytes);
