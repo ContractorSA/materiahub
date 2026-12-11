@@ -3681,16 +3681,3 @@ body .material-card:focus-visible .material-title {
 
 
 
-
-
-
-
-
-
-
-
-@media (prefers-reduced-motion: reduce) {
-  #christmas-overlay {
-    display: none !important;
-  }
-}
