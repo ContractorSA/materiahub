@@ -23,9 +23,9 @@
 | 03 | Δάπεδα πλοίων με πιστοποίηση IMO | `articles/pics/03-dapeda-ploion-imo.webp` |
 | 04 | Ηχοαπορροφητικά δάπεδα για επαγγελματικούς χώρους | `articles/pics/04-ichoaporrofitika-dapeda.webp` |
 | 05 | Υφαντά δάπεδα βινυλίου: design, αντοχή και ακουστική | `articles/pics/05-yfanta-dapeda-vinyliou.webp` |
-| 06 | 2TEC2: η αρχιτεκτονική αισθητική του υφαντού βινυλίου | `articles/pics/06-2tec2-yfanta-dapeda.webp` |
-| 07 | ntgrate: υφαντά δάπεδα και ακουστική άνεση | `articles/pics/07-ntgrate-akoustika-dapeda.webp` |
-| 08 | Bolon: υφαντά βινυλικά δάπεδα και interior design | `articles/pics/08-bolon-interior-design.webp` |
+| 06 | Η αρχιτεκτονική αισθητική του υφαντού βινυλίου | `articles/pics/06-yfanta-dapeda.webp` |
+| 07 | Υφαντά δάπεδα και ακουστική άνεση | `articles/pics/07-akoustika-dapeda.webp` |
+| 08 | Υφαντά βινυλικά δάπεδα και interior design | `articles/pics/08-interior-design.webp` |
 | 09 | Πώς να επιλέξετε δάπεδο για ένα ξενοδοχείο | `articles/pics/09-dapeda-xenodocheion.webp` |
 | 10 | Τα κατάλληλα δάπεδα για σύγχρονους χώρους γραφείων | `articles/pics/10-dapeda-grafeion.webp` |
 | 11 | Δάπεδα βινυλίου: πλεονεκτήματα και μειονεκτήματα | `articles/pics/11-dapeda-vinyliou-pleonektimata.webp` |

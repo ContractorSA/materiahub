@@ -19,11 +19,11 @@ const arrow = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-
 const COPY = {
   el: {
     name: 'Άρθρα', title: 'Άρθρα για δάπεδα & design — Materia Hub',
-    description: 'Άρθρα για δάπεδα βινυλίου, PVC, ακουστική, ναυτιλιακές εφαρμογές και υφαντά δάπεδα 2TEC2, ntgrate και Bolon. Οδηγοί επιλογής από τη Materia Hub.',
+    description: 'Άρθρα για δάπεδα βινυλίου, PVC, ακουστική, ναυτιλιακές εφαρμογές και υφαντά δάπεδα. Οδηγοί επιλογής και ιδέες design από τη Materia Hub.',
     heading: 'Δάπεδα, υλικά<br>και ιδέες για τον χώρο.',
     intro: 'Οδηγοί επιλογής, σχεδιαστικές προσεγγίσεις και τεχνικές λεπτομέρειες. Η γνώση που χρειάζεστε για την επόμενη απόφαση του έργου σας.',
     journal: 'MATERIA JOURNAL', skip: 'Μετάβαση στα άρθρα', all: 'Όλα',
-    categories: { guides: 'Επιλογή δαπέδου', acoustics: 'Ακουστική', design: 'Υλικά & design', brands: 'Brands', applications: 'Εφαρμογές', marine: 'Ναυτιλία' },
+    categories: { guides: 'Επιλογή δαπέδου', acoustics: 'Ακουστική', design: 'Υλικά & design', applications: 'Εφαρμογές', marine: 'Ναυτιλία' },
     singular: 'άρθρο', plural: 'άρθρα', topics: 'Ανακαλύψτε τη θεματική σας', read: 'Διαβάστε το άρθρο', minutes: 'λεπτά ανάγνωσης',
     home: 'Αρχική', breadcrumbs: 'Διαδρομή σελίδας', toc: 'Σε αυτό το άρθρο', author: 'Από τη Materia Hub',
     illustration: 'Εικονογράφηση Materia Journal', image: 'Αφαιρετική εικονογράφηση επιφανειών και υλικών',
@@ -34,11 +34,11 @@ const COPY = {
   },
   en: {
     name: 'Articles', title: 'Flooring & design articles — Materia Hub',
-    description: 'Explore vinyl and PVC flooring, acoustics, marine applications and woven flooring by 2TEC2, ntgrate and Bolon. Practical project guides from Materia Hub.',
+    description: 'Explore vinyl and PVC flooring, acoustics, marine applications and woven flooring. Practical project guides and design ideas from Materia Hub.',
     heading: 'Flooring, materials<br>and ideas for your space.',
     intro: 'Selection guides, design perspectives and technical details. Knowledge to help you make the next decision for your project.',
     journal: 'MATERIA JOURNAL', skip: 'Skip to articles', all: 'All',
-    categories: { guides: 'Choosing flooring', acoustics: 'Acoustics', design: 'Materials & design', brands: 'Brands', applications: 'Applications', marine: 'Marine' },
+    categories: { guides: 'Choosing flooring', acoustics: 'Acoustics', design: 'Materials & design', applications: 'Applications', marine: 'Marine' },
     singular: 'article', plural: 'articles', topics: 'Explore a topic', read: 'Read the article', minutes: 'min read',
     home: 'Home', breadcrumbs: 'Breadcrumb', toc: 'In this article', author: 'By Materia Hub',
     illustration: 'Materia Journal illustration', image: 'Abstract illustration of material surfaces and textures',
@@ -49,11 +49,11 @@ const COPY = {
   },
   pt: {
     name: 'Artigos', title: 'Artigos sobre pavimentos e design — Materia Hub',
-    description: 'Explore pavimentos vinílicos e PVC, acústica, aplicações marítimas e pavimentos tecidos 2TEC2, ntgrate e Bolon. Guias de escolha da Materia Hub para o seu projeto.',
+    description: 'Explore pavimentos vinílicos e PVC, acústica, aplicações marítimas e pavimentos tecidos. Guias de escolha e ideias de design da Materia Hub para o seu projeto.',
     heading: 'Pavimentos, materiais<br>e ideias para o seu espaço.',
     intro: 'Guias de escolha, perspetivas de design e pormenores técnicos. Conhecimento para apoiar a próxima decisão do seu projeto.',
     journal: 'MATERIA JOURNAL', skip: 'Ir para os artigos', all: 'Todos',
-    categories: { guides: 'Escolher pavimentos', acoustics: 'Acústica', design: 'Materiais e design', brands: 'Marcas', applications: 'Aplicações', marine: 'Náutica' },
+    categories: { guides: 'Escolher pavimentos', acoustics: 'Acústica', design: 'Materiais e design', applications: 'Aplicações', marine: 'Náutica' },
     singular: 'artigo', plural: 'artigos', topics: 'Explore um tema', read: 'Ler o artigo', minutes: 'min de leitura',
     home: 'Início', breadcrumbs: 'Percurso da página', toc: 'Neste artigo', author: 'Por Materia Hub',
     illustration: 'Ilustração Materia Journal', image: 'Ilustração abstrata de superfícies e texturas de materiais',
@@ -161,7 +161,14 @@ function validateArticle(article, language, number) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(article.slug)) throw new Error(`Invalid article slug ${article.slug}`);
   if (wordCount(article.article_markdown) < 500) throw new Error(`Article ${language}/${number}: incomplete body`);
   if (/^#\s/m.test(article.article_markdown)) throw new Error(`Article ${language}/${number}: the page supplies the only H1`);
-  if (!Array.isArray(article.sources) || !article.sources.length) throw new Error(`Article ${language}/${number}: missing source record`);
+  // General selection guidance may have no external source records.
+  if (!Array.isArray(article.sources)) throw new Error(`Article ${language}/${number}: invalid source records`);
+  for (const source of article.sources) {
+    if (!source || typeof source.title !== 'string' || !source.title.trim() || typeof source.url !== 'string') throw new Error(`Article ${language}/${number}: invalid source record`);
+    let url;
+    try { url = new URL(source.url); } catch { throw new Error(`Article ${language}/${number}: invalid source URL`); }
+    if (!['https:', 'http:'].includes(url.protocol)) throw new Error(`Article ${language}/${number}: unsupported source URL`);
+  }
 }
 
 function organization() {
