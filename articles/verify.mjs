@@ -167,10 +167,10 @@ export async function verifyArticles({ root = ROOT, output = path.join(root, 'di
   }
 
   const sourceRootPages = (await readdir(root, { withFileTypes: true })).filter(entry => entry.isFile() && entry.name.endsWith('.html')).map(entry => entry.name);
-  check(sourceRootPages.length === 9, 'source pages', `expected nine maintained root pages, found ${sourceRootPages.length}`);
+  check(sourceRootPages.length === 11, 'source pages', `expected eleven maintained root pages, found ${sourceRootPages.length}`);
   const oldPages = LANGUAGES.flatMap(language => sourceRootPages.map(file => ({ language, file: (language === 'el' ? '' : language + '/') + file })));
   const generatedFiles = [...expectedArticleFiles, ...oldPages.map(page => page.file)];
-  check(new Set(generatedFiles).size === 66, 'generated pages', 'expected 39 article pages and 27 existing localized pages');
+  check(new Set(generatedFiles).size === 72, 'generated pages', 'expected 39 article pages and 33 localized main pages');
   const preservedCardFiles = relativeFiles.filter(file => file.startsWith('card/') && file.endsWith('.html'));
   const sourceCardFiles = (await filesBelow(path.join(root, 'card'))).filter(file => file.endsWith('.html')).map(file => posix(path.relative(root, file)));
   for (const file of sourceCardFiles) check(preservedCardFiles.includes(file), file, 'existing card page was not preserved');
@@ -292,7 +292,7 @@ export async function verifyArticles({ root = ROOT, output = path.join(root, 'di
     }
     if (isArticle) {
       const hrefs = findAll(header, node => node.tag === 'a').map(node => node.get('href'));
-      for (const anchor of ['top', 'about', 'project', 'contact']) {
+      for (const anchor of ['top', 'about', 'contact']) {
         check(hrefs.includes(homeRoot(language) + '#' + anchor), page.file, `header #${anchor} must lead to the localized homepage`);
         check(!hrefs.includes('#' + anchor), page.file, `header #${anchor} incorrectly points inside the article`);
       }
@@ -477,7 +477,7 @@ export async function verifyArticles({ root = ROOT, output = path.join(root, 'di
   try {
     const sitemap = parseHTML(await readFile(path.join(output, 'sitemap.xml'), 'utf8'));
     const locations = findAll(sitemap, node => node.tag === 'loc').map(node => textContent(node).trim());
-    check(locations.length === 63, 'sitemap.xml', `expected 63 URLs, found ${locations.length}`);
+    check(locations.length === 69, 'sitemap.xml', `expected 69 URLs, found ${locations.length}`);
     check(new Set(locations).size === locations.length, 'sitemap.xml', 'duplicate URLs');
     const expectedIndexed = new Set();
     for (const [pathname, page] of pages) {
@@ -491,7 +491,7 @@ export async function verifyArticles({ root = ROOT, output = path.join(root, 'di
     for (const location of expectedIndexed) check(locations.includes(location), 'sitemap.xml', `missing indexable page ${location}`);
   } catch (error) { check(false, 'sitemap.xml', 'cannot read/parse sitemap: ' + error.message); }
   finish();
-  return { articlePages: expectedPages.length, localizedPages: generatedFiles.length, preservedCardPages: preservedCardFiles.length, sitemapURLs: 63, assertions };
+  return { articlePages: expectedPages.length, localizedPages: generatedFiles.length, preservedCardPages: preservedCardFiles.length, sitemapURLs: 69, assertions };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

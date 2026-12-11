@@ -133,7 +133,7 @@ function setMetadata(tree, head, file, language) {
   for (const meta of findAll(head, node => node.tag === 'meta' && node.get('property') === 'og:url')) meta.set('content', canonical);
 }
 
-function render(file, source, dictionary, language, ui, knownPages) {
+function render(file, source, dictionary, language, ui, knownPages, carpetCatalog) {
   const tree = parseHTML(source);
   translate(tree, dictionary, language);
   const head = one(tree, node => node.tag === 'head', 'head element');
@@ -143,6 +143,32 @@ function render(file, source, dictionary, language, ui, knownPages) {
   normalizeLinksAndAssets(tree, language, file, knownPages);
   ensureSharedScripts(head, file.slice(0, -5));
   setMetadata(tree, head, file, language);
+  const carpetCategory = carpetCatalog.categories[file.slice(0, -5)];
+  if (carpetCategory) {
+    const url = ORIGIN + pageURL(file, language);
+    const schema = {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      '@id': url,
+      url,
+      name: dictionary[language]['meta.title'],
+      description: dictionary[language]['meta.description'],
+      inLanguage: HTML_LANG[language],
+      image: ORIGIN + carpetCategory.hero_image,
+      isBasedOn: carpetCategory.source_url,
+      publisher: { '@type': 'Organization', name: 'Materia Hub', url: ORIGIN + '/' },
+      mainEntity: {
+        '@type': 'ItemList',
+        name: carpetCategory.title + ' — Tapibel',
+        numberOfItems: carpetCategory.products.length,
+        itemListElement: carpetCategory.products.map((product, index) => ({
+          '@type': 'ListItem', position: index + 1, name: product.name, url: product.url
+        }))
+      }
+    };
+    const json = JSON.stringify(schema).replaceAll('<', '\\u003c');
+    head.children.push(...fragment('\n<script type="application/ld+json" id="materia-carpet-schema">' + json + '</script>\n'));
+  }
   const noindex = findAll(head, node => node.tag === 'meta' && (node.get('name') || '').toLowerCase() === 'robots').some(node => /\bnoindex\b/i.test(node.get('content') || ''));
   return { html: serialize(tree), noindex };
 }
@@ -162,6 +188,7 @@ async function build() {
   const files = entries.filter(entry => entry.isFile() && entry.name.endsWith('.html')).map(entry => entry.name).sort();
   if (!files.includes('index.html')) throw new Error('Missing source index.html');
   const knownPages = new Set(files);
+  const carpetCatalog = JSON.parse(await readFile(path.join(ROOT, 'tapibel-catalog.json'), 'utf8'));
   const sources = new Map();
   // Validate all input before replacing a previous successful deployment folder.
   for (const script of REQUIRED_SCRIPTS) await access(path.join(ROOT, script));
@@ -179,7 +206,7 @@ async function build() {
   try {
     // Copy root public assets, preserving card pages and the complete image directory.
     for (const entry of entries) {
-      if (entry.isDirectory() && ['images', 'card'].includes(entry.name)) {
+      if (entry.isDirectory() && ['images', 'card', 'tapibelimg'].includes(entry.name)) {
         await cp(path.join(ROOT, entry.name), path.join(STAGING, entry.name), { recursive: true });
       } else if (entry.isFile() && /\.(?:js|css|png|jpe?g|webp|gif|svg|ico|webmanifest|txt|pdf|woff2?)$/i.test(entry.name)) {
         await cp(path.join(ROOT, entry.name), path.join(STAGING, entry.name));
@@ -192,7 +219,7 @@ async function build() {
       await writeFile(path.join(STAGING, 'translations', file.slice(0, -5) + '.js'), 'window.MateriaPageTranslations = ' + data + ';\n');
       let indexed = true;
       for (const language of LANGUAGES) {
-        const rendered = render(file, source, dictionary, language, ui, knownPages);
+        const rendered = render(file, source, dictionary, language, ui, knownPages, carpetCatalog);
         const target = path.join(STAGING, language === 'el' ? '' : language, file);
         await mkdir(path.dirname(target), { recursive: true });
         await writeFile(target, rendered.html);
