@@ -1,0 +1,370 @@
+/* Pair the wide material detail with a view of the installed acoustic tiles. */
+.material-highlights {
+  display: grid;
+  grid-template-columns: minmax(0,7fr) minmax(0,5fr);
+  grid-auto-rows: clamp(310px,34vw,480px);
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.material-feature {
+  --feature-pad: clamp(20px,2.1vw,32px);
+  --feature-arrow: 44px;
+}
+
+.material-feature img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+}
+
+.material-highlights .material-feature::before,
+body .material-highlights .material-feature:is(:hover,:focus-visible)::before {
+  opacity: 1;
+  background: linear-gradient(0deg,rgba(16,12,10,.83),rgba(16,12,10,.48) 19%,transparent 51%);
+}
+
+.material-feature .material-company {
+  top: var(--feature-pad);
+  left: var(--feature-pad);
+}
+
+.material-feature .material-title {
+  left: var(--feature-pad);
+  bottom: var(--feature-pad);
+  right: calc(var(--feature-pad) + var(--feature-arrow) + 15px);
+  max-width: none;
+  font-size: clamp(25px,2.4vw,36px);
+  font-weight: 500;
+  opacity: 1;
+}
+
+.material-caption {
+  display: block;
+  margin-top: 8px;
+  font: 500 clamp(13px,1.05vw,16px)/1.4 Manrope,Arial,sans-serif;
+  letter-spacing: 0;
+  text-wrap: pretty;
+}
+
+.material-highlights .material-feature::after {
+  content: "↗";
+  inset: auto var(--feature-pad) var(--feature-pad) auto;
+  display: grid;
+  place-items: center;
+  width: var(--feature-arrow);
+  height: var(--feature-arrow);
+  padding: 0;
+  font: 21px/1 "Segoe UI Symbol","Apple Symbols","DejaVu Sans",sans-serif;
+  font-variant-emoji: text;
+  letter-spacing: 0;
+  color: #fff;
+  background: rgba(15,13,12,.32);
+  border: 1px solid rgba(255,255,255,.66);
+  opacity: 1;
+  transform: none;
+}
+
+.material-highlights .material-feature:is(:hover,:focus-visible)::after {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+@media (max-width: 768px) {
+  .material-highlights {
+    grid-template-columns: minmax(0,1fr);
+    grid-auto-rows: auto;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .material-feature {
+    --feature-pad: clamp(16px,4vw,24px);
+    --feature-arrow: 36px;
+    aspect-ratio: 5 / 4;
+  }
+  .material-feature:first-child { aspect-ratio: 3 / 2; }
+  .material-feature img { position: absolute; inset: 0; }
+  .material-feature .material-title { font-size: clamp(23px,6.3vw,32px); }
+  .material-caption { margin-top: 5px; }
+  .material-highlights .material-feature::before,
+  body .material-highlights .material-feature:is(:hover,:focus-visible)::before {
+    background: linear-gradient(0deg,rgba(16,12,10,.86),rgba(16,12,10,.48) 28%,transparent 66%);
+  }
+}
+
+/* Allura recommendation. The dialog owns focus and sits above the fixed header. */
+html:has(.arch-pick[open]) { overflow: hidden; }
+
+.arch-pick {
+  --pick-paper: #f9f8f4;
+  --pick-gap: clamp(26px,4vw,48px);
+  --pick-inset: 20px;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  width: min(940px,calc(100% - 48px));
+  max-width: none;
+  max-height: none;
+  border: 0;
+  overflow: hidden;
+  color: #201f1d;
+  background: var(--pick-paper);
+  box-shadow: 0 24px 90px rgba(0,0,0,.4);
+}
+
+.arch-pick:not([open]) { display: none; }
+
+.arch-pick::backdrop {
+  background: rgba(9,8,7,.64);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+.arch-pick__scroll {
+  max-height: calc(100vh - 48px);
+  max-height: calc(100dvh - 48px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.arch-pick__layout {
+  display: grid;
+  grid-template-columns: minmax(0,46fr) minmax(0,54fr);
+}
+
+.arch-pick button {
+  appearance: none;
+  border: 0;
+  margin: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+  border-radius: 0;
+}
+
+.arch-pick__close {
+  position: absolute;
+  z-index: 2;
+  right: 12px;
+  top: 12px;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  place-items: center;
+  color: #252220;
+  background: var(--pick-paper);
+  transition: background-color .2s, color .2s;
+}
+
+.arch-pick__close:hover { color: var(--gold); background: #edeae4; }
+
+.arch-pick__visual {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #c4a78d;
+}
+
+.arch-pick__photos,
+.arch-pick__photos img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.arch-pick__photos img {
+  object-fit: cover;
+  transition: opacity .42s ease, transform .6s cubic-bezier(.16,1,.3,1);
+}
+
+.arch-pick__photos img[aria-hidden="true"] { opacity: 0; transform: scale(1.035); }
+
+.arch-pick__badge,
+.arch-pick__switch {
+  position: absolute;
+  left: var(--pick-inset);
+  color: #fff;
+}
+
+.arch-pick__badge {
+  top: var(--pick-inset);
+  padding: 11px 15px;
+  background: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.arch-pick .arch-pick__switch {
+  bottom: var(--pick-inset);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 15px;
+  font-size: 13px;
+  font-weight: 700;
+  background: rgba(14,12,11,.87);
+}
+
+.arch-pick .arch-pick__switch:hover { background: #110f0d; }
+
+.arch-pick__info {
+  padding: max(56px,var(--pick-gap)) var(--pick-gap) var(--pick-gap);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.arch-pick__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.arch-pick__brand::before {
+  content: "";
+  width: 30px;
+  height: 1px;
+  background: currentColor;
+}
+
+.arch-pick h2 {
+  margin: 18px 0;
+  font: 500 clamp(33px,4.35vw,48px)/1.07 Montserrat,Arial,sans-serif;
+  letter-spacing: -.05em;
+  color: #1b1917;
+}
+
+.arch-pick h2 span { display: block; }
+
+#pick-copy {
+  margin: 0;
+  font-size: clamp(15px,1.45vw,17px);
+  line-height: 1.65;
+  color: #524d48;
+  text-wrap: pretty;
+}
+
+.arch-pick__specs {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 10px;
+  margin: 26px 0;
+  padding: 20px 0;
+  border-block: 1px solid #dcd7d0;
+}
+
+.arch-pick__specs div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 5px; }
+
+.arch-pick__specs dt {
+  color: #625e59;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.arch-pick__specs dd {
+  margin: 0;
+  color: #262220;
+  font: 500 clamp(20px,2.2vw,24px)/1.15 Montserrat,Arial,sans-serif;
+  letter-spacing: -.035em;
+}
+
+.arch-pick__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  min-height: 54px;
+  padding: 13px 20px;
+  color: #fff;
+  background: var(--gold);
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 700;
+  transition: background-color .22s;
+}
+
+.arch-pick__link svg { flex: none; transition: transform .3s ease; }
+.arch-pick__link:hover { background: #681016; }
+.arch-pick__link:is(:hover,:focus-visible) svg { transform: translate(2px,-2px); }
+.arch-pick :is(a,button):focus-visible { outline: 2px solid #fff; outline-offset: -5px; }
+.arch-pick .arch-pick__close:focus-visible { outline-color: var(--gold); }
+
+@media (max-width: 740px) {
+  .arch-pick {
+    --pick-gap: clamp(18px,5.6vw,32px);
+    --pick-inset: 14px;
+    width: min(490px,calc(100% - 28px));
+  }
+  .arch-pick__scroll { max-height: calc(100vh - 28px); max-height: calc(100dvh - 28px); }
+  .arch-pick__layout { grid-template-columns: minmax(0,1fr); }
+  .arch-pick__visual { height: clamp(155px,28vh,268px); height: clamp(155px,28dvh,268px); }
+  .arch-pick__photos img:first-child { object-position: 50% 45%; }
+  .arch-pick__photos img:last-child { object-position: 50% 74%; }
+  .arch-pick__close { top: 10px; right: 10px; }
+  .arch-pick__badge { padding: 9px 11px; font-size: 10px; }
+  .arch-pick .arch-pick__switch { padding-inline: 12px; font-size: 12px; }
+  .arch-pick__info { padding: var(--pick-gap); }
+  .arch-pick__brand { font-size: 10px; gap: 9px; }
+  .arch-pick__brand::before { width: 22px; }
+  .arch-pick h2 { font-size: clamp(28px,8.4vw,38px); margin: 12px 0; }
+  #pick-copy { font-size: 14px; line-height: 1.55; }
+  .arch-pick__specs { margin: 18px 0; padding: 14px 0; gap: 6px; }
+  .arch-pick__specs dd { font-size: clamp(18px,5vw,22px); }
+  .arch-pick__specs dt { font-size: 11px; }
+  .arch-pick__link { padding: 12px 14px; min-height: 48px; font-size: 14px; }
+}
+
+@media (max-height: 620px) {
+  .arch-pick__specs { padding-block: 12px; margin-block: 14px; }
+  .arch-pick h2 { margin-block: 10px; }
+  .arch-pick__info { padding-bottom: 18px; }
+}
+
+/* Keep the product link in view on landscape phones. */
+@media (min-width: 550px) and (max-height: 520px) {
+  .arch-pick { --pick-inset: 12px; width: min(810px,calc(100% - 24px)); }
+  .arch-pick__scroll { max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); }
+  .arch-pick__layout { grid-template-columns: minmax(0,39fr) minmax(0,61fr); }
+  .arch-pick__visual { height: auto; }
+  .arch-pick__close { top: 3px; right: 3px; }
+  .arch-pick__info { padding: 16px clamp(16px,3vw,26px); }
+  .arch-pick__brand { padding-right: 28px; font-size: 10px; }
+  .arch-pick h2 { font-size: clamp(24px,4vw,32px); margin-block: 7px; }
+  #pick-copy { font-size: 14px; line-height: 1.4; }
+  .arch-pick__specs { padding-block: 9px; margin-block: 9px; }
+  .arch-pick__specs dd { font-size: 18px; }
+  .arch-pick__specs dt { font-size: 11px; }
+  .arch-pick__link { padding: 10px 14px; min-height: 44px; font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .arch-pick[open] { animation: arch-pick-in .44s cubic-bezier(.16,1,.3,1) both; }
+  .arch-pick[open]::backdrop { animation: arch-dim .32s ease both; }
+  @keyframes arch-pick-in {
+    from { opacity: 0; transform: translateY(18px) scale(.985); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes arch-dim { from { opacity: 0; } to { opacity: 1; } }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arch-pick *, body .material-highlights * { transition: none !important; }
+  body .material-highlights .material-feature:is(:hover,:focus-visible),
+  body .material-highlights .material-feature:is(:hover,:focus-visible) span { transform: none; }
+}

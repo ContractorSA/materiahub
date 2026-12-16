@@ -1118,7 +1118,9 @@ content: "ΔΕΙΤΕ ΤΗ ΣΥΛΛΟΓΗ  ↗";
 
   </style>
 
+  <link rel="stylesheet" href="/arch-materia.css">
   <script defer src="/marble-background.js"></script>
+  <script defer src="/arch-materia.js"></script>
 
 </head>
 
@@ -1264,7 +1266,7 @@ viewBox="0 0 1600 1000"
           </div>
 
 
-          <div class="materials-count" data-i18n="materials-count.text">18 ΣΥΛΛΟΓΕΣ</div>
+          <div class="materials-count" data-i18n="materials-count.text">20 ΣΥΛΛΟΓΕΣ</div>
 
 
         </div>
@@ -1273,10 +1275,33 @@ viewBox="0 0 1600 1000"
 
 
 
-        <!-- =================================================
-             ASYMMETRICAL GRID
-             18 COLLECTIONS
-             ================================================= -->
+        <!-- Keep the two featured products above the positioned collection grid. -->
+        <div class="material-highlights">
+          <a class="material-card material-feature"
+             href="https://www.mitera.pt/produto/100/carpe-diem"
+             target="_blank" rel="noopener noreferrer">
+            <img src="/images/designers/carpe-diem.webp" width="1440" height="720"
+                 alt="Πολύχρωμα άνθη σε ανοιχτόχρωμη επιφάνεια" data-i18n-alt="carpe.alt">
+            <span class="material-company">Organoid</span>
+            <span class="material-title">
+              Carpe Diem
+              <span class="material-caption" data-i18n="carpe.caption">Φυσική επιφάνεια με άνθη και φύλλα ελιάς</span>
+            </span>
+            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
+          </a>
+          <a class="material-card material-feature"
+             href="https://www.organoids.com/en/acoustics/modular/acoustic-tiles/"
+             target="_blank" rel="noopener noreferrer">
+            <img src="/images/designers/organoid-acoustic-tiles.webp" width="1000" height="1000"
+                 alt="Γεωμετρική σύνθεση ακουστικών πλακιδίων πάνω από καναπέ" data-i18n-alt="tiles.alt">
+            <span class="material-company">Organoid</span>
+            <span class="material-title">
+              Acoustic Tiles
+              <span class="material-caption" data-i18n="tiles.caption">Ηχοαπορροφητικά πλακίδια τοίχου</span>
+            </span>
+            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
+          </a>
+        </div>
 
 
         <div class="material-grid">
@@ -1583,6 +1608,66 @@ viewBox="0 0 1600 1000"
 
 
   </main>
+
+  <!-- Product recommendation for Arch Materia only. -->
+  <dialog class="arch-pick" id="arch-pick" aria-labelledby="pick-title" aria-describedby="pick-copy">
+    <button class="arch-pick__close" type="button" aria-label="Κλείσιμο" data-i18n-aria-label="pick.close" autofocus>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+           stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+        <path d="M5 5l14 14M19 5 5 19"/>
+      </svg>
+    </button>
+    <div class="arch-pick__scroll">
+      <div class="arch-pick__layout">
+        <div class="arch-pick__visual">
+          <div class="arch-pick__photos" id="pick-photos">
+            <img src="/images/designers/forbo-allura-dryback-07-wood.webp" width="540" height="520"
+                 alt="Λεπτομέρεια του δαπέδου Allura σε απόχρωση Light Giant Oak" data-i18n-alt="pick.detail-alt">
+            <img src="/images/designers/forbo-allura-dryback-07-wood-room.webp" width="540" height="520"
+                 alt="Το δάπεδο Allura σε χώρο αναμονής" data-i18n-alt="pick.room-alt" aria-hidden="true">
+          </div>
+          <span class="arch-pick__badge" lang="en">Best seller</span>
+          <button type="button" class="arch-pick__switch" aria-controls="pick-photos">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 8h18l-4-4M21 16H3l4 4"/>
+            </svg>
+            <span data-i18n="pick.room">Στον χώρο</span>
+            <span data-i18n="pick.detail" hidden>Από κοντά</span>
+          </button>
+        </div>
+        <div class="arch-pick__info">
+          <p class="arch-pick__brand" lang="en">Forbo Flooring Systems</p>
+          <h2 id="pick-title" lang="en">Allura Dryback <span>0.7 Wood LVT</span></h2>
+          <p id="pick-copy" data-i18n="pick.copy">Βινυλικό δάπεδο υψηλών προδιαγραφών με όψη φυσικού ξύλου, για πολύ βαριά επαγγελματική χρήση.</p>
+          <dl class="arch-pick__specs">
+            <div>
+              <dt data-i18n="pick.class">Κλάση χρήσης</dt>
+              <dd>34</dd>
+            </div>
+            <div>
+              <dt data-i18n="pick.wear">Στρώση φθοράς</dt>
+              <dd data-i18n="pick.wear-value">0,7 mm</dd>
+            </div>
+            <div>
+              <dt data-i18n="pick.thickness">Συνολικό πάχος</dt>
+              <dd data-i18n="pick.thickness-value">2,5 mm</dd>
+            </div>
+          </dl>
+          <a class="arch-pick__link"
+             href="https://www.forbo.com/flooring/en-gl/products/luxury-vinyl-tiles/allura-dryback-0-7-dr7/allura-dryback-0-7-wood/bhs9s7"
+             target="_blank" rel="noopener noreferrer">
+            <span data-i18n="pick.link">Δείτε τη συλλογή στη Forbo</span>
+            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 19 19 5M5 5h14v14"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
 
 
