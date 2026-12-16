@@ -394,197 +394,122 @@ document.addEventListener('DOMContentLoaded', () => {
   setTimeout(typeHeroText, 800);
 });
 
-
-
-
-
-
-
-/* ========================================
-   HOMEPAGE OFFER SHOWCASE TABS
-======================================== */
-
+/* Homepage product categories and sample selectors. */
 document.addEventListener('DOMContentLoaded', () => {
-
-  const showcase =
-    document.querySelector('[data-offer-showcase]');
-
+  const showcase = $('[data-offer-showcase]');
   if (!showcase) return;
 
-
-  const tabs = [
-    ...showcase.querySelectorAll(
-      '[data-offer-tab]'
-    )
-  ];
-
-
-  const panels = [
-    ...showcase.querySelectorAll(
-      '[data-offer-panel]'
-    )
-  ];
-
-
-  function activateOffer(
-    key,
-    moveFocus = false
-  ) {
-
-    tabs.forEach(tab => {
-
-      const active =
-        tab.dataset.offerTab === key;
-
-
-      tab.classList.toggle(
-        'is-active',
-        active
-      );
-
-
-      tab.setAttribute(
-        'aria-selected',
-        String(active)
-      );
-
-
-      tab.tabIndex =
-        active ? 0 : -1;
-
-
-      if (
-        active &&
-        moveFocus
-      ) {
-        tab.focus();
-      }
-
+  // One tab stop per selector. Arrow keys move between the available choices.
+  function enableNavigation(buttons, select) {
+    buttons.forEach((button, index) => {
+      button.addEventListener('click', () => select(index));
+      button.addEventListener('keydown', event => {
+        let next;
+        switch (event.key) {
+          case 'ArrowDown':
+          case 'ArrowRight': next = (index + 1) % buttons.length; break;
+          case 'ArrowUp':
+          case 'ArrowLeft': next = (index + buttons.length - 1) % buttons.length; break;
+          case 'Home': next = 0; break;
+          case 'End': next = buttons.length - 1; break;
+          default: return;
+        }
+        event.preventDefault();
+        select(next);
+        buttons[next].focus();
+      });
     });
-
-
-    panels.forEach(panel => {
-
-      const active =
-        panel.dataset.offerPanel === key;
-
-
-      panel.classList.toggle(
-        'is-active',
-        active
-      );
-
-
-      panel.hidden = !active;
-
-    });
-
   }
 
+  function initSampler(sampler) {
+    const stage = $('.mh-sampler__stage', sampler);
+    const products = $$('.mh-sampler__product', stage);
+    const samples = $('.mh-sampler__samples', sampler);
+    const detail = $('.mh-sampler__detail', stage);
+    const carpets = sampler.closest('[data-offer-panel="carpets"]');
 
+    // Keep the original localized product links and reuse their photos for swatches.
+    const buttons = products.map((product, index) => {
+      const photo = $(carpets ? '.mh-sampler__alternate' : '.mh-sampler__photo', product);
+      const name = $('.mh-sampler__name', product).textContent.trim();
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'mh-sampler__sample';
+      button.setAttribute('aria-controls', stage.id);
+      product.setAttribute('aria-label', name);
 
-  tabs.forEach(
-    (tab, index) => {
+      const swatch = document.createElement('span');
+      swatch.className = 'mh-sampler__swatch';
+      const thumbnail = new Image();
+      thumbnail.alt = '';
+      thumbnail.loading = 'lazy';
+      thumbnail.src = photo.getAttribute('src');
+      swatch.append(thumbnail);
+      button.append(swatch, name);
+      samples.append(button);
 
-      /* CLICK */
+      button.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse') select(index);
+      });
+      button.addEventListener('focus', () => select(index));
+      return button;
+    });
 
-      tab.addEventListener(
-        'click',
-        () => {
-
-          activateOffer(
-            tab.dataset.offerTab
-          );
-
-        }
-      );
-
-
-      /* KEYBOARD */
-
-      tab.addEventListener(
-        'keydown',
-        event => {
-
-          const allowedKeys = [
-            'ArrowDown',
-            'ArrowRight',
-            'ArrowUp',
-            'ArrowLeft',
-            'Home',
-            'End'
-          ];
-
-
-          if (
-            !allowedKeys.includes(
-              event.key
-            )
-          ) {
-            return;
-          }
-
-
-          event.preventDefault();
-
-
-          let nextIndex = index;
-
-
-          if (
-            event.key === 'ArrowDown' ||
-            event.key === 'ArrowRight'
-          ) {
-
-            nextIndex =
-              (index + 1) %
-              tabs.length;
-
-          }
-
-
-          if (
-            event.key === 'ArrowUp' ||
-            event.key === 'ArrowLeft'
-          ) {
-
-            nextIndex =
-              (
-                index -
-                1 +
-                tabs.length
-              ) %
-              tabs.length;
-
-          }
-
-
-          if (
-            event.key === 'Home'
-          ) {
-            nextIndex = 0;
-          }
-
-
-          if (
-            event.key === 'End'
-          ) {
-            nextIndex =
-              tabs.length - 1;
-          }
-
-
-          activateOffer(
-            tabs[nextIndex]
-              .dataset
-              .offerTab,
-            true
-          );
-
-        }
-      );
-
+    let selected = -1;
+    function select(index) {
+      if (index === selected) return;
+      selected = index;
+      stage.classList.remove('is-detail');
+      buttons.forEach((button, i) => {
+        const active = i === index;
+        button.setAttribute('aria-pressed', String(active));
+        button.tabIndex = active ? 0 : -1;
+        products[i].classList.toggle('is-current', active);
+        products[i].inert = !active;
+      });
     }
-  );
 
+    enableNavigation(buttons, select);
+    detail.addEventListener('click', () => stage.classList.toggle('is-detail'));
+    sampler.addEventListener('keydown', event => {
+      if (event.key === 'Escape') stage.classList.remove('is-detail');
+    });
+    select(0);
+    sampler.classList.add('is-ready');
+    return () => {
+      stage.classList.remove('is-detail');
+      select(0);
+    };
+  }
+
+  const tabs = $$('[data-offer-tab]', showcase);
+  const panels = $$('[data-offer-panel]', showcase);
+  const reset = new Map();
+  panels.forEach(panel => {
+    const sampler = $('[data-sampler]', panel);
+    if (sampler) reset.set(panel, initSampler(sampler));
+  });
+
+  enableNavigation(tabs, index => {
+    tabs.forEach((tab, i) => {
+      const active = i === index;
+      tab.classList.toggle('is-active', active);
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    });
+    panels.forEach(panel => {
+      const active = panel.dataset.offerPanel === tabs[index].dataset.offerTab;
+      if (!active && !panel.hidden) reset.get(panel)?.();
+      panel.classList.toggle('is-active', active);
+      panel.hidden = !active;
+    });
+  });
+
+  const mobile = window.matchMedia('(max-width: 700px)');
+  const tablist = $('[role="tablist"]', showcase);
+  function setOrientation() {
+    tablist.setAttribute('aria-orientation', mobile.matches ? 'horizontal' : 'vertical');
+  }
+  setOrientation();
+  mobile.addEventListener('change', setOrientation);
 });
