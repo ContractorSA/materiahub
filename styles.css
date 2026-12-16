@@ -2660,6 +2660,27 @@ body .material-card:focus-visible .material-title {
 }
 
 
+/* Arch Materia keeps the full photo across all columns. */
+.mh-offers__card--feature {
+  grid-column: 1 / -1;
+}
+
+.mh-offers__card--feature .mh-offers__media {
+  aspect-ratio: 16 / 9;
+}
+
+.mh-offers__card--feature .mh-offers__card-label {
+  font-size: clamp(13px, 1.1vw, 16px);
+  text-wrap: balance;
+}
+
+.mh-offers__card-label i,
+.mh-offers__view-all i {
+  font-family: "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif;
+  font-variant-emoji: text;
+}
+
+
 /* label */
 
 .mh-offers__card-label {
@@ -2880,7 +2901,7 @@ body .material-card:focus-visible .material-title {
   }
 
 
-  .mh-offers__card:first-child
+  .mh-offers__card--tall
   .mh-offers__media {
     aspect-ratio: 4 / 5;
   }
@@ -2932,6 +2953,18 @@ body .material-card:focus-visible .material-title {
 /* =========================================================
    OFFERS — VIEW ALL LINKS
    ========================================================= */
+
+.mh-offers__collections {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.mh-offers__collections .mh-offers__view-all {
+  flex: 1 1 190px;
+  justify-content: space-between;
+}
 
 .mh-offers__view-all {
   grid-column: 1 / -1;
@@ -3168,7 +3201,7 @@ body .material-card:focus-visible .material-title {
   }
 
 
-  /* Οι 3 επιλογές παραμένουν ΚΑΘΕΤΑ αριστερά */
+  /* Οι κατηγορίες παραμένουν ΚΑΘΕΤΑ αριστερά */
   .mh-offers__tabs {
     grid-template-columns: 1fr;
     gap: 7px;

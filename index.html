@@ -223,6 +223,7 @@
       <div
         class="mh-offers__tabs"
         role="tablist"
+        aria-orientation="vertical"
         aria-label="Κατηγορίες προϊόντων" data-i18n-aria-label="solutions.mh-offers-tabs.aria-label"
       >
 
@@ -252,7 +253,33 @@
         </button>
 
 
-        <!-- DESIGNERS -->
+        <!-- CARPETS -->
+        <button
+          class="mh-offers__tab"
+          type="button"
+          role="tab"
+          aria-selected="false"
+          aria-controls="offer-panel-carpets"
+          id="offer-tab-carpets"
+          data-offer-tab="carpets"
+          tabindex="-1"
+        >
+
+          <svg
+            class="mh-offers__icon"
+            viewBox="0 0 48 48"
+            aria-hidden="true"
+          >
+            <path d="M24 3 45 24 24 45 3 24Z"></path>
+            <path d="M8 19 24 35 40 19M13 14 24 25 35 14M18 9 24 15 30 9"></path>
+          </svg>
+
+          <span>Carpets</span>
+
+        </button>
+
+
+        <!-- ARCH MATERIA -->
         <button
           class="mh-offers__tab"
           type="button"
@@ -274,7 +301,7 @@
             <path d="M17 12v24M31 12v24"></path>
           </svg>
 
-          <span>Designers</span>
+          <span>Arch Materia</span>
 
         </button>
 
@@ -405,7 +432,106 @@
 
 
       <!-- ======================================
-           DESIGNERS
+           CARPETS
+      ======================================= -->
+      <div
+        class="mh-offers__panel"
+        id="offer-panel-carpets"
+        role="tabpanel"
+        aria-labelledby="offer-tab-carpets"
+        data-offer-panel="carpets"
+        hidden
+      >
+
+        <a
+          class="mh-offers__card mh-offers__card--tall"
+          href="https://www.tapibel.be/collections/shoreline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+
+          <span class="mh-offers__media">
+            <img
+              src="/tapibelimg/shoreline.webp"
+              alt="Πράσινη μοκέτα της Tapibel σε χώρο γραφείων"
+              data-i18n-alt="offer-panel-carpets.shoreline.alt"
+              width="500" height="500"
+              loading="lazy"
+            >
+          </span>
+
+          <span class="mh-offers__card-label">
+            Shoreline
+            <i aria-hidden="true">↗</i>
+          </span>
+
+        </a>
+
+
+        <a
+          class="mh-offers__card mh-offers__card--medium"
+          href="https://www.tapibel.be/collections/grunge"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+
+          <span class="mh-offers__media">
+            <img
+              src="/tapibelimg/grunge.webp"
+              alt="Σκούρα μοκέτα της Tapibel σε υπνοδωμάτιο με ξύλινη επένδυση"
+              data-i18n-alt="offer-panel-carpets.grunge.alt"
+              width="500" height="500"
+              loading="lazy"
+            >
+          </span>
+
+          <span class="mh-offers__card-label">
+            Grunge
+            <i aria-hidden="true">↗</i>
+          </span>
+
+        </a>
+
+
+        <a
+          class="mh-offers__card mh-offers__card--wide"
+          href="https://www.tapibel.be/collections/almyra"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+
+          <span class="mh-offers__media">
+            <img
+              src="/tapibelimg/almyra.webp"
+              alt="Απαλή ροζ μοκέτα της Tapibel με χρυσαφί έπιπλα"
+              data-i18n-alt="offer-panel-carpets.almyra.alt"
+              width="500" height="500"
+              loading="lazy"
+            >
+          </span>
+
+          <span class="mh-offers__card-label">
+            Almyra
+            <i aria-hidden="true">↗</i>
+          </span>
+
+        </a>
+
+        <div class="mh-offers__collections">
+          <a class="mh-offers__view-all" href="/wall-to-wall-carpet.html">
+            <span data-i18n="offer-panel-carpets.wall">Μοκέτα σε ρολό</span>
+            <i aria-hidden="true">↗</i>
+          </a>
+          <a class="mh-offers__view-all" href="/carpet-tiles.html">
+            <span data-i18n="offer-panel-carpets.tiles">Μοκέτα σε πλακίδια</span>
+            <i aria-hidden="true">↗</i>
+          </a>
+        </div>
+      </div>
+
+
+      <!-- ======================================
+           ARCH MATERIA
       ======================================= -->
       <div
         class="mh-offers__panel"
@@ -417,79 +543,31 @@
       >
 
         <a
-          class="mh-offers__card mh-offers__card--tall"
-          href="https://www.mitera.pt/produtos-de-arquitectura-e-design?sibu-design&amp;marca=3"
+          class="mh-offers__card mh-offers__card--feature"
+          href="https://www.sibu.at/en/industries/hotel-business-gastronomy/"
           target="_blank"
           rel="noopener noreferrer"
+          lang="en"
         >
-
           <span class="mh-offers__media">
             <img
-              src="/images/designers/sibu.webp"
-              alt="SIBU DESIGN"
+              src="/images/designers/bildschirmfoto-2025-04-14-um-11-54-02-1440x810.webp"
+              alt="SIBU DESIGN SL OCEAN Silver panels on a restaurant ceiling"
+              width="1440" height="810"
               loading="lazy"
             >
           </span>
 
           <span class="mh-offers__card-label">
-            SIBU DESIGN
+            Decorative panels for extravagant hotel &amp; bar design
             <i aria-hidden="true">↗</i>
           </span>
-
         </a>
 
-
-        <a
-          class="mh-offers__card mh-offers__card--medium"
-          href="https://www.mitera.pt/produtos-de-arquitectura-e-design?organoid&amp;marca=12"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-
-          <span class="mh-offers__media">
-            <img
-              src="/images/designers/organoid.webp"
-              alt="ORGANOID"
-              loading="lazy"
-            >
-          </span>
-
-          <span class="mh-offers__card-label">
-            ORGANOID
-            <i aria-hidden="true">↗</i>
-          </span>
-
+        <a class="mh-offers__view-all" href="/designers.html">
+          <span data-i18n="offer-panel-designers.span.text">Δείτε όλες τις συλλογές Arch Materia</span>
+          <i aria-hidden="true">↗</i>
         </a>
-
-
-        <a
-          class="mh-offers__card mh-offers__card--wide"
-          href="https://www.mitera.pt/produtos-de-arquitectura-e-design?metal-mesh&amp;marca=11"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-
-          <span class="mh-offers__media">
-            <img
-              src="/images/designers/metalmesh.webp"
-              alt="METAL MESH"
-              loading="lazy"
-            >
-          </span>
-
-          <span class="mh-offers__card-label">
-            METAL MESH
-            <i aria-hidden="true">↗</i>
-          </span>
-
-        </a>
-<a
-  class="mh-offers__view-all"
-  href="/designers.html"
->
-  <span data-i18n="offer-panel-designers.span.text">Δείτε όλες τις συλλογές Designers</span>
-  <i aria-hidden="true">↗</i>
-</a>
       </div>
 
 
