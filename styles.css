@@ -91,6 +91,23 @@ border-bottom: 1px solid transparent;
   color: #fff;
 }
 
+.company-topbar-social {
+  width: 24px;
+  height: 24px;
+  justify-content: center;
+  margin-inline: -5px;
+}
+
+.company-topbar-social svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 380px) {
+  .company-topbar-inner { gap: 6px; }
+  .company-topbar-social { margin-inline: -2px; }
+}
+
 .company-topbar-separator {
   width: 1px;
   height: 12px;

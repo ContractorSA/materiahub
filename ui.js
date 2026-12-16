@@ -310,7 +310,7 @@
     ></span>
 
     <a
-      class="company-topbar-item"
+      class="company-topbar-item company-topbar-social"
       href="https://www.linkedin.com/company/materia-hub/"
       target="_blank"
       rel="noopener noreferrer"
@@ -365,6 +365,30 @@
     fill="none"
   ></path>
 </svg>
+    </a>
+
+    <a
+      class="company-topbar-item company-topbar-social"
+      href="https://www.instagram.com/materiahub.gr"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Materia Hub — Instagram"
+      title="Instagram"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <defs>
+          <linearGradient id="topbar-instagram" x1="10%" y1="100%" x2="90%" y2="0%">
+            <stop offset="0%" stop-color="#ffce54"></stop>
+            <stop offset="32%" stop-color="#ff543e"></stop>
+            <stop offset="65%" stop-color="#dc1987"></stop>
+            <stop offset="100%" stop-color="#7042dd"></stop>
+          </linearGradient>
+        </defs>
+        <rect x="3" y="3" width="18" height="18" rx="5" fill="url(#topbar-instagram)" stroke="none"></rect>
+        <rect x="6" y="6" width="12" height="12" rx="3.5" stroke="#fff"></rect>
+        <circle cx="12" cy="12" r="3" stroke="#fff"></circle>
+        <circle cx="15.7" cy="8.3" r="0.9" fill="#fff" stroke="none"></circle>
+      </svg>
     </a>
   </div>
 
