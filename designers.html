@@ -515,6 +515,30 @@ content: "ΔΕΙΤΕ ΤΗ ΣΥΛΛΟΓΗ  ↗";
    HOVER
    ----------------------------------------- */
 
+.material-hover-image {
+  position: absolute;
+  inset: 0;
+  background: center / cover no-repeat;
+  pointer-events: none;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .material-hover-image {
+    transition: opacity .45s ease;
+  }
+}
+
+@media (hover: hover) {
+  .material-card:hover .material-hover-image {
+    opacity: 1;
+  }
+}
+
+.material-card:focus-visible .material-hover-image {
+  opacity: 1;
+}
+
 .material-card:hover {
   z-index: 5;
 
@@ -1332,6 +1356,7 @@ viewBox="0 0 1600 1000"
             aria-label="SIBU DESIGN — Material collection (opens in a new tab)"
             style="background-image:url('/images/designers/sibu.webp');" data-i18n-aria-label="material-card.aria-label.2"
           >
+            <span class="material-hover-image" aria-hidden="true" style="background-image:url('/images/designers/sibuhovered.webp');"></span>
             <span class="material-company" data-i18n="material-company.text.2">MATERIA PARTNER</span>
             <span class="material-title">SIBU DESIGN</span>
           </a>
