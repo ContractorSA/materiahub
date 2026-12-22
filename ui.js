@@ -856,12 +856,7 @@
             © <span data-year>${new Date().getFullYear()}</span> Materia Hub
           </span>
 
-          <span class="footer-credit">
-            ${t.websiteBy}
-            <a href="mailto:panoskopi@yahoo.gr">
-              Panagiotis Kopitsas
-            </a>
-          </span>
+
 
         </div>
 
