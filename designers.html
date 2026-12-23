@@ -332,6 +332,14 @@
 
     /* The alternate photo fades over the cover, below the shading and text.
        The cover stays in place even if the second photo has not loaded. */
+    .material-tecnodeck > img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
     .material-hover-image, .material-card::before {
       position: absolute;
       inset: 0;
@@ -486,6 +494,7 @@
     @media (prefers-reduced-motion: reduce) {
       .material-grid .material-card,
       .material-grid .material-card span,
+      .material-grid .material-hover-image,
       .material-grid .material-card::before,
       .material-grid .material-card::after,
       .material-grid .material-card:is(:hover, :focus-visible),
@@ -930,9 +939,13 @@ viewBox="0 0 1600 1000"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="TECNODECK — Συλλογή υλικών (ανοίγει σε νέα καρτέλα)"
-            style="background-image:url('/images/designers/tecnodeck.webp');" data-i18n-aria-label="material-card.aria-label.12"
+            data-i18n-aria-label="material-card.aria-label.12"
           >
-            <span class="material-hover-image" aria-hidden="true" style="background-image:url('/images/designers/tecnodeck2.webp');"></span>
+            <!-- Older copies of the photographs use the spelling "tecnodeck". -->
+            <img src="/images/designers/technodeck-main.webp" alt=""
+                 onerror="this.onerror = () => { this.onerror = null; this.src = '/images/designers/tecnodeck.webp'; }; this.src = '/images/designers/tecnodeck-main.webp';">
+            <img class="material-hover-image" src="/images/designers/technodeck.webp" alt="" aria-hidden="true"
+                 onerror="this.onerror = () => this.remove(); this.src = '/images/designers/tecnodeck.webp';">
             <span class="material-company" data-i18n="material-company.text.12">MATERIA PARTNER</span>
             <span class="material-title">TECNODECK</span>
           </a>
