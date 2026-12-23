@@ -6,7 +6,7 @@
     "p.text": "Ανακαλύψτε υλικά αρχιτεκτονικής και interior design για χώρους με ιδιαίτερη ταυτότητα. Διακοσμητικά panels, επενδύσεις επιφανειών, φυσικές υφές και ακουστικές λύσεις προσφέρουν επιλογές για αρχιτέκτονες και designers. Εξερευνήστε τις συλλογές και συζητήστε με τη Materia Hub τις ανάγκες του έργου σας.",
     "eyebrow.text": "ΥΛΙΚΑ ΑΡΧΙΤΕΚΤΟΝΙΚΗΣ",
     "h3.text": "Ανακαλύψτε τα υλικά.",
-    "materials-count.text": "19 ΣΥΛΛΟΓΕΣ",
+    "materials-count.text": "22 ΣΥΛΛΟΓΕΣ",
     "material-company.text": "MATERIA PARTNER",
     "material-company.text.2": "MATERIA PARTNER",
     "material-company.text.3": "MATERIA PARTNER",
@@ -59,7 +59,10 @@
     "pick.wear-value": "0,7 mm",
     "pick.thickness-value": "2,5 mm",
     "pick.link": "Δείτε τη συλλογή στη Forbo",
-    "sound.caption": "Ακουστικές οροφές"
+    "sound.caption": "Ακουστικές οροφές",
+    "forbo.marine.caption": "Δάπεδα για κρουαζιερόπλοια και επιβατηγά πλοία",
+    "forbo.hl.caption": "Υφασμάτινα δάπεδα για καμπίνες και σαλόνια πλοίων",
+    "forbo.planks.caption": "Λωρίδες δαπέδου 100 × 25 cm"
   },
   "en": {
     "meta.description": "Architectural and interior design materials: decorative panels, surface finishes and acoustic solutions. Explore the material collections at Materia Hub.",
@@ -68,7 +71,7 @@
     "p.text": "Discover architectural and interior design materials for distinctive spaces. Decorative panels, surface finishes, natural textures and acoustic solutions offer options for architects and designers. Explore the collections and discuss your project requirements with Materia Hub.",
     "eyebrow.text": "MATERIAL LIBRARY",
     "h3.text": "Explore materials.",
-    "materials-count.text": "19 COLLECTIONS",
+    "materials-count.text": "22 COLLECTIONS",
     "material-company.text": "MATERIA PARTNER",
     "material-company.text.2": "MATERIA PARTNER",
     "material-company.text.3": "MATERIA PARTNER",
@@ -121,7 +124,10 @@
     "pick.wear-value": "0.7 mm",
     "pick.thickness-value": "2.5 mm",
     "pick.link": "View collection at Forbo",
-    "sound.caption": "Acoustic ceilings"
+    "sound.caption": "Acoustic ceilings",
+    "forbo.marine.caption": "Flooring for cruise ships and passenger ferries",
+    "forbo.hl.caption": "Textile flooring for cabins and lounges",
+    "forbo.planks.caption": "Modular floor planks, 100 × 25 cm"
   },
   "pt": {
     "meta.description": "Materiais para arquitetura e design de interiores: painéis decorativos, revestimentos de superfícies e soluções acústicas. Explore as coleções da Materia Hub.",
@@ -130,7 +136,7 @@
     "p.text": "Descubra materiais para arquitetura e design de interiores para espaços com identidade. Painéis decorativos, revestimentos de superfícies, texturas naturais e soluções acústicas oferecem opções para arquitetos e designers. Explore as coleções e fale com a Materia Hub sobre as necessidades do seu projeto.",
     "eyebrow.text": "BIBLIOTECA DE MATERIAIS",
     "h3.text": "Explore os materiais.",
-    "materials-count.text": "19 COLEÇÕES",
+    "materials-count.text": "22 COLEÇÕES",
     "material-company.text": "PARCEIRO MATERIA",
     "material-company.text.2": "PARCEIRO MATERIA",
     "material-company.text.3": "PARCEIRO MATERIA",
@@ -183,6 +189,9 @@
     "pick.wear-value": "0,7 mm",
     "pick.thickness-value": "2,5 mm",
     "pick.link": "Ver coleção na Forbo",
-    "sound.caption": "Tetos acústicos"
+    "sound.caption": "Tetos acústicos",
+    "forbo.marine.caption": "Pavimentos para navios de cruzeiro e ferries",
+    "forbo.hl.caption": "Pavimentos têxteis para cabines e salões",
+    "forbo.planks.caption": "Réguas modulares de 100 × 25 cm"
   }
 }

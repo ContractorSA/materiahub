@@ -332,7 +332,8 @@
 
     /* The alternate photo fades over the cover, below the shading and text.
        The cover stays in place even if the second photo has not loaded. */
-    .material-tecnodeck > img {
+    .material-tecnodeck > img,
+    .material-forbo > img {
       position: absolute;
       inset: 0;
       width: 100%;
@@ -425,6 +426,23 @@
       grid-template-columns: minmax(0, 1fr);
     }
 
+    /* Forbo: give the ship the larger view and keep captions over the lower edge. */
+    .material-forbo-marine > img { object-position: 37% center; }
+    .material-grid .material-forbo::before {
+      background: linear-gradient(0deg, rgba(10, 8, 7, .9),
+        rgba(10, 8, 7, .58) max(82px, 17%), transparent max(154px, 46%));
+      opacity: 1;
+    }
+    .material-grid .material-forbo .material-caption {
+      margin-top: 6px;
+    }
+    .material-grid .material-forbo .material-title {
+      font-size: clamp(16px, 1.4vw, 20px);
+    }
+    .material-grid .material-forbo-marine .material-title {
+      font-size: clamp(20px, 2.2vw, 32px);
+    }
+
     /* Leave the artwork, printed slogan and logo intact on every screen. */
     .material-twisti img { display: block; width: 100%; height: auto; }
     .material-twisti .material-title { left: 4.3%; bottom: 21%; }
@@ -462,6 +480,9 @@
         grid-column: span 3;
         grid-row: span 6;
       }
+      .material-forbo-marine { grid-column: span 8; grid-row: span 10; }
+      .material-forbo-hl, .material-forbo-planks { grid-column: span 4; grid-row: span 5; }
+
       .material-exolon, .material-compact, .material-forsolid {
         grid-column: span 4;
         grid-row: span 8;
@@ -469,6 +490,8 @@
     }
 
     @media (min-width: 769px) and (max-width: 1100px) {
+      .material-forbo-marine { grid-column: span 7; grid-row: span 12; }
+      .material-forbo-hl, .material-forbo-planks { grid-column: span 5; grid-row: span 6; }
       .material-smartstone, .material-vertimais, .material-aster, .material-radial {
         grid-column: span 6;
         grid-row: span 9;
@@ -486,6 +509,8 @@
       .material-grid .material-twisti { aspect-ratio: auto; }
       .material-grid :is(.material-vision, .material-leeuwenburgh) { aspect-ratio: 4 / 5; }
       .material-grid .material-sound { aspect-ratio: 495 / 548; }
+      .material-grid .material-forbo { aspect-ratio: 16 / 9; min-height: 200px; }
+      .material-grid .material-forbo-marine { aspect-ratio: 3 / 2; min-height: 224px; }
       .material-grid :is(.material-sibu, .material-metal) { aspect-ratio: 16 / 9; }
       .material-grid :is(.material-coco, .material-tecnodeck) { aspect-ratio: 4 / 3; }
       .material-grid .material-title { font-size: clamp(16px, 4.5vw, 21px); }
@@ -792,7 +817,7 @@ viewBox="0 0 1600 1000"
           </div>
 
 
-          <div class="materials-count" data-i18n="materials-count.text">19 ΣΥΛΛΟΓΕΣ</div>
+          <div class="materials-count" data-i18n="materials-count.text">22 ΣΥΛΛΟΓΕΣ</div>
 
 
         </div>
@@ -1009,6 +1034,46 @@ viewBox="0 0 1600 1000"
           >
             <span class="material-company" data-i18n="material-company.text.18">MATERIA PARTNER</span>
             <span class="material-title">RADIAL ROUND</span>
+          </a>
+
+          <!-- Forbo Marine and Flotex -->
+          <a class="material-card material-forbo material-forbo-marine"
+             href="https://www.forbo.com/transport/en/transport-floor-coverings/marine-floor-coverings/c4l0o7"
+             target="_blank" rel="noopener noreferrer">
+            <img src="/images/designers/forbo-marine-floor-coverings.webp"
+                 width="1180" height="664" loading="lazy" decoding="async" alt="">
+            <span class="material-company">Forbo</span>
+            <span class="material-title">
+              <span lang="en">Marine Floor Coverings</span>
+              <span class="material-caption" data-i18n="forbo.marine.caption">Δάπεδα για κρουαζιερόπλοια και επιβατηγά πλοία</span>
+            </span>
+            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
+          </a>
+
+          <a class="material-card material-forbo material-forbo-hl"
+             href="https://www.forbo.com/transport/en/transport-floor-coverings/marine-floor-coverings/flotex-hospitality-leisure-fr/bgylay#teaser"
+             target="_blank" rel="noopener noreferrer">
+            <img src="/images/designers/forbo-flotex-hospitality-leisure-fr.webp"
+                 width="1180" height="664" loading="lazy" decoding="async" alt="">
+            <span class="material-company">Forbo</span>
+            <span class="material-title">
+              <span lang="en">Flotex Hospitality &amp; Leisure FR</span>
+              <span class="material-caption" data-i18n="forbo.hl.caption">Υφασμάτινα δάπεδα για καμπίνες και σαλόνια πλοίων</span>
+            </span>
+            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
+          </a>
+
+          <a class="material-card material-forbo material-forbo-planks"
+             href="https://www.forbo.com/flooring/en-aa/products/flotex-flocked-flooring/flotex-planks/bxudxi#teaser"
+             target="_blank" rel="noopener noreferrer">
+            <img src="/images/designers/forbo-flotex-planks.webp"
+                 width="1180" height="664" loading="lazy" decoding="async" alt="">
+            <span class="material-company">Forbo</span>
+            <span class="material-title">
+              <span lang="en">Flotex Planks</span>
+              <span class="material-caption" data-i18n="forbo.planks.caption">Λωρίδες δαπέδου 100 × 25 cm</span>
+            </span>
+            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
           </a>
 
           <!-- Closing row -->
