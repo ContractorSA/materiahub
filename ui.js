@@ -685,7 +685,7 @@
       contact: "Επικοινωνία",
       country: "Ελλάδα",
 
-      websiteBy: "Website by",
+      websiteBy: "Created by",
 
       privacy: "Πολιτική Απορρήτου",
       terms: "Όροι Χρήσης",
@@ -714,7 +714,7 @@
       contact: "Contact",
       country: "Greece",
 
-      websiteBy: "Website by",
+      websiteBy: "Created by",
 
       privacy: "Privacy Policy",
       terms: "Terms of Use",
@@ -743,7 +743,7 @@
       contact: "Contacto",
       country: "Grécia",
 
-      websiteBy: "Website por",
+      websiteBy: "Created by",
 
       privacy: "Política de Privacidade",
       terms: "Termos de Utilização",
@@ -856,7 +856,9 @@
             © <span data-year>${new Date().getFullYear()}</span> Materia Hub
           </span>
 
-
+          <span class="footer-credit" lang="en" style="display: block; margin-top: 6px;">
+            ${t.websiteBy} <a href="mailto:panoskopi@yahoo.gr">Panagiotis Kopitsas</a>
+          </span>
 
         </div>
 
