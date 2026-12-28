@@ -32,6 +32,7 @@
   <!-- MAIN CSS -->
 
   <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/material-cards.css">
 
 
   <!-- SITE SCRIPTS -->
@@ -278,134 +279,6 @@
 
 
 
-    /* Collection cards. Shared hover elevation comes from styles.css. */
-    .material-card {
-      --inset: clamp(14px, 1.6vw, 22px);
-      position: relative;
-      display: block;
-      min-width: 0;
-      min-height: 0;
-      overflow: hidden;
-      isolation: isolate;
-      scroll-margin-block: 145px 24px;
-      background: #deddd8 center / cover no-repeat;
-      border: 1px solid rgba(0, 0, 0, .08);
-      text-decoration: none;
-    }
-
-    .material-company, .material-title {
-      position: absolute;
-      left: var(--inset);
-      z-index: 3;
-      color: #fff;
-      pointer-events: none;
-    }
-    .material-company {
-      top: var(--inset);
-      display: inline-flex;
-      align-items: center;
-      min-height: 32px;
-      padding: 0 12px;
-      background: rgba(18, 18, 18, .58);
-      border: 1px solid rgba(255, 255, 255, .30);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      font: 700 10px/1 Manrope, Arial, sans-serif;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
-      transition: background-color .35s ease, border-color .35s ease,
-                  transform .55s cubic-bezier(.16, 1, .3, 1);
-    }
-    .material-title {
-      bottom: var(--inset);
-      font: 600 clamp(16px, 1.6vw, 23px)/1.12 Montserrat, sans-serif;
-      letter-spacing: -.025em;
-      text-shadow: 0 2px 18px rgba(0, 0, 0, .42);
-      transition: transform .55s cubic-bezier(.16, 1, .3, 1);
-    }
-    .material-grid .material-title {
-      max-width: calc(100% - var(--inset) * 2 - 43px);
-      text-wrap: balance;
-    }
-    .material-grid .material-caption { font-size: clamp(13px, 1.04vw, 15px); }
-
-    /* The alternate photo fades over the cover, below the shading and text.
-       The cover stays in place even if the second photo has not loaded. */
-    .material-tecnodeck > img,
-    .material-forbo > img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      pointer-events: none;
-    }
-    .material-hover-image, .material-card::before {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-    }
-    .material-hover-image {
-      background: center / cover no-repeat;
-      opacity: 0;
-      transition: opacity .45s ease;
-    }
-    .material-card::before {
-      content: "";
-      z-index: 1;
-      background: linear-gradient(0deg, rgba(10, 8, 7, .82), rgba(10, 8, 7, .42) 15%, transparent 42%);
-      opacity: .9;
-      transition: opacity .55s ease;
-    }
-    .material-card::after {
-      content: "↗";
-      position: absolute;
-      inset: auto var(--inset) var(--inset) auto;
-      z-index: 2;
-      display: grid;
-      place-items: center;
-      width: 36px;
-      height: 36px;
-      color: #fff;
-      background: rgba(140, 19, 27, .92);
-      border: 1px solid rgba(255, 255, 255, .28);
-      font: 19px/1 "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif;
-      font-variant-emoji: text;
-      white-space: nowrap;
-      pointer-events: none;
-      opacity: 0;
-      transform: translate(6px, 14px);
-      transition: opacity .45s ease, transform .55s cubic-bezier(.16, 1, .3, 1),
-                  background-color .35s ease;
-    }
-    .material-card:focus-visible {
-      outline: 2px solid #8C131B;
-      outline-offset: 5px;
-    }
-    .material-card:is(:hover, :focus-visible) { z-index: 5; }
-    .material-card:is(:hover, :focus-visible) .material-company {
-      background: rgba(140, 19, 27, .94);
-      border-color: rgba(255, 255, 255, .42);
-    }
-    .material-grid .material-card:is(:hover, :focus-visible)::before,
-    .material-grid .material-card:is(:hover, :focus-visible)::after {
-      opacity: 1;
-      transform: none;
-    }
-    .material-card:focus-visible .material-hover-image { opacity: 1; }
-    @media (hover: hover) {
-      .material-card:hover .material-hover-image { opacity: 1; }
-    }
-    @media (hover: none) {
-      .material-grid .material-card::after {
-        border-color: rgba(255,255,255,.66);
-        background-color: rgba(15,13,12,.42);
-        opacity: 1;
-        transform: none;
-      }
-    }
-
     /* Keep the full label on wide images and a compact arrow elsewhere. */
     @media (hover: hover) and (min-width: 1050px) {
       .material-grid { --collection-link: "ΔΕΙΤΕ ΤΗ ΣΥΛΛΟΓΗ  ↗"; }
@@ -418,29 +291,6 @@
         font: 700 10px/1 Manrope, Arial, sans-serif;
         letter-spacing: .14em;
       }
-    }
-
-    .material-grid {
-      display: grid;
-      gap: 14px;
-      grid-template-columns: minmax(0, 1fr);
-    }
-
-    /* Forbo: give the ship the larger view and keep captions over the lower edge. */
-    .material-forbo-marine > img { object-position: 37% center; }
-    .material-grid .material-forbo::before {
-      background: linear-gradient(0deg, rgba(10, 8, 7, .9),
-        rgba(10, 8, 7, .58) max(82px, 17%), transparent max(154px, 46%));
-      opacity: 1;
-    }
-    .material-grid .material-forbo .material-caption {
-      margin-top: 6px;
-    }
-    .material-grid .material-forbo .material-title {
-      font-size: clamp(16px, 1.4vw, 20px);
-    }
-    .material-grid .material-forbo-marine .material-title {
-      font-size: clamp(20px, 2.2vw, 32px);
     }
 
     /* Leave the artwork, printed slogan and logo intact on every screen. */
@@ -480,8 +330,6 @@
         grid-column: span 3;
         grid-row: span 6;
       }
-      .material-forbo-marine { grid-column: span 8; grid-row: span 10; }
-      .material-forbo-hl, .material-forbo-planks { grid-column: span 4; grid-row: span 5; }
 
       .material-exolon, .material-compact, .material-forsolid {
         grid-column: span 4;
@@ -490,43 +338,20 @@
     }
 
     @media (min-width: 769px) and (max-width: 1100px) {
-      .material-forbo-marine { grid-column: span 7; grid-row: span 12; }
-      .material-forbo-hl, .material-forbo-planks { grid-column: span 5; grid-row: span 6; }
       .material-smartstone, .material-vertimais, .material-aster, .material-radial {
         grid-column: span 6;
         grid-row: span 9;
       }
-      .material-grid .material-company {
-        font-size: 9px;
-        min-height: 28px;
-        padding-inline: 9px;
-      }
     }
 
     @media (max-width: 768px) {
-      .material-company { min-height: 29px; padding-inline: 10px; font-size: 9px; }
       .material-grid .material-card { width: 100%; aspect-ratio: 6 / 5; }
       .material-grid .material-twisti { aspect-ratio: auto; }
       .material-grid :is(.material-vision, .material-leeuwenburgh) { aspect-ratio: 4 / 5; }
       .material-grid .material-sound { aspect-ratio: 495 / 548; }
-      .material-grid .material-forbo { aspect-ratio: 16 / 9; min-height: 200px; }
-      .material-grid .material-forbo-marine { aspect-ratio: 3 / 2; min-height: 224px; }
       .material-grid :is(.material-sibu, .material-metal) { aspect-ratio: 16 / 9; }
       .material-grid :is(.material-coco, .material-tecnodeck) { aspect-ratio: 4 / 3; }
       .material-grid .material-title { font-size: clamp(16px, 4.5vw, 21px); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .material-grid .material-card,
-      .material-grid .material-card span,
-      .material-grid .material-hover-image,
-      .material-grid .material-card::before,
-      .material-grid .material-card::after,
-      .material-grid .material-card:is(:hover, :focus-visible),
-      .material-grid .material-card:is(:hover, :focus-visible) span {
-        transition: none;
-        transform: none;
-      }
     }
 
     /* =====================================================
@@ -817,7 +642,7 @@ viewBox="0 0 1600 1000"
           </div>
 
 
-          <div class="materials-count" data-i18n="materials-count.text">22 ΣΥΛΛΟΓΕΣ</div>
+          <div class="materials-count" data-i18n="materials-count.text">19 ΣΥΛΛΟΓΕΣ</div>
 
 
         </div>
@@ -1036,46 +861,6 @@ viewBox="0 0 1600 1000"
             <span class="material-title">RADIAL ROUND</span>
           </a>
 
-          <!-- Forbo Marine and Flotex -->
-          <a class="material-card material-forbo material-forbo-marine"
-             href="https://www.forbo.com/transport/en/transport-floor-coverings/marine-floor-coverings/c4l0o7"
-             target="_blank" rel="noopener noreferrer">
-            <img src="/images/designers/forbo-marine-floor-coverings.webp"
-                 width="1180" height="664" loading="lazy" decoding="async" alt="">
-            <span class="material-company">Forbo</span>
-            <span class="material-title">
-              <span lang="en">Marine Floor Coverings</span>
-              <span class="material-caption" data-i18n="forbo.marine.caption">Δάπεδα για κρουαζιερόπλοια και επιβατηγά πλοία</span>
-            </span>
-            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
-          </a>
-
-          <a class="material-card material-forbo material-forbo-hl"
-             href="https://www.forbo.com/transport/en/transport-floor-coverings/marine-floor-coverings/flotex-hospitality-leisure-fr/bgylay#teaser"
-             target="_blank" rel="noopener noreferrer">
-            <img src="/images/designers/forbo-flotex-hospitality-leisure-fr.webp"
-                 width="1180" height="664" loading="lazy" decoding="async" alt="">
-            <span class="material-company">Forbo</span>
-            <span class="material-title">
-              <span lang="en">Flotex Hospitality &amp; Leisure FR</span>
-              <span class="material-caption" data-i18n="forbo.hl.caption">Υφασμάτινα δάπεδα για καμπίνες και σαλόνια πλοίων</span>
-            </span>
-            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
-          </a>
-
-          <a class="material-card material-forbo material-forbo-planks"
-             href="https://www.forbo.com/flooring/en-aa/products/flotex-flocked-flooring/flotex-planks/bxudxi#teaser"
-             target="_blank" rel="noopener noreferrer">
-            <img src="/images/designers/forbo-flotex-planks.webp"
-                 width="1180" height="664" loading="lazy" decoding="async" alt="">
-            <span class="material-company">Forbo</span>
-            <span class="material-title">
-              <span lang="en">Flotex Planks</span>
-              <span class="material-caption" data-i18n="forbo.planks.caption">Λωρίδες δαπέδου 100 × 25 cm</span>
-            </span>
-            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
-          </a>
-
           <!-- Closing row -->
           <a
             class="material-card material-exolon"
@@ -1155,10 +940,10 @@ viewBox="0 0 1600 1000"
       <div class="arch-pick__layout">
         <div class="arch-pick__visual">
           <div class="arch-pick__photos" id="pick-photos">
-            <img src="/images/designers/forbo-allura-dryback-07-wood.webp" width="540" height="520"
-                 alt="Λεπτομέρεια του δαπέδου Allura σε απόχρωση Light Giant Oak" data-i18n-alt="pick.detail-alt">
-            <img src="/images/designers/forbo-allura-dryback-07-wood-room.webp" width="540" height="520"
-                 alt="Το δάπεδο Allura σε χώρο αναμονής" data-i18n-alt="pick.room-alt" aria-hidden="true">
+            <img class="arch-pick__detail" src="/images/designers/twisti.webp" width="1536" height="1024"
+                 alt="Λεπτομέρεια της πλέξης στο ρολό δαπέδου TWISTI" data-i18n-alt="pick.detail-alt" aria-hidden="true">
+            <img class="arch-pick__room" src="/images/designers/twisti.webp" width="1536" height="1024"
+                 alt="Μπεζ υφαντό δάπεδο TWISTI σε καθιστικό με πολυθρόνες" data-i18n-alt="pick.room-alt">
           </div>
           <span class="arch-pick__badge" lang="en">Best seller</span>
           <button type="button" class="arch-pick__switch" aria-controls="pick-photos">
@@ -1166,32 +951,38 @@ viewBox="0 0 1600 1000"
                  stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M3 8h18l-4-4M21 16H3l4 4"/>
             </svg>
-            <span data-i18n="pick.room">Στον χώρο</span>
-            <span data-i18n="pick.detail" hidden>Από κοντά</span>
+            <span data-i18n="pick.room" hidden>Στον χώρο</span>
+            <span data-i18n="pick.detail">Από κοντά</span>
           </button>
         </div>
         <div class="arch-pick__info">
-          <p class="arch-pick__brand" lang="en">Forbo Flooring Systems</p>
-          <h2 id="pick-title" lang="en">Allura Dryback <span>0.7 Wood LVT</span></h2>
-          <p id="pick-copy" data-i18n="pick.copy">Βινυλικό δάπεδο υψηλών προδιαγραφών με όψη φυσικού ξύλου, για πολύ βαριά επαγγελματική χρήση.</p>
-          <dl class="arch-pick__specs">
-            <div>
-              <dt data-i18n="pick.class">Κλάση χρήσης</dt>
-              <dd>34</dd>
-            </div>
-            <div>
-              <dt data-i18n="pick.wear">Στρώση φθοράς</dt>
-              <dd data-i18n="pick.wear-value">0,7 mm</dd>
-            </div>
-            <div>
-              <dt data-i18n="pick.thickness">Συνολικό πάχος</dt>
-              <dd data-i18n="pick.thickness-value">2,5 mm</dd>
-            </div>
-          </dl>
+          <p class="arch-pick__brand" data-i18n="material-company.text">MATERIA PARTNER</p>
+          <h2 id="pick-title">TWISTI</h2>
+          <p id="pick-copy" data-i18n="pick.copy">Υφαντό δάπεδο βινυλίου για εσωτερικούς χώρους, σε ρολά και πλακίδια.</p>
+          <ul class="arch-pick__specs" role="list">
+            <li>
+              <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+                <path d="M7 3v26M13 3v26M19 3v26M25 3v26M3 7h26M3 13h26M3 19h26M3 25h26"/>
+              </svg>
+              <span data-i18n="pick.weave">Φυσική όψη</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+                <path d="M7 6h18l5 8-14 14L2 14zM2 14h28M11 6l-2 8 7 14 7-14-2-8M9 14l7-8 7 8"/>
+              </svg>
+              <span data-i18n="pick.durability">Υψηλή αντοχή</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+                <path d="M16 3C13 8 7 14 7 20a9 9 0 0 0 18 0c0-6-6-12-9-17Z"/>
+              </svg>
+              <span data-i18n="pick.clean">Εύκολος καθαρισμός</span>
+            </li>
+          </ul>
           <a class="arch-pick__link"
-             href="https://www.forbo.com/flooring/en-gl/products/luxury-vinyl-tiles/allura-dryback-0-7-dr7/allura-dryback-0-7-wood/bhs9s7"
+             href="https://www.mitera.pt/produtos-de-arquitectura-e-design?twisti&amp;marca=1"
              target="_blank" rel="noopener noreferrer">
-            <span data-i18n="pick.link">Δείτε τη συλλογή στη Forbo</span>
+            <span data-i18n="pick.link">Δείτε τη συλλογή TWISTI</span>
             <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">

@@ -167,10 +167,10 @@ export async function verifyArticles({ root = ROOT, output = path.join(root, 'di
   }
 
   const sourceRootPages = (await readdir(root, { withFileTypes: true })).filter(entry => entry.isFile() && entry.name.endsWith('.html')).map(entry => entry.name);
-  check(sourceRootPages.length === 11, 'source pages', `expected eleven maintained root pages, found ${sourceRootPages.length}`);
+  check(sourceRootPages.length === 12, 'source pages', `expected twelve maintained root pages, found ${sourceRootPages.length}`);
   const oldPages = LANGUAGES.flatMap(language => sourceRootPages.map(file => ({ language, file: (language === 'el' ? '' : language + '/') + file })));
   const generatedFiles = [...expectedArticleFiles, ...oldPages.map(page => page.file)];
-  check(new Set(generatedFiles).size === 72, 'generated pages', 'expected 39 article pages and 33 localized main pages');
+  check(new Set(generatedFiles).size === 75, 'generated pages', 'expected 39 article pages and 36 localized main pages');
   const preservedCardFiles = relativeFiles.filter(file => file.startsWith('card/') && file.endsWith('.html'));
   const sourceCardFiles = (await filesBelow(path.join(root, 'card'))).filter(file => file.endsWith('.html')).map(file => posix(path.relative(root, file)));
   for (const file of sourceCardFiles) check(preservedCardFiles.includes(file), file, 'existing card page was not preserved');
@@ -286,6 +286,14 @@ export async function verifyArticles({ root = ROOT, output = path.join(root, 'di
     for (const className of ['desktop-nav', 'mobile-menu']) {
       const nav = oneNode(header, node => hasClass(node, className), page.file, className);
       if (!nav) continue;
+      const flooring = oneNode(nav, node => node.get('data-nav-dropdown') === 'flooring' ||
+        node.get('data-mobile-dropdown') === 'flooring', page.file, className + ' flooring dropdown');
+      if (flooring) {
+        const marine = oneNode(flooring, node => node.tag === 'a' &&
+          node.get('href') === homeRoot(language) + 'marine-hospitality-floor.html', page.file, 'localized marine flooring link');
+        if (marine) check((marine.get('aria-current') === 'page') === page.file.endsWith('marine-hospitality-floor.html'),
+          page.file, className + ' marine flooring link has incorrect current-page state');
+      }
       const links = findAll(nav, node => node.tag === 'a' && node.get('href') === articleRoot(language));
       check(links.length === 1, page.file, `${className} must contain one articles link in the page language`);
       if (isArticle && links[0]) check(links[0].get('aria-current') === (isIndex ? 'page' : 'location'), page.file, `${className} articles link has incorrect current-page state`);
@@ -477,7 +485,7 @@ export async function verifyArticles({ root = ROOT, output = path.join(root, 'di
   try {
     const sitemap = parseHTML(await readFile(path.join(output, 'sitemap.xml'), 'utf8'));
     const locations = findAll(sitemap, node => node.tag === 'loc').map(node => textContent(node).trim());
-    check(locations.length === 69, 'sitemap.xml', `expected 69 URLs, found ${locations.length}`);
+    check(locations.length === 72, 'sitemap.xml', `expected 72 URLs, found ${locations.length}`);
     check(new Set(locations).size === locations.length, 'sitemap.xml', 'duplicate URLs');
     const expectedIndexed = new Set();
     for (const [pathname, page] of pages) {
@@ -491,7 +499,7 @@ export async function verifyArticles({ root = ROOT, output = path.join(root, 'di
     for (const location of expectedIndexed) check(locations.includes(location), 'sitemap.xml', `missing indexable page ${location}`);
   } catch (error) { check(false, 'sitemap.xml', 'cannot read/parse sitemap: ' + error.message); }
   finish();
-  return { articlePages: expectedPages.length, localizedPages: generatedFiles.length, preservedCardPages: preservedCardFiles.length, sitemapURLs: 69, assertions };
+  return { articlePages: expectedPages.length, localizedPages: generatedFiles.length, preservedCardPages: preservedCardFiles.length, sitemapURLs: 72, assertions };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

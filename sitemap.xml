@@ -106,6 +106,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/"/>
   </url>
   <url>
+    <loc>https://materiahub.gr/marine-hospitality-floor.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/marine-hospitality-floor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/marine-hospitality-floor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/marine-hospitality-floor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/marine-hospitality-floor.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/en/marine-hospitality-floor.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/marine-hospitality-floor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/marine-hospitality-floor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/marine-hospitality-floor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/marine-hospitality-floor.html"/>
+  </url>
+  <url>
+    <loc>https://materiahub.gr/pt/marine-hospitality-floor.html</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/marine-hospitality-floor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/marine-hospitality-floor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://materiahub.gr/pt/marine-hospitality-floor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://materiahub.gr/marine-hospitality-floor.html"/>
+  </url>
+  <url>
     <loc>https://materiahub.gr/pods.html</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://materiahub.gr/pods.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://materiahub.gr/en/pods.html"/>

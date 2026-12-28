@@ -78,9 +78,13 @@
   const pageCurrent = file =>
     !isArticlesPage && currentFile === file ? 'aria-current="page"' : "";
 
-  const flooringCurrent = pageCurrent("solutions.html")
-    ? 'aria-current="location"'
-    : "";
+  const marineFloorPage = "marine-hospitality-floor.html";
+  const marineFloorItem = `<a href="${languageRoot}${marineFloorPage}" lang="en" ${pageCurrent(marineFloorPage)}>MARINE/HOSPITALITY FLOOR</a>`;
+
+  const flooringCurrent =
+    pageCurrent("solutions.html") || pageCurrent(marineFloorPage)
+      ? 'aria-current="location"'
+      : "";
 
   const carpetsCurrent =
     pageCurrent("wall-to-wall-carpet.html") || pageCurrent("carpet-tiles.html")
@@ -436,6 +440,7 @@
       <div class="flooring-menu" id="flooring-desktop-menu" data-nav-menu hidden>
         <a href="${solutionsLink}" ${pageCurrent("solutions.html")}>${labels.solutions}</a>
         <a href="${raisedFloorsLink}" target="_blank" rel="noopener noreferrer">${labels.raisedFloors}</a>
+        ${marineFloorItem}
       </div>
     </div>
 
@@ -617,6 +622,7 @@
         <div class="mobile-flooring-menu" id="flooring-mobile-menu">
           <a href="${solutionsLink}" ${pageCurrent("solutions.html")}>${labels.solutions}</a>
           <a href="${raisedFloorsLink}" target="_blank" rel="noopener noreferrer">${labels.raisedFloors}</a>
+          ${marineFloorItem}
         </div>
       </details>
 

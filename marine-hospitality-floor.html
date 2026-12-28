@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <title data-i18n="meta.title">Δάπεδα για πλοία και ξενοδοχεία | Forbo | Materia Hub</title>
+  <meta name="description" content="Δάπεδα Forbo για κρουαζιερόπλοια, επιβατηγά πλοία και ξενοδοχεία. Δείτε τις συλλογές Marine Floor Coverings, Flotex Hospitality &amp; Leisure FR και Flotex Planks." data-i18n-content="meta.description">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Δάπεδα για πλοία και ξενοδοχεία | Forbo | Materia Hub" data-i18n-content="meta.title">
+  <meta property="og:description" content="Δάπεδα Forbo για κρουαζιερόπλοια, επιβατηγά πλοία και ξενοδοχεία. Δείτε τις συλλογές Marine Floor Coverings, Flotex Hospitality &amp; Leisure FR και Flotex Planks." data-i18n-content="meta.description">
+  <meta property="og:image" content="https://materiahub.gr/images/designers/forbo-marine-floor-coverings.webp">
+  <meta property="og:url" content="https://materiahub.gr/marine-hospitality-floor.html">
+  <link rel="canonical" href="https://materiahub.gr/marine-hospitality-floor.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/material-cards.css">
+  <script defer src="/translations/marine-hospitality-floor.js"></script>
+  <script defer src="/ui.js"></script>
+  <script defer src="/language.js"></script>
+  <script defer src="/header.js"></script>
+  <script defer src="/footer.js?v=mh-consent-20261112-2"></script>
+  <script defer src="/script.js?v=mh-consent-20261112-2"></script>
+  <script defer src="/marble-background.js"></script>
+  <style>
+    .designers-top-spacer { height: 125px; }
+    @media (max-width: 700px) { .designers-top-spacer { height: 103px; } }
+
+    .marine-floor {
+      background: #1b1d20;
+      color: #f5f2ec;
+      padding: clamp(34px, 2.8vw, 48px) 0 clamp(58px, 6vw, 96px);
+    }
+    .marine-heading {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: clamp(28px, 2.8vw, 44px);
+    }
+    .marine-heading .eyebrow {
+      margin-bottom: 14px;
+      font-size: 12px;
+      letter-spacing: .17em;
+      color: #e18b91;
+    }
+    .marine-heading h1 {
+      margin: 0;
+      font: 600 clamp(32px, 3.55vw, 52px)/1.1 Montserrat, Arial, sans-serif;
+      letter-spacing: -.035em;
+      text-wrap: balance;
+    }
+    .marine-heading .materials-count {
+      margin: 0 0 5px;
+      color: #c4c0bc;
+      font-size: 13px;
+      letter-spacing: .14em;
+      white-space: nowrap;
+    }
+
+    /* Forbo: give the ship the larger view and keep captions over the lower edge. */
+    .material-forbo-marine > img { object-position: 37% center; }
+    .material-grid .material-forbo::before {
+      background: linear-gradient(0deg, rgba(10, 8, 7, .9),
+        rgba(10, 8, 7, .58) max(82px, 17%), transparent max(154px, 46%));
+      opacity: 1;
+    }
+    .material-grid .material-forbo .material-caption {
+      margin-top: 6px;
+    }
+    .material-grid .material-forbo .material-title {
+      font-size: clamp(16px, 1.4vw, 20px);
+    }
+    .material-grid .material-forbo-marine .material-title {
+      font-size: clamp(20px, 2.2vw, 32px);
+    }
+
+    /* Preserve Arch Materia's original proportions and 22px gutters. */
+    @media not all and (max-width: 768px) {
+      .marine-floor > .container { container-type: inline-size; }
+      .marine-grid {
+        gap: 22px;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        grid-auto-rows: clamp(200px, 19.5vw, 270px);
+        grid-auto-rows: max(200px, calc((100cqw + 22px) * 5 / 24 - 22px));
+      }
+      .material-forbo { grid-column: span 4; }
+      .material-forbo-marine { grid-column: span 8; grid-row: span 2; }
+    }
+
+    @media (min-width: 769px) and (max-width: 1100px) {
+      .marine-grid { grid-auto-rows: max(200px, calc((100cqw + 22px) / 4 - 22px)); }
+      .material-forbo { grid-column: span 5; }
+      .material-forbo-marine { grid-column: span 7; }
+    }
+
+    @media (min-width: 1101px) and (max-height: 820px) {
+      .marine-floor { padding-top: 21px; }
+      .marine-heading { margin-bottom: 24px; }
+      .marine-heading .eyebrow { margin-bottom: 9px; }
+    }
+
+    @media (max-width: 768px) {
+      .marine-floor { padding-block: 36px 56px; }
+      .marine-heading .materials-count { display: none; }
+      .marine-heading .eyebrow { font-size: 11px; margin-bottom: 10px; }
+      .marine-heading h1 { font-size: clamp(30px, 6vw, 40px); }
+      .material-grid .material-forbo { width: 100%; aspect-ratio: 16 / 9; min-height: 200px; }
+      .material-grid .material-forbo-marine { aspect-ratio: 3 / 2; min-height: 224px; }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="page-loader" aria-hidden="true"><span></span></div>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <div class="designers-top-spacer" aria-hidden="true"></div>
+    <section class="architecture-section marine-floor" data-marble-background aria-labelledby="marine-title">
+      <div class="container">
+        <div class="marine-heading">
+          <div>
+            <p class="eyebrow" lang="en">MARINE/HOSPITALITY FLOOR</p>
+            <h1 id="marine-title" data-i18n="title">Δάπεδα για πλοία και ξενοδοχεία</h1>
+          </div>
+          <p class="materials-count" data-i18n="count">3 ΣΥΛΛΟΓΕΣ</p>
+        </div>
+
+        <div class="material-grid marine-grid">
+          <!-- Forbo Marine and Flotex -->
+          <a class="material-card material-forbo material-forbo-marine"
+             href="https://www.forbo.com/transport/en/transport-floor-coverings/marine-floor-coverings/c4l0o7"
+             target="_blank" rel="noopener noreferrer">
+            <img src="/images/designers/forbo-marine-floor-coverings.webp"
+                 width="1180" height="664" fetchpriority="high" decoding="async" alt="">
+            <span class="material-company">Forbo</span>
+            <span class="material-title">
+              <span lang="en">Marine Floor Coverings</span>
+              <span class="material-caption" data-i18n="forbo.marine.caption">Δάπεδα για κρουαζιερόπλοια και επιβατηγά πλοία</span>
+            </span>
+            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
+          </a>
+
+          <a class="material-card material-forbo material-forbo-hl"
+             href="https://www.forbo.com/transport/en/transport-floor-coverings/marine-floor-coverings/flotex-hospitality-leisure-fr/bgylay#teaser"
+             target="_blank" rel="noopener noreferrer">
+            <img src="/images/designers/forbo-flotex-hospitality-leisure-fr.webp"
+                 width="1180" height="664" decoding="async" alt="">
+            <span class="material-company">Forbo</span>
+            <span class="material-title">
+              <span lang="en">Flotex Hospitality &amp; Leisure FR</span>
+              <span class="material-caption" data-i18n="forbo.hl.caption">Υφασμάτινα δάπεδα για καμπίνες και σαλόνια πλοίων</span>
+            </span>
+            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
+          </a>
+
+          <a class="material-card material-forbo material-forbo-planks"
+             href="https://www.forbo.com/flooring/en-aa/products/flotex-flocked-flooring/flotex-planks/bxudxi#teaser"
+             target="_blank" rel="noopener noreferrer">
+            <img src="/images/designers/forbo-flotex-planks.webp"
+                 width="1180" height="664" decoding="async" alt="">
+            <span class="material-company">Forbo</span>
+            <span class="material-title">
+              <span lang="en">Flotex Planks</span>
+              <span class="material-caption" data-i18n="forbo.planks.caption">Λωρίδες δαπέδου 100 × 25 cm</span>
+            </span>
+            <span class="sr-only" data-i18n="link.new-tab">Ανοίγει σε νέα καρτέλα</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script defer src="/cookies.js?v=mh-consent-20261112-2"></script>
+</body>
+</html>

@@ -41,14 +41,6 @@ body .material-highlights .material-feature:is(:hover,:focus-visible)::before {
   opacity: 1;
 }
 
-.material-caption {
-  display: block;
-  margin-top: 8px;
-  font: 500 clamp(13px,1.05vw,16px)/1.4 Manrope,Arial,sans-serif;
-  letter-spacing: 0;
-  text-wrap: pretty;
-}
-
 .material-highlights .material-feature::after {
   content: "↗";
   inset: auto var(--feature-pad) var(--feature-pad) auto;
@@ -87,14 +79,13 @@ body .material-highlights .material-feature:is(:hover,:focus-visible)::before {
   .material-feature:first-child { aspect-ratio: 3 / 2; }
   .material-feature img { position: absolute; inset: 0; }
   .material-feature .material-title { font-size: clamp(23px,6.3vw,32px); }
-  .material-caption { margin-top: 5px; }
   .material-highlights .material-feature::before,
   body .material-highlights .material-feature:is(:hover,:focus-visible)::before {
     background: linear-gradient(0deg,rgba(16,12,10,.86),rgba(16,12,10,.48) 28%,transparent 66%);
   }
 }
 
-/* Allura recommendation. The dialog owns focus and sits above the fixed header. */
+/* TWISTI recommendation. The dialog owns focus and sits above the fixed header. */
 html:has(.arch-pick[open]) { overflow: hidden; }
 
 .arch-pick {
@@ -165,7 +156,7 @@ html:has(.arch-pick[open]) { overflow: hidden; }
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: #c4a78d;
+  background: #b7ad9f;
 }
 
 .arch-pick__photos,
@@ -179,6 +170,23 @@ html:has(.arch-pick[open]) { overflow: hidden; }
 .arch-pick__photos img {
   object-fit: cover;
   transition: opacity .42s ease, transform .6s cubic-bezier(.16,1,.3,1);
+}
+
+/* The original TWISTI artwork contains the room at top left and the
+   rolled sample at bottom right. Each view keeps its own focal point. */
+.arch-pick__photos .arch-pick__room {
+  width: 168%;
+  height: 125%;
+  object-position: left 62%;
+  transform-origin: left top;
+}
+
+.arch-pick__photos .arch-pick__detail {
+  inset: auto 0 0 auto;
+  width: 222%;
+  height: 210%;
+  object-position: 61% 83%;
+  transform-origin: right bottom;
 }
 
 .arch-pick__photos img[aria-hidden="true"] { opacity: 0; transform: scale(1.035); }
@@ -249,8 +257,6 @@ html:has(.arch-pick[open]) { overflow: hidden; }
   color: #1b1917;
 }
 
-.arch-pick h2 span { display: block; }
-
 #pick-copy {
   margin: 0;
   font-size: clamp(15px,1.45vw,17px);
@@ -268,20 +274,26 @@ html:has(.arch-pick[open]) { overflow: hidden; }
   border-block: 1px solid #dcd7d0;
 }
 
-.arch-pick__specs div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 5px; }
-
-.arch-pick__specs dt {
-  color: #625e59;
-  font-size: 12px;
+.arch-pick__specs li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  color: #423c36;
+  text-align: center;
+  font-size: 13px;
   font-weight: 600;
   line-height: 1.4;
+  text-wrap: balance;
 }
 
-.arch-pick__specs dd {
-  margin: 0;
-  color: #262220;
-  font: 500 clamp(20px,2.2vw,24px)/1.15 Montserrat,Arial,sans-serif;
-  letter-spacing: -.035em;
+.arch-pick__specs svg {
+  color: var(--gold);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+  stroke-linecap: round;
 }
 
 .arch-pick__link {
@@ -314,8 +326,6 @@ html:has(.arch-pick[open]) { overflow: hidden; }
   .arch-pick__scroll { max-height: calc(100vh - 28px); max-height: calc(100dvh - 28px); }
   .arch-pick__layout { grid-template-columns: minmax(0,1fr); }
   .arch-pick__visual { height: clamp(155px,28vh,268px); height: clamp(155px,28dvh,268px); }
-  .arch-pick__photos img:first-child { object-position: 50% 45%; }
-  .arch-pick__photos img:last-child { object-position: 50% 74%; }
   .arch-pick__close { top: 10px; right: 10px; }
   .arch-pick__badge { padding: 9px 11px; font-size: 10px; }
   .arch-pick .arch-pick__switch { padding-inline: 12px; font-size: 12px; }
@@ -325,8 +335,8 @@ html:has(.arch-pick[open]) { overflow: hidden; }
   .arch-pick h2 { font-size: clamp(28px,8.4vw,38px); margin: 12px 0; }
   #pick-copy { font-size: 14px; line-height: 1.55; }
   .arch-pick__specs { margin: 18px 0; padding: 14px 0; gap: 6px; }
-  .arch-pick__specs dd { font-size: clamp(18px,5vw,22px); }
-  .arch-pick__specs dt { font-size: 11px; }
+  .arch-pick__specs svg { width: 25px; height: 25px; }
+  .arch-pick__specs li { font-size: 12px; gap: 6px; }
   .arch-pick__link { padding: 12px 14px; min-height: 48px; font-size: 14px; }
 }
 
@@ -348,8 +358,8 @@ html:has(.arch-pick[open]) { overflow: hidden; }
   .arch-pick h2 { font-size: clamp(24px,4vw,32px); margin-block: 7px; }
   #pick-copy { font-size: 14px; line-height: 1.4; }
   .arch-pick__specs { padding-block: 9px; margin-block: 9px; }
-  .arch-pick__specs dd { font-size: 18px; }
-  .arch-pick__specs dt { font-size: 11px; }
+  .arch-pick__specs svg { width: 22px; height: 22px; }
+  .arch-pick__specs li { font-size: 12px; gap: 6px; }
   .arch-pick__link { padding: 10px 14px; min-height: 44px; font-size: 14px; }
 }
 
