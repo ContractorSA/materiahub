@@ -2,5 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "buildCommand": "node tools/build.mjs",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "functions": {
+    "api/chat.js": {
+      "maxDuration": 18,
+      "includeFiles": "{server/generated/*.json,*.html,translations/*.json,tapibel-catalog.json,articles/catalog.json,articles/content/*/*.json}"
+    }
+  }
 }

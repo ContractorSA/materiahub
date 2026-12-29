@@ -3,7 +3,7 @@
     "meta.title": "Πολιτική Απορρήτου | Materia Hub",
     "meta.description": "Πολιτική Απορρήτου της Materia Hub.",
     "hero.eyebrow": "PRIVACY · DATA PROTECTION · GDPR",
-    "hero.note": "Τελευταία ενημέρωση: 12 Νοεμβρίου 2026<br><br>Πληροφορίες για τον τρόπο με τον οποίο η Materia Hub διαχειρίζεται τεχνικά δεδομένα και προστατεύει την ιδιωτικότητα των επισκεπτών της.",
+    "hero.note": "Τελευταία ενημέρωση: 29 Δεκεμβρίου 2026<br><br>Πληροφορίες για τον τρόπο με τον οποίο η Materia Hub διαχειρίζεται τεχνικά δεδομένα και προστατεύει την ιδιωτικότητα των επισκεπτών της.",
     "hero.title": "Πολιτική<br><span>Απορρήτου.</span>",
     "contents.label": "Περιεχόμενα πολιτικής απορρήτου",
     "contents.title": "Περιεχόμενα",
@@ -82,13 +82,19 @@
     "section.changes.p1": "Η παρούσα Πολιτική Απορρήτου μπορεί να τροποποιείται οποτεδήποτε ώστε να αντανακλά αλλαγές στη λειτουργία της ιστοσελίδας ή στη σχετική νομοθεσία.",
     "section.contact.h21": "Επικοινωνία",
     "section.contact.p1": "<strong>Materia Hub</strong>",
-    "section.contact.p2": "Email"
+    "section.contact.p2": "Email",
+    "contents.ai": "Συνομιλία με AI",
+    "section.ai.p1": "Η συνομιλία είναι προαιρετική. Όταν γράφετε στον σύμβουλο AI, η εφαρμογή στη Vercel επεξεργάζεται το μήνυμά σας. Για να παραχθεί απάντηση, μπορεί να διαβιβαστούν στη Groq το μήνυμα, η γλώσσα, οι επιλογές σας στον οδηγό, αποσπάσματα από τις τρεις τελευταίες ανταλλαγές και σχετικό δημόσιο περιεχόμενο της ιστοσελίδας. Τα κουμπιά του οδηγού λειτουργούν και χωρίς να στείλετε μήνυμα στην AI.",
+    "section.ai.p2": "Αποφύγετε προσωπικά, ευαίσθητα ή εμπιστευτικά στοιχεία. Για να επικοινωνήσετε με την ομάδα μας, χρησιμοποιήστε τη φόρμα, το τηλέφωνο ή το email της εταιρείας. Οι απαντήσεις AI μπορεί να περιέχουν λάθη. Η ομάδα μας επιβεβαιώνει τιμές, διαθεσιμότητα και τεχνικές προδιαγραφές.",
+    "section.ai.p3": "Η εφαρμογή δεν δημιουργεί αρχείο συνομιλιών σε βάση δεδομένων. Η συζήτηση παραμένει στη μνήμη της ανοικτής σελίδας μέχρι να την καθαρίσετε ή να φορτώσετε ξανά τη σελίδα. Το σύντομο ιστορικό για τις επόμενες απαντήσεις λήγει μετά από 30 λεπτά αδράνειας. Χρησιμοποιείται προσωρινό αναγνωριστικό δικτύου για περιορισμό κατάχρησης.",
+    "section.ai.p4": "Η Groq μπορεί να επεξεργάζεται δεδομένα στις ΗΠΑ. Ανάλογα με τις ρυθμίσεις διατήρησης, για αξιοπιστία και αποτροπή κατάχρησης μπορεί να τηρεί αρχεία έως 30 ημέρες ή περισσότερο αν το απαιτεί ο νόμος.",
+    "section.ai.link": "Πληροφορίες της Groq για τη διαχείριση δεδομένων"
   },
   "en": {
     "meta.title": "Privacy Policy | Materia Hub",
     "meta.description": "Privacy Policy of Materia Hub.",
     "hero.eyebrow": "PRIVACY · DATA PROTECTION · GDPR",
-    "hero.note": "Last updated: 12 November 2026 <br><br> Information about how Materia Hub handles technical data and protects the privacy of its website visitors.",
+    "hero.note": "Last updated: 29 December 2026 <br><br> Information about how Materia Hub handles technical data and protects the privacy of its website visitors.",
     "hero.title": "Privacy<br> <span>Policy.</span>",
     "contents.label": "Privacy Policy contents",
     "contents.title": "Contents",
@@ -167,13 +173,19 @@
     "section.changes.p1": "This Privacy Policy may be amended at any time to reflect changes in the operation of the website or in applicable legislation.",
     "section.contact.h21": "Contact",
     "section.contact.p1": "<strong> Materia Hub </strong>",
-    "section.contact.p2": "Email"
+    "section.contact.p2": "Email",
+    "contents.ai": "AI chat",
+    "section.ai.p1": "Chat is optional. When you write to the AI adviser, our application on Vercel processes your message. To generate an answer, it may send Groq your message, language, guided selections, extracts from the last three exchanges and relevant public website content. You can use the guided buttons without sending a message to AI.",
+    "section.ai.p2": "Please leave out personal, sensitive or confidential details. To reach our team, use the contact form, phone or company email. AI replies can contain errors. Our team confirms pricing, availability and technical specifications.",
+    "section.ai.p3": "The application does not create a chat database. The conversation stays in the open page’s memory until you clear it or reload the page. The short context used for replies expires after 30 minutes of inactivity. A temporary network identifier helps prevent abuse.",
+    "section.ai.p4": "Groq may process data in the United States. Depending on retention settings, Groq may keep logs for reliability and abuse monitoring for up to 30 days or longer if required by law.",
+    "section.ai.link": "How Groq handles data"
   },
   "pt": {
     "meta.title": "Política de Privacidade | Materia Hub",
     "meta.description": "Política de Privacidade da Materia Hub — informação sobre tratamento de dados pessoais, cookies, serviços de terceiros e direitos ao abrigo do RGPD.",
     "hero.eyebrow": "PRIVACIDADE · PROTEÇÃO DE DADOS · RGPD",
-    "hero.note": "Última atualização: 12 de novembro de 2026 <br><br> Informação sobre a forma como a Materia Hub trata dados técnicos e protege a privacidade dos visitantes do seu website.",
+    "hero.note": "Última atualização: 29 de dezembro de 2026 <br><br> Informação sobre a forma como a Materia Hub trata dados técnicos e protege a privacidade dos visitantes do seu website.",
     "hero.title": "Política de<br> <span>Privacidade.</span>",
     "contents.label": "Conteúdo da Política de Privacidade",
     "contents.title": "Conteúdo",
@@ -252,6 +264,12 @@
     "section.changes.p1": "Esta Política de Privacidade pode ser alterada a qualquer momento para refletir mudanças no funcionamento do website ou na legislação aplicável.",
     "section.contact.h21": "Contacto",
     "section.contact.p1": "<strong> Materia Hub </strong>",
-    "section.contact.p2": "Email"
+    "section.contact.p2": "Email",
+    "contents.ai": "Conversação com IA",
+    "section.ai.p1": "A conversação é opcional. Quando escreve ao assistente de IA, a nossa aplicação na Vercel trata a sua mensagem. Para gerar uma resposta, pode enviar à Groq a mensagem, o idioma, as opções escolhidas no guia, excertos das últimas três trocas de mensagens e conteúdo público relevante do site. Pode usar os botões do guia sem enviar mensagens à IA.",
+    "section.ai.p2": "Evite incluir dados pessoais, sensíveis ou confidenciais. Para falar com a equipa, utilize o formulário de contacto, o telefone ou o email da empresa. As respostas da IA podem conter erros. A equipa confirma preços, disponibilidade e especificações técnicas.",
+    "section.ai.p3": "A aplicação não cria uma base de dados de conversas. A conversa fica na memória da página aberta até a limpar ou recarregar a página. O contexto usado nas respostas expira após 30 minutos de inatividade. Utilizamos um identificador temporário de rede para prevenir abusos.",
+    "section.ai.p4": "A Groq pode tratar dados nos Estados Unidos. Consoante as definições de retenção, pode conservar registos para garantir a fiabilidade e prevenir abusos durante até 30 dias ou mais, caso a lei o exija.",
+    "section.ai.link": "Informação da Groq sobre o tratamento dos dados"
   }
 }

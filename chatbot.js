@@ -1,14 +1,6 @@
-/* =========================================================
-   MATERIA HUB CHATBOT
-   Rule-based B2B product & specification assistant
-   ---------------------------------------------------------
-   - No dependencies
-   - Uses the existing .mh-chatbot-* CSS classes
-   - Supports live EL / EN / PT changes through MateriaI18n
-   - Uses window.MATERIA_CHATBOT_DATA when available
-   - Guided decision tree + free-text fallback
-   - Product links + Project Enquiry / phone / email CTAs
-========================================================= */
+/* Materia Hub · EL / EN / PT
+   Free conversation via the same-origin server function. Guided paths,
+   local recommendations and contact actions also work independently. */
 
 (() => {
   "use strict";
@@ -98,15 +90,23 @@
       launcher: "ΡΩΤΗΣΤΕ ΜΑΣ",
       eyebrow: "MATERIA HUB",
       heading: "Σύμβουλος έργου",
-      online: "ONLINE",
+      welcome: "Γεια σας! Τι χώρο ετοιμάζετε; Πείτε μου τι έχετε στο μυαλό σας για να βρούμε μαζί το κατάλληλο υλικό.",
+      online: "ΒΟΗΘΟΣ AI",
+      footer: "Η Groq επεξεργάζεται τα μηνύματα για απαντήσεις AI. Μη γράφετε προσωπικά στοιχεία.",
+      privacy: "Απόρρητο",
+      clear: "Διαγραφή συνομιλίας",
+      choose: "Βοήθεια επιλογής",
+      browse: "Προϊόντα",
+      more: "Περισσότερα",
+      contactShort: "Επικοινωνία",
+      wait: "Μια στιγμή…",
+      offline: "Η AI δεν είναι διαθέσιμη αυτή τη στιγμή. Μπορείτε να συνεχίσετε με τη σύντομη καθοδήγηση.",
+      catalog: "Η AI δεν είναι διαθέσιμη αυτή τη στιγμή. Δείτε τις σχετικές επιλογές από τον κατάλογο.",
+      wall: "Μοκέτα σε ρολό",
+      tiles: "Μοκέτα σε πλακίδια",
       close: "Κλείσιμο chatbot",
       inputPlaceholder: "Γράψτε την ερώτησή σας...",
       send: "Αποστολή",
-      footer: "ΕΝΔΕΙΚΤΙΚΗ ΚΑΘΟΔΗΓΗΣΗ · Η ΤΕΛΙΚΗ ΠΡΟΔΙΑΓΡΑΦΗ ΓΙΝΕΤΑΙ ΑΠΟ ΤΗ MATERIA HUB",
-
-      welcome:
-        "Γεια σας! Μπορώ να σας βοηθήσω να βρείτε την κατάλληλη λύση δαπέδου για το έργο σας. Μπορείτε να ακολουθήσετε τη σύντομη καθοδήγηση ή να μου γράψετε τι ακριβώς χρειάζεστε.",
-
       homePrompt: "Πώς θέλετε να ξεκινήσουμε;",
       home: "Αρχικό μενού",
       back: "Πίσω",
@@ -237,8 +237,6 @@
       freeTextFallback:
         "Δεν είμαι βέβαιος ότι κατάλαβα ακριβώς την απαίτηση. Μπορείτε να επιλέξετε μία από τις παρακάτω διαδρομές ή να μου γράψετε π.χ. «δάπεδο για γραφείο με ακουστική άνεση».",
 
-      kbPrefix: "Βρήκα την παρακάτω πληροφορία:",
-
       noInput:
         "Γράψτε μια ερώτηση ή επιλέξτε μία από τις διαθέσιμες επιλογές."
     },
@@ -247,15 +245,23 @@
       launcher: "ASK US",
       eyebrow: "MATERIA HUB",
       heading: "Project advisor",
-      online: "ONLINE",
+      welcome: "Hello! What kind of space are you working on? Tell me what you have in mind and we can narrow down the materials together.",
+      online: "AI ASSISTANT",
+      footer: "Groq processes messages to generate AI replies. Please leave out personal details.",
+      privacy: "Privacy",
+      clear: "Clear conversation",
+      choose: "Help me choose",
+      browse: "Products",
+      more: "More options",
+      contactShort: "Contact us",
+      wait: "One moment…",
+      offline: "AI is temporarily unavailable. You can still use the guided steps.",
+      catalog: "AI is temporarily unavailable. Here are related entries from the catalogue.",
+      wall: "Wall-to-wall carpet",
+      tiles: "Carpet tiles",
       close: "Close chatbot",
       inputPlaceholder: "Type your question...",
       send: "Send",
-      footer: "INDICATIVE GUIDANCE · FINAL SPECIFICATION BY MATERIA HUB",
-
-      welcome:
-        "Hello! I can help you find a suitable flooring solution for your project. Follow the short guided path or type what you need.",
-
       homePrompt: "How would you like to start?",
       home: "Main menu",
       back: "Back",
@@ -394,8 +400,6 @@
       freeTextFallback:
         "I'm not certain I understood the requirement. Choose one of the paths below, or type something like “flooring for an office with acoustic comfort”.",
 
-      kbPrefix: "I found the following information:",
-
       noInput:
         "Type a question or choose one of the available options."
     },
@@ -404,15 +408,23 @@
       launcher: "PERGUNTE-NOS",
       eyebrow: "MATERIA HUB",
       heading: "Consultor de projeto",
-      online: "ONLINE",
+      welcome: "Olá! Que espaço está a preparar? Conte-me o que tem em mente para encontrarmos o material adequado.",
+      online: "ASSISTENTE DE IA",
+      footer: "A Groq trata as mensagens para gerar respostas de IA. Evite enviar dados pessoais.",
+      privacy: "Privacidade",
+      clear: "Limpar conversa",
+      choose: "Ajuda na escolha",
+      browse: "Produtos",
+      more: "Mais opções",
+      contactShort: "Contactos",
+      wait: "Um momento…",
+      offline: "A IA está temporariamente indisponível. Pode continuar com o guia de seleção.",
+      catalog: "A IA está temporariamente indisponível. Veja estas opções do catálogo.",
+      wall: "Alcatifa em rolo",
+      tiles: "Placas de alcatifa",
       close: "Fechar chatbot",
       inputPlaceholder: "Escreva a sua pergunta...",
       send: "Enviar",
-      footer: "ORIENTAÇÃO INDICATIVA · ESPECIFICAÇÃO FINAL PELA MATERIA HUB",
-
-      welcome:
-        "Olá! Posso ajudar a encontrar uma solução de pavimento adequada ao seu projeto. Siga o percurso guiado ou escreva o que procura.",
-
       homePrompt: "Como pretende começar?",
       home: "Menu principal",
       back: "Voltar",
@@ -554,8 +566,6 @@
       freeTextFallback:
         "Não tenho a certeza de ter entendido o requisito. Escolha um dos percursos abaixo ou escreva, por exemplo, “pavimento para escritório com conforto acústico”.",
 
-      kbPrefix: "Encontrei a seguinte informação:",
-
       noInput:
         "Escreva uma pergunta ou escolha uma das opções disponíveis."
     }
@@ -588,13 +598,13 @@
       url: PRODUCT_URLS.acoustic,
       descriptions: {
         el:
-          "Ακουστικά vinyl και linoleum με μείωση impact sound έως 19 dB. Περιλαμβάνει Sarlon, Modul'up 19 dB χωρίς κόλλα, acoustic Marmoleum και Allura Decibel.",
+          "Για να περιορίσετε τον θόρυβο από τα βήματα, δείτε τις ακουστικές λύσεις Sarlon και Allura Decibel. Η τεχνική ομάδα επιβεβαιώνει την απόδοση ανά έκδοση.",
 
         en:
-          "Acoustic vinyl and linoleum with impact sound reduction up to 19 dB, including Sarlon, adhesive-free Modul'up 19 dB, acoustic Marmoleum and Allura Decibel.",
+          "For impact noise, consider Sarlon and Allura Decibel. Our technical team can confirm performance for your specific version.",
 
         pt:
-          "Vinil e linóleo acústicos com redução de ruído de impacto até 19 dB, incluindo Sarlon, Modul'up 19 dB sem adesivo, Marmoleum acústico e Allura Decibel."
+          "Para reduzir o ruído de impacto, considere Sarlon e Allura Decibel. A equipa técnica pode confirmar o desempenho da versão escolhida."
       }
     },
 
@@ -648,13 +658,13 @@
       url: PRODUCT_URLS.linoleum,
       descriptions: {
         el:
-          "Λύσεις Marmoleum με φυσικά χαρακτηριστικά και μεγάλη γκάμα αισθητικής και τεχνικών εκδόσεων, όπως acoustic, R10 και FR.",
+          "Η σειρά Marmoleum συνδυάζει φυσικά χαρακτηριστικά με πολλές επιλογές σχεδίων. Περιλαμβάνει και ακουστικές εκδόσεις.",
 
         en:
-          "Marmoleum solutions with natural characteristics and a broad range of design and technical options, including acoustic, R10 and FR versions.",
+          "The Marmoleum range offers natural features and a variety of design and acoustic options.",
 
         pt:
-          "Soluções Marmoleum com características naturais e ampla gama estética e técnica, incluindo versões acústicas, R10 e FR."
+          "A gama Marmoleum reúne características naturais, várias opções de design e versões acústicas."
       }
     },
 
@@ -663,13 +673,13 @@
       url: PRODUCT_URLS.safety,
       descriptions: {
         el:
-          "Αντιολισθητικά δάπεδα για διαφορετικά επίπεδα κινδύνου: Surestep R10, Safestep R11/R12 και ειδικές λύσεις Wetroom.",
+          "Για αντιολισθητικό δάπεδο εξετάστε τις σειρές Surestep και Safestep. Για υγρούς χώρους υπάρχουν επίσης ειδικές λύσεις Wetroom.",
 
         en:
-          "Slip-resistant flooring for different risk levels: Surestep R10, Safestep R11/R12 and dedicated Wetroom solutions.",
+          "Explore the Surestep and Safestep ranges for slip resistance and Wetroom options for wet areas.",
 
         pt:
-          "Pavimentos antiderrapantes para diferentes níveis de risco: Surestep R10, Safestep R11/R12 e soluções específicas Wetroom."
+          "Explore as gamas antiderrapantes Surestep e Safestep e as soluções Wetroom para zonas húmidas."
       }
     },
 
@@ -693,13 +703,13 @@
       url: PRODUCT_URLS.rail,
       descriptions: {
         el:
-          "Εξειδικευμένο portfolio για rail εφαρμογές. Η Forbo αναφέρει πιστοποίηση κατά EN 45545-2 με ελάχιστη κλάση HL2 για τη συγκεκριμένη κατηγορία.",
+          "Για σιδηροδρομικές εφαρμογές η Forbo διαθέτει εξειδικευμένα δάπεδα. Ζητήστε από την ομάδα μας έλεγχο των πιστοποιητικών για το συγκεκριμένο έργο.",
 
         en:
-          "Dedicated portfolio for rail applications. Forbo states certification to EN 45545-2 with a minimum HL2 rating for this category.",
+          "Forbo offers a dedicated rail flooring range. Ask our team to verify the certificates for your project.",
 
         pt:
-          "Portefólio dedicado a aplicações ferroviárias. A Forbo indica certificação EN 45545-2 com classificação mínima HL2 para esta categoria."
+          "A Forbo tem uma gama de pavimentos para aplicações ferroviárias. Peça à nossa equipa que verifique os certificados do seu projeto."
       }
     }
   };
@@ -742,12 +752,6 @@
       .replace(/[^a-z0-9α-ωάέήίόύώϊϋΐΰ\s]/gi, " ")
       .replace(/\s+/g, " ")
       .trim();
-  }
-
-  function tokens(value) {
-    return normalizeText(value)
-      .split(" ")
-      .filter(token => token.length > 1);
   }
 
   function localizedProductDescription(productKey) {
@@ -904,7 +908,7 @@
       }
     );
 
-    const projectSection = document.querySelector("#project");
+    const projectSection = document.querySelector("#contact.mh-contact-section");
     if (projectSection) {
       closeChatbot();
       projectSection.scrollIntoView({
@@ -915,7 +919,7 @@
     }
 
     window.location.href =
-      `${languageRoot}#project`;
+      `${languageRoot}#contact`;
   }
 
   function callMateria() {
@@ -1047,6 +1051,11 @@
 
         </div>
 
+        <button class="mh-chatbot-reset" type="button" aria-label="${escapeHTML(t.clear)}">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M3 11a9 9 0 1 1 2.4 7M3 4v7h7"/>
+          </svg>
+        </button>
         <button
           class="mh-chatbot-close"
           type="button"
@@ -1099,7 +1108,7 @@
       <div
         class="mh-chatbot-footer"
       >
-        ${escapeHTML(t.footer)}
+        <span>${escapeHTML(t.footer)}</span> <a class="mh-chatbot-privacy" target="_blank" rel="noopener noreferrer"></a>
       </div>
 
     </section>
@@ -1208,6 +1217,10 @@
   }
 
   function refreshActionLabel(binding) {
+    if (binding.action.key === "category_wall-to-wall-carpet" || binding.action.key === "category_carpet-tiles") {
+      binding.button.textContent = binding.action.label = "Tapibel · " +
+        (binding.action.key === "category_carpet-tiles" ? t.tiles : t.wall);
+    }
     if (binding.path) {
       const value = binding.path.reduce((copy, key) => copy?.[key], t);
       if (typeof value === "string") {
@@ -1236,7 +1249,12 @@
     text(".mh-chatbot-eyebrow", t.eyebrow);
     text(".mh-chatbot-heading strong", t.heading);
     text(".mh-chatbot-status-label", t.online);
-    text(".mh-chatbot-footer", t.footer);
+    text(".mh-chatbot-footer span", t.footer);
+    updateNotice();
+    if (pending) {
+      cancelReply();
+      setActions(quickStart());
+    }
     launcher.setAttribute("aria-label", t.heading);
     panel.setAttribute("aria-label", t.heading);
     closeButton.setAttribute("aria-label", t.close);
@@ -1371,6 +1389,7 @@
     actions
   ) {
     clearActions();
+    actionsContainer.scrollTop = 0;
 
     actions.forEach(
       action => {
@@ -1631,25 +1650,11 @@
   function showHome(
     includeWelcome = false
   ) {
+    cancelReply();
     clearSuggestions();
-
     resetState();
-
-    if (
-      includeWelcome
-    ) {
-      addBotMessage(
-        t.welcome
-      );
-    }
-
-    addBotMessage(
-      t.homePrompt
-    );
-
-    setActions(
-      homeActions()
-    );
+    addBotMessage(includeWelcome ? t.welcome : t.homePrompt);
+    setActions(includeWelcome ? quickStart() : homeActions());
   }
 
   function startGuidedFlow() {
@@ -2694,16 +2699,16 @@
       if (
         lang === "el"
       ) {
-        return "Για renovation ή περιορισμένο downtime, εξετάστε ειδικά το Modul'up 19 dB, που είναι loose-lay και εγκαθίσταται χωρίς κόλλα.";
+        return "Σε ανακαίνιση με περιορισμένο χρόνο διακοπής εργασιών, η ομάδα μας μπορεί να εξετάσει αν ταιριάζει η τοποθέτηση χωρίς κόλλα.";
       }
 
       if (
         lang === "pt"
       ) {
-        return "Para renovação ou pouco downtime, vale a pena avaliar o Modul'up 19 dB, um sistema loose-lay instalado sem adesivo.";
+        return "Em renovações com tempo limitado, a equipa pode avaliar se a instalação sem adesivo é adequada.";
       }
 
-      return "For renovation or limited downtime, consider Modul'up 19 dB in particular: it is loose-lay and installed without adhesive.";
+      return "If downtime is limited, our team can assess whether adhesive-free installation fits your renovation.";
     }
 
     if (
@@ -2737,10 +2742,10 @@
       ) {
         return (
           lang === "el"
-            ? "Για συνθήκες με συχνά spills, οι σειρές Safestep R11/R12 είναι οι λύσεις που πρέπει να εξεταστούν τεχνικά."
+            ? "Για χώρους όπου χύνονται συχνά υγρά, ζητήστε τεχνική αξιολόγηση της σειράς Safestep."
             : lang === "pt"
-              ? "Para zonas com derrames frequentes, as gamas Safestep R11/R12 devem ser avaliadas tecnicamente."
-              : "For frequent-spill environments, Safestep R11/R12 ranges should be technically assessed."
+              ? "Para zonas com derrames frequentes, solicite uma avaliação técnica da gama Safestep."
+              : "For frequent spills, ask for a technical assessment of the Safestep range."
         );
       }
 
@@ -2761,10 +2766,10 @@
 
       return (
         lang === "el"
-          ? "Για γενικούς χώρους αυξημένου slip risk, η Surestep R10 είναι βασικό σημείο εκκίνησης· για υψηλότερο κίνδυνο υπάρχουν Safestep R11/R12."
+          ? "Η επιλογή ανάμεσα σε Surestep και Safestep εξαρτάται από τη χρήση του χώρου και τον κίνδυνο ολίσθησης."
           : lang === "pt"
-            ? "Para zonas gerais com maior risco de escorregamento, Surestep R10 é um bom ponto de partida; para risco superior existem Safestep R11/R12."
-            : "For general increased slip risk, Surestep R10 is a key starting point; Safestep R11/R12 address higher-risk conditions."
+            ? "A escolha entre Surestep e Safestep depende do uso do espaço e do risco de escorregamento."
+            : "The choice between Surestep and Safestep depends on how the space is used and the risk of slipping."
       );
     }
 
@@ -2971,8 +2976,19 @@
       t.productsPrompt
     );
 
-    const productActions =
-      PRODUCT_ORDER.map(
+    const productActions = [
+      ...[
+        ["Marine / Hospitality Floor", "marine-hospitality-floor"],
+        ["Arch Materia", "designers"],
+        ["Tapibel · " + t.wall, "wall-to-wall-carpet"],
+        ["Tapibel · " + t.tiles, "carpet-tiles"],
+        ["HUSH Pods", "pods"],
+        ["Floor Visualizer", "floorvisualizer"]
+      ].map(([label, slug]) => ({
+        label, key: "category_" + slug, userMessage: false,
+        onClick: () => externalOpen(languageRoot + slug + ".html")
+      })),
+      ...PRODUCT_ORDER.map(
         key => ({
           key:
             `product_${key}`,
@@ -2986,7 +3002,8 @@
                 key
               )
         })
-      );
+      )
+    ];
 
     setActions(
       addHomeAction(
@@ -3798,573 +3815,155 @@
     return false;
   }
 
-  /* =========================================================
-     OPTIONAL EXTERNAL KNOWLEDGE BASE
-     Flexible parser for window.MATERIA_CHATBOT_DATA
-  ========================================================= */
+  // Conversation state stays in memory. Menu actions still work with no API.
+  let context = "";
+  let pending = null;
+  const clearButton = root.querySelector(".mh-chatbot-reset");
+  const submitButton = root.querySelector(".mh-chatbot-send");
 
-  function getKnowledgeBase() {
-    return Array.isArray(
-      window.MATERIA_CHATBOT_DATA
-    )
-      ? window.MATERIA_CHATBOT_DATA
-      : [];
+  function updateNotice() {
+    const link = root.querySelector(".mh-chatbot-privacy");
+    link.textContent = t.privacy;
+    link.href = languageRoot + "privacy-policy.html#ai-chat";
+    clearButton.title = t.clear;
+    clearButton.setAttribute("aria-label", t.clear);
+  }
+  updateNotice();
+
+  function cancelReply() {
+    if (!pending) return;
+    pending.controller.abort();
+    pending.waiting.remove();
+    clearTimeout(pending.timer);
+    pending = null;
+    submitButton.disabled = false;
+    messages.removeAttribute("aria-busy");
   }
 
-  function flattenStrings(
-    value,
-    bucket = [],
-    depth = 0
-  ) {
-    if (
-      depth > 4 ||
-      value == null
-    ) {
-      return bucket;
-    }
+  clearButton.addEventListener("click", () => {
+    cancelReply();
+    context = "";
+    messages.replaceChildren();
+    input.value = "";
+    autoResizeInput();
+    showHome(true);
+    input.focus();
+  });
 
-    if (
-      typeof value === "string" ||
-      typeof value === "number"
-    ) {
-      bucket.push(
-        String(value)
-      );
-
-      return bucket;
-    }
-
-    if (
-      Array.isArray(value)
-    ) {
-      value
-        .slice(
-          0,
-          30
-        )
-        .forEach(
-          item =>
-            flattenStrings(
-              item,
-              bucket,
-              depth + 1
-            )
-        );
-
-      return bucket;
-    }
-
-    if (
-      typeof value === "object"
-    ) {
-      Object.entries(
-        value
-      ).forEach(
-        ([key, item]) => {
-          if (
-            /url|href|image|icon|id/i.test(
-              key
-            )
-          ) {
-            return;
-          }
-
-          flattenStrings(
-            item,
-            bucket,
-            depth + 1
-          );
-        }
-      );
-    }
-
-    return bucket;
-  }
-
-  function extractKnowledgeAnswer(
-    entry
-  ) {
-    if (
-      !entry ||
-      typeof entry !== "object"
-    ) {
-      return "";
-    }
-
-    const preferredKeys = [
-      "answer",
-      "response",
-      "reply",
-      "content",
-      "description",
-      "text",
-      "body"
+  function quickStart() {
+    return [
+      { key: "guided", label: t.choose, onClick: startGuidedFlow },
+      { key: "products", label: t.browse, onClick: showProductMenu },
+      { key: "more", label: t.more, userMessage: false, onClick: () => setActions(homeActions()) }
     ];
-
-    for (
-      const key of preferredKeys
-    ) {
-      if (
-        typeof entry[key] ===
-          "string" &&
-        entry[key].trim()
-      ) {
-        return entry[key].trim();
-      }
-    }
-
-    return "";
   }
 
-  function extractKnowledgeTitle(
-    entry
-  ) {
-    if (
-      !entry ||
-      typeof entry !== "object"
-    ) {
-      return "";
-    }
-
-    const preferredKeys = [
-      "question",
-      "title",
-      "name",
-      "label",
-      "topic"
+  function conversationActions(kind) {
+    const act = (key, label, onClick) => ({ key, label, onClick, userMessage: false });
+    const main = act("home", t.home, () => showHome(false));
+    if (["hello", "scope", "offline"].includes(kind)) return quickStart();
+    if (["contact","handoff","quote","private"].includes(kind)) return [
+      act("form", t.projectForm, navigateToProjectForm), act("call", t.call, callMateria),
+      act("email", t.email, emailMateria), main
     ];
-
-    for (
-      const key of preferredKeys
-    ) {
-      if (
-        typeof entry[key] ===
-          "string" &&
-        entry[key].trim()
-      ) {
-        return entry[key].trim();
-      }
-    }
-
-    return "";
-  }
-
-  function extractKnowledgeURL(
-    entry
-  ) {
-    if (
-      !entry ||
-      typeof entry !== "object"
-    ) {
-      return "";
-    }
-
-    const directKeys = [
-      "url",
-      "href",
-      "link"
+    return [
+      ...(kind === "clarify" ? [] : [act("samples", t.askSample, showSamples)]),
+      act("contact", t.contactShort, showContact), main
     ];
-
-    for (
-      const key of directKeys
-    ) {
-      if (
-        typeof entry[key] ===
-          "string" &&
-        /^https?:\/\//i.test(
-          entry[key]
-        )
-      ) {
-        return entry[key];
-      }
-    }
-
-    if (
-      Array.isArray(
-        entry.links
-      )
-    ) {
-      const first =
-        entry.links.find(
-          item => {
-            if (
-              typeof item ===
-                "string"
-            ) {
-              return /^https?:\/\//i.test(
-                item
-              );
-            }
-
-            return (
-              item &&
-              typeof item.url ===
-                "string" &&
-              /^https?:\/\//i.test(
-                item.url
-              )
-            );
-          }
-        );
-
-      if (
-        typeof first ===
-          "string"
-      ) {
-        return first;
-      }
-
-      if (
-        first &&
-        first.url
-      ) {
-        return first.url;
-      }
-    }
-
-    return "";
   }
 
-  function searchKnowledgeBase(
-    query
-  ) {
-    const kb =
-      getKnowledgeBase();
-
-    if (
-      !kb.length
-    ) {
-      return [];
+  function addCards(bubble, cards) {
+    if (!Array.isArray(cards)) return;
+    for (const card of cards.slice(0, 3)) {
+      if (!card || typeof card.title !== "string" || typeof card.url !== "string") continue;
+      const link = document.createElement("a");
+      let destination;
+      try { destination = new URL(card.url, location.origin); } catch { continue; }
+      if (destination.origin !== location.origin && destination.protocol !== "https:") continue;
+      link.href = destination.href;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.className = "mh-chatbot-card";
+      if (/^\/(?:images|tapibelimg|articles\/pics)\/[\w./-]+\.(?:webp|jpe?g|png)$/i.test(card.image)) {
+        const image = document.createElement("img");
+        image.src = card.image;
+        image.alt = "";
+        image.width = 65;
+        image.height = 50;
+        image.addEventListener("error", () => image.remove(), { once:true });
+        link.append(image);
+      }
+      const title = document.createElement("span");
+      title.textContent = card.title;
+      const arrow = document.createElement("span");
+      arrow.setAttribute("aria-hidden", "true");
+      arrow.textContent = "↗";
+      link.append(title, arrow);
+      bubble.append(link);
     }
-
-    const queryTokens =
-      tokens(
-        query
-      );
-
-    const normalizedQuery =
-      normalizeText(
-        query
-      );
-
-    if (
-      !queryTokens.length
-    ) {
-      return [];
-    }
-
-    return kb
-      .map(
-        (
-          entry,
-          index
-        ) => {
-          const strings =
-            flattenStrings(
-              entry
-            );
-
-          const haystack =
-            normalizeText(
-              strings.join(" ")
-            );
-
-          let score = 0;
-
-          queryTokens.forEach(
-            token => {
-              if (
-                haystack.includes(
-                  token
-                )
-              ) {
-                score +=
-                  token.length >= 5
-                    ? 3
-                    : 1;
-              }
-            }
-          );
-
-          if (
-            normalizedQuery.length >=
-              5 &&
-            haystack.includes(
-              normalizedQuery
-            )
-          ) {
-            score += 8;
-          }
-
-          return {
-            entry,
-            index,
-            score,
-
-            title:
-              extractKnowledgeTitle(
-                entry
-              ),
-
-            answer:
-              extractKnowledgeAnswer(
-                entry
-              ),
-
-            url:
-              extractKnowledgeURL(
-                entry
-              )
-          };
-        }
-      )
-      .filter(
-        result =>
-          result.score >= 3 &&
-          result.answer
-      )
-      .sort(
-        (a, b) =>
-          b.score -
-          a.score
-      )
-      .slice(
-        0,
-        3
-      );
   }
 
-  function showKnowledgeResult(
-    results
-  ) {
-    if (
-      !results.length
-    ) {
-      return false;
-    }
-
-    const top =
-      results[0];
-
-    addBotMessage(
-      `${t.kbPrefix} ${top.answer}`
-    );
-
-    const suggestions =
-      results
-        .slice(1)
-        .map(
-          result => ({
-            label:
-              result.title ||
-              result.answer.slice(
-                0,
-                70
-              ),
-
-            onClick:
-              () => {
-                addUserMessage(
-                  result.title ||
-                  result.answer.slice(
-                    0,
-                    70
-                  )
-                );
-
-                addBotMessage(
-                  result.answer
-                );
-
-                if (
-                  result.url
-                ) {
-                  setActions([
-                    {
-                      key:
-                        "kb_link",
-
-                      label:
-                        t.productOpen,
-
-                      userMessage:
-                        false,
-
-                      onClick:
-                        () =>
-                          externalOpen(
-                            result.url
-                          )
-                    },
-
-                    ...homeActions().map(
-                      action => ({
-                        ...action,
-                        userMessage:
-                          false
-                      })
-                    )
-                  ]);
-                }
-              }
-          })
-        );
-
-    setSuggestions(
-      suggestions
-    );
-
-    const actions = [];
-
-    if (
-      top.url
-    ) {
-      actions.push({
-        key:
-          "kb_link",
-
-        label:
-          t.productOpen,
-
-        userMessage:
-          false,
-
-        onClick:
-          () =>
-            externalOpen(
-              top.url
-            )
-      });
-    }
-
-    actions.push(
-      {
-        key: "guide",
-
-        label:
-          t.homeActions.guided,
-
-        userMessage:
-          false,
-
-        onClick:
-          startGuidedFlow
-      },
-
-      {
-        key: "contact",
-
-        label:
-          t.homeActions.contact,
-
-        userMessage:
-          false,
-
-        onClick:
-          showContact
-      },
-
-      {
-        key: "home",
-
-        label:
-          t.home,
-
-        userMessage:
-          false,
-
-        onClick:
-          () =>
-            showHome(false)
-      }
-    );
-
-    setActions(
-      actions
-    );
-
-    track(
-      "knowledge_base_match",
-      {
-        score:
-          top.score,
-
-        index:
-          top.index
-      }
-    );
-
-    return true;
+  function displayReply(text, cards, kind) {
+    const wrapper = addBotMessage(text);
+    wrapper.classList.add("mh-chatbot-answer");
+    addCards(wrapper.firstElementChild, cards);
+    setActions(conversationActions(kind));
+    // Keep the first line in view even with several tall cards.
+    requestAnimationFrame(() => {
+      if (!wrapper.isConnected) return;
+      const offset = wrapper.getBoundingClientRect().top - messages.getBoundingClientRect().top;
+      if (offset < 0) messages.scrollTop += offset - 12;
+    });
   }
 
-  /* =========================================================
-     FREE TEXT HANDLER
-  ========================================================= */
-
-  function handleFreeText(
-    value
-  ) {
-    const text =
-      value.trim();
-
-    if (
-      !text
-    ) {
-      addBotMessage(
-        t.noInput
-      );
-
-      return;
+  function localFallback(text, cards = []) {
+    const intent = findIntent(text);
+    if (intent && !cards.some(c => /mitera\.pt|tapibel|organoids|pods\.html|marine-floor-coverings|flotex-planks/.test(c.url))) {
+      addBotMessage(t.offline);
+      if (handleIntent(intent)) return;
     }
+    displayReply(cards.length ? t.catalog : t.offline, cards, "offline");
+  }
 
-    addUserMessage(
-      text
-    );
-
+  async function handleFreeText(value) {
+    const text = value.trim();
+    if (!text || pending) return;
+    addUserMessage(text);
     clearSuggestions();
+    clearActions();
+    track("free_text", { length:text.length });
 
-    track(
-      "free_text",
-      {
-        length:
-          text.length
-      }
-    );
-
-    const intent =
-      findIntent(
-        text
-      );
-
-    if (
-      handleIntent(
-        intent
-      )
-    ) {
+    const controller = new AbortController();
+    const waiting = addBotMessage(t.wait);
+    waiting.classList.add("mh-chatbot-thinking");
+    const timer = setTimeout(() => controller.abort(), 14500);
+    const task = { controller, waiting, timer };
+    pending = task;
+    submitButton.disabled = true;
+    messages.setAttribute("aria-busy", "true");
+    const selected = state.lastRecommendations.map(id => PRODUCTS[id]?.title).filter(Boolean);
+    const guided = [getProjectContextText(), ...selected].filter(Boolean).join(" · ").slice(0,260);
+    let response;
+    try {
+      const result = await fetch("/api/chat", {
+        method:"POST", headers:{ "Content-Type":"application/json" },
+        credentials:"same-origin", cache:"no-store", referrerPolicy:"strict-origin",
+        body: JSON.stringify({ message:text, language:lang, context, guided }),
+        signal:controller.signal
+      });
+      if (result.ok) response = await result.json();
+    } catch { /* The same local guide is available without the network. */ }
+    if (pending !== task) return;
+    cancelReply();
+    if (typeof response?.context === "string") context = response.context;
+    if (!response?.text || response.kind === "offline") {
+      localFallback(text, response?.cards || []);
       return;
     }
-
-    const kbResults =
-      searchKnowledgeBase(
-        text
-      );
-
-    if (
-      showKnowledgeResult(
-        kbResults
-      )
-    ) {
-      return;
-    }
-
-    addBotMessage(
-      t.freeTextFallback
-    );
-
-    setActions(
-      homeActions()
-    );
+    state.flow = "conversation";
+    displayReply(response.text, response.cards, response.kind);
   }
+
 
   /* =========================================================
      EVENTS
@@ -4450,6 +4049,7 @@
     "submit",
     event => {
       event.preventDefault();
+      if (pending || !input.value.trim()) return;
 
       const value =
         input.value;
@@ -4475,7 +4075,7 @@
     event => {
       if (
         event.key === "Enter" &&
-        !event.shiftKey
+        !event.isComposing && !event.shiftKey
       ) {
         event.preventDefault();
 
@@ -4542,14 +4142,5 @@
     refreshLanguage
   };
 
-  log(
-    "Ready",
-    {
-      language:
-        lang,
-
-      knowledgeBaseEntries:
-        getKnowledgeBase().length
-    }
-  );
+  log("Ready", { language: lang });
 })();

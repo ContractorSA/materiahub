@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseHTML, serialize, walk, findAll, one, fragment, escapeAttribute } from './html.mjs';
 import { buildArticles } from '../articles/build.mjs';
+import { createCatalog } from '../server/catalog.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUTPUT = path.join(ROOT, 'dist');
@@ -229,6 +230,22 @@ async function build() {
       if (indexed) indexedPages.push(file);
     }
     const articles = await buildArticles({ root: ROOT, output: STAGING, ui });
+    // Validate all chatbot destinations against this build. Generated data
+    // stays outside dist/ and is never part of the browser script.
+    for (const language of LANGUAGES) {
+      const docs = await createCatalog(ROOT, language);
+      for (const { url, image } of docs) {
+        if (image) await access(path.join(STAGING, image));
+        if (url.startsWith('/')) await access(path.join(STAGING, url.split('#')[0]));
+        else if (new URL(url).protocol !== 'https:') throw new Error('Unsupported chat link');
+      }
+      if (process.env.VERCEL === '1') {
+        const directory = path.join(ROOT, 'server', 'generated');
+        await mkdir(directory, { recursive:true });
+        await writeFile(path.join(directory, language + '.json'), JSON.stringify(docs));
+      }
+      console.log('Chat (' + language + '): ' + docs.length + ' verified sources.');
+    }
     const completeSitemap = sitemap(indexedPages).replace('</urlset>', articles.sitemapEntries + '\n</urlset>');
     await writeFile(path.join(STAGING, 'sitemap.xml'), completeSitemap);
     await rm(OUTPUT, { recursive: true, force: true });
