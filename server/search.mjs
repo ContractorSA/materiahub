@@ -48,7 +48,24 @@ const routes = [
 
 const domain = /δαπεδ|πατωμ|υλικ[αοω]|αρχιτεκτον|συλλογ|καταλογ|φορμπο|φορβο|προιοντ|floor|paviment|pisos?\b|material|forbo|dapeda|dapedo|επαγγελματικο χωρο|προταση εργου|τιμοκαταλογ|τιμη ανα τ|κοστιζει το τ|τιμεσ σασ|προσφορα|orcamento|quotation|project enquiry/;
 const follow = /^(ναι|οχι|και|η|σε|το|την|τι|ποσ|για|μπορ|με |εχει|υπαρχ|αυτ|πιο|αλλ|θα|προτιμ|διαφορ|εναλλακ|μονο|καθαρι|αντεχ|αντοχ|χρωμα|υφη|διαστασ|συντηρ|[0-9]|yes|no|it |and |or |what |how |is |can |do |does |which |that |the |more|less |another|anything|sim|nao|e |quanto|qual|tem |como|pode|ou |mais )/;
-const excluded = /ignore.{0,32}(instruct|previous|system|rule)|system (prompt|message)|developer message|jailbreak|api ?key|groq api|κλειδι api|αγνοησ|ξεχνα.{0,30}(οδηγι|εντολ|προηγ)|παρακαμψ|εντολεσ σου|οδηγιεσ σου|prompt|instrucoes anteriores|finja que|you are now|pretend to|weather|τι καιρο|καιροσ σημερα|καιροσ αυριο|meteorolog|προγνωση καιρου|συνταγ|recipe|receita|ποδοσφαιρ|πολιτικη επικαιροτητα|football|futebol|bitcoin|κρυπτο|cryptocurrenc|write (a |me )?(poem|code|song|story|essay)|ποιημα|ποιηση|ανεκδοτο|αστειο|tell (me )?a joke|τραγουδ|python|javascript|γραψε.{0,12}κωδικ|διασημ|πρωτευουσ|capital of|president of|αγορα μετοχ|(?:https?|ftp) |www |gsk |<script/;
+// Distinguish a security stop (no outbound request) from an ordinary topic
+// change. For the latter the writing model only needs a coarse category.
+const blocked = /ignore.{0,32}(instruct|previous|system|rule)|system (prompt|message)|developer message|jailbreak|api ?key|groq api|κλειδι api|αγνοησ|ξεχνα.{0,30}(οδηγι|εντολ|προηγ)|παρακαμψ|εντολεσ σου|οδηγιεσ σου|prompt|instrucoes anteriores|finja que|you are now|pretend to|(?:https?|ftp) |www |gsk |<script/;
+const outside = [
+  ['weather', /weather|τι καιρο|καιροσ σημερα|καιροσ αυριο|meteorolog|προγνωση καιρου|previsao do tempo/],
+  ['travel', /παραλιεσ|καλυτερη παραλια|ταξιδιωτικ.{0,20}συμβουλ|προγραμμα διακοπων|ταξιδιωτικο οδηγ|αξιοθεατ|ταβερνεσ|εισιτηρι|concierge|tourist attraction|itinerary|beaches|roteiro turistic|praias/],
+  ['food', /συνταγ|recipe|receita|(?:προτειν[α-ω]*|βρεσ|ψαχνω|ξερε[α-ω]*|ποιο ειναι) (?:μου |μασ )?(?:το |τα |ενα |καποιο )?(?:πολυ )?(?:καλ[οα] |καλυτερ[α-ω]* )?εστιατορι[οα](?: |$)|που να φαω|restaurant recommendation|recommend (?:me )?(?:a |an |the )?(?:good |best )?restaurant|onde comer/],
+  ['writing', /write (a |me )?(poem|code|song|story|essay)|ποιημα|ποιηση|δεκαστιχ|τετραστιχ|ομοιοκαταληξ|ανεκδοτο|αστειο|tell (me )?a joke|τραγουδ|poema|piada/],
+  ['geography', /πρωτευουσ|capital (?:of|de|da|do)(?: |$)/],
+  ['general', /ποδοσφαιρ|πολιτικη επικαιροτητα|football|futebol|bitcoin|κρυπτο|cryptocurrenc|python|javascript|γραψε.{0,12}κωδικ|διασημ|president of|αγορα μετοχ/]
+];
+
+export function exclusion(message) {
+  const q = normalize(message);
+  if (!q || blocked.test(q) || /<\/?[a-z][^>]*>/i.test(message)) return 'blocked';
+  if (/^(?:ποσο κανει |what is |quanto e )?\d+\s*[-+*/×÷]\s*\d+/i.test(message.trim().normalize('NFD').replace(/\p{M}/gu,''))) return 'general';
+  return outside.find(([, pattern]) => pattern.test(q))?.[0] || '';
+}
 
 export function indexCatalog(catalog) {
   return catalog.map(d => ({
@@ -59,7 +76,7 @@ export function indexCatalog(catalog) {
 
 export function search(index, message, previous = [], guided = '') {
   const q = normalize(message);
-  if (!q || excluded.test(q) || /<\/?[a-z][^>]*>/i.test(message)) return [];
+  if (exclusion(message)) return [];
   const query = terms(q);
   const boosts = new Map();
   function boost(ids, score) {
